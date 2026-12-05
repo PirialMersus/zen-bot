@@ -16635,7 +16635,7 @@ No intentes resolverlo. Observa cómo el problema se disuelve sin tu participaci
   {
     number: 2408,
     text: `La libertad no es «libertad de algo». La libertad es cuando no hay nadie que pueda no ser libre.
-¿Quién es el que quiere libertad? Encuéntralo — y verás el vacío.`,
+¿Quién es el que quiere libertad? Encuéntralo - y verás el vacío.`,
     source: "Nisargadatta Maharaj",
     tags: ["silencio"]
   },
@@ -16644,7 +16644,7 @@ No intentes resolverlo. Observa cómo el problema se disuelve sin tu participaci
     text: `No intentes «estar aquí y ahora».
 «Aquí y ahora» no es una práctica, es un hecho.
 Ya estás aquí. No puedes no estar aquí.
-Suelta el esfuerzo — y quedará solo lo que siempre ha estado.`,
+Suelta el esfuerzo - y quedará solo lo que siempre ha estado.`,
     source: "Tony Parsons",
     tags: ["silencio"]
   },
@@ -16699,14 +16699,14 @@ Es libertad de la historia.`,
   {
     number: 2415,
     text: `¿Sabes cuántos mensajes enviaste que hubiera sido mejor no enviar?
-En el último año — decenas.
-En toda tu vida — miles. Cada mensaje enviado con rabia, con rencor, con «ahora va a ver» — es una pequeña guerra que declaraste y perdiste al mismo tiempo.
-Porque una hora después lo releerás — y sentirás vergüenza.
+En el último año - decenas.
+En toda tu vida - miles. Cada mensaje enviado con rabia, con rencor, con «ahora va a ver» - es una pequeña guerra que declaraste y perdiste al mismo tiempo.
+Porque una hora después lo releerás - y sentirás vergüenza.
 Y ya es tarde para borrarlo: leído, capturado en pantalla, enviado a mamá, por mamá a la tía, por la tía a todo el clan.
 Un mensaje que NO enviaste es una vida que salvaste. La tuya. Y la de quien iba dirigido.
-Práctica: hoy, antes de cada mensaje «con emoción» — diez segundos. Reléelo.
+Práctica: hoy, antes de cada mensaje «con emoción» - diez segundos. Reléelo.
 Imagina que lo leen en voz alta en tu funeral. Todos. Incluyendo a la abuela. Y al juez.
-Si después de diez segundos todavía quieres enviarlo — envíalo. Pero 8 de cada 10 se desinflarán en esos diez segundos como un globo pinchado.
+Si después de diez segundos todavía quieres enviarlo - envíalo. Pero 8 de cada 10 se desinflarán en esos diez segundos como un globo pinchado.
 Quedará un «bueno, da igual». Y ese será el mejor mensaje de tu día.`,
     source: null,
     tags: ["silencio"]
@@ -16715,9 +16715,9 @@ Quedará un «bueno, da igual». Y ese será el mejor mensaje de tu día.`,
     number: 2416,
     text: `Esta noche entrarás en una habitación oscura. Y, como siempre, al instante pulsarás el interruptor.
 Maquinalmente. En 0.2 segundos. Como has hecho durante 25 años.
-Ahora — no lo pulses. Quédate 10 segundos en la oscuridad. Solo quédate ahí.
-Al principio será incómodo: «qué hago aquí parado como un idiota en la oscuridad». Luego los ojos empezarán a adaptarse — y aparecerán los contornos.
-Una silla. Un armario. Una ventana. Una habitación conocida que has visto mil veces — y no has visto ni una sola vez.
+Ahora - no lo pulses. Quédate 10 segundos en la oscuridad. Solo quédate ahí.
+Al principio será incómodo: «qué hago aquí parado como un idiota en la oscuridad». Luego los ojos empezarán a adaptarse - y aparecerán los contornos.
+Una silla. Un armario. Una ventana. Una habitación conocida que has visto mil veces - y no has visto ni una sola vez.
 Porque siempre encendías la luz ANTES de mirar.
 La oscuridad no es el enemigo. La oscuridad es la pausa del mundo. No la temes porque haya algo allí. Sino porque no hay nadie allí.
 Incluyéndote a ti. Y este encuentro con «nadie» es lo único que realmente has estado evitando todos estos años.
@@ -16730,31 +16730,31 @@ Vale la pena conocer a quien hasta ahora no tuvo tiempo.`,
     number: 2417,
     text: `Mañana te sentarás frente al ordenador. Y en 0.4 segundos la mano irá al ratón, el dedo al botón, el ojo a la pantalla.
 Y empieza: pestaña, pestaña, pestaña, correo, feed, otra vez correo.
-Ahora — no de inmediato. Siéntate. Un minuto. Frente a la pantalla oscura.
+Ahora - no de inmediato. Siéntate. Un minuto. Frente a la pantalla oscura.
 No medites. No te «pongas en modo trabajo». Solo quédate sentado. Un minuto. Antes de que la pantalla empiece a alimentarte.
 ¿Sabes qué descubrirás?
-Que ni siquiera te has sentado frente al ordenador en el último año. Te sentaron frente a él. Un reflejo. El cuerpo llegó, la mano se apoyó, el ojo se abrió — y tú no estabas.
+Que ni siquiera te has sentado frente al ordenador en el último año. Te sentaron frente a él. Un reflejo. El cuerpo llegó, la mano se apoyó, el ojo se abrió - y tú no estabas.
 Había un algoritmo. El mismo que tiene un alcohólico: mano-vaso-boca. Solo que el tuyo es mano-ratón-pestaña.
-Un minuto frente a la pantalla — y te conviertes en el dueño, no en una aplicación. ¿Suena pequeño?
+Un minuto frente a la pantalla - y te conviertes en el dueño, no en una aplicación. ¿Suena pequeño?
 Es la mayor libertad disponible para ti gratis, sin gurú, sin retiro, sin cursos de «éxito total». Simplemente dejaste de ser autoejecutable.
 Un minuto. Mañana. Antes de pulsar el botón.
-Si lo olvidas — no pasa nada, el arranque automático trabajará por ti. Como siempre. Hasta la jubilación. Hasta la tumba. Con exactamente la misma expresión en la cara.`,
+Si lo olvidas - no pasa nada, el arranque automático trabajará por ti. Como siempre. Hasta la jubilación. Hasta la tumba. Con exactamente la misma expresión en la cara.`,
     source: null,
     tags: ["silencio"]
   },
   {
     number: 2418,
     text: `Cada notificación en tu teléfono es una pequeña descarga eléctrica.
-Clin — y ya no estás aquí. Clin — y tu atención salió volando. Clin — y eres un extraño en tu propia vida.
-En un día — 200 clines. En un año — 73,000. En 10 años — ni siquiera viviste. Te tiraban de los hilos. Como a una marioneta.
+Clin - y ya no estás aquí. Clin - y tu atención salió volando. Clin - y eres un extraño en tu propia vida.
+En un día - 200 clines. En un año - 73,000. En 10 años - ni siquiera viviste. Te tiraban de los hilos. Como a una marioneta.
 Y tú obedientemente dabas tirones. Pensando «solo estoy revisando». ¿Revisando qué? ¿Que te vuelvan a tirar del hilo? Spoiler: lo harán.
 Quien siempre está disponible no le hace falta de verdad a nadie. Es una función. Un botón de «responder».
-No lo valoran — lo usan. Y es el primero en quejarse de que «no me valoran».
+No lo valoran - lo usan. Y es el primero en quejarse de que «no me valoran».
 Se valora a quienes es difícil localizar.
 No porque jueguen. Sino porque tienen su propia vida en la que no irrumpen 73,000 veces al año.
-Práctica: hoy — una hora.
+Práctica: hoy - una hora.
 Notificaciones desactivadas. Todas. Excepto llamadas de tres números (realmente importantes). Una hora. No te perderás nada. El mundo no se derrumbará.
-Y tú — por primera vez en un año — estarás solo. Contigo mismo. En silencio. Sin sobresaltos.
+Y tú - por primera vez en un año - estarás solo. Contigo mismo. En silencio. Sin sobresaltos.
 Hay que acostumbrarse a esto. Como al aire fresco después de la mina.`,
     source: null,
     tags: ["silencio"]
@@ -16763,27 +16763,27 @@ Hay que acostumbrarse a esto. Como al aire fresco después de la mina.`,
     number: 2419,
     text: `Siéntate y escribe una carta a tu yo de 10 años.
 
-No «si pudiera volver». Solo — una carta. «Hola. Ahora tengo tantos años. Quiero decirte...».
+No «si pudiera volver». Solo - una carta. «Hola. Ahora tengo tantos años. Quiero decirte...».
 Media página. ¿Qué le dirías? ¿De qué le advertirías? ¿Con qué lo consolarías? ¿Qué le prometerías?
 
 ¿Sabes qué descubrirás? Que la mitad de lo que le dirás es sobre cómo tuvo miedo en vano.
 Vergüenza en vano. Pensó «no lo lograré» en vano. Creyó a quienes decían que era «raro» en vano.
 
-Y ahora — el giro. Ese niño de 10 años sigues siendo tú.
+Y ahora - el giro. Ese niño de 10 años sigues siendo tú.
 No se ha ido a ninguna parte.
 Sigue sentado dentro y todavía tiene miedo de lo mismo.
 Y tú eres el único adulto que puede decirle lo que necesitaba oír hace 25 años.
 No lo hiciste. Durante 25 años. Él esperó.
 
 Escríbela. Hoy. Media página. Léela en voz alta. Con tu propia voz. A tu yo de 10 años.
-Si lloras — significa que la carta llegó. La recibió. Por fin.`,
+Si lloras - significa que la carta llegó. La recibió. Por fin.`,
     source: null,
     tags: ["silencio"]
   },
   {
     number: 2420,
     text: `Tres agradecimientos antes de dormir son una reprogramación.
-En un mes empezarás a notar las tardes cálidas en el momento, no a posteriori. En medio año —
+En un mes empezarás a notar las tardes cálidas en el momento, no a posteriori. En medio año -
 dejarás de ser una máquina de infelicidad. Sin terapeuta. Sin pastillas.
 Tres líneas. Cada noche. En una libreta, no en el teléfono.`,
     source: null,
@@ -16797,17 +16797,17 @@ ya adoptó la forma de tu vida.
 A los cincuenta el camarón se volverá permanente. Los médicos lo llamarán «osteocondrosis».
 El nombre correcto es «así me siento desde los veinticinco».
 
-Enderézate. Inhala. ¿Lo notaste? Respirar es literalmente más fácil. Vivir — también.
+Enderézate. Inhala. ¿Lo notaste? Respirar es literalmente más fácil. Vivir - también.
 Solo hay una columna. No te darán otra.`,
     source: null,
     tags: ["silencio"]
   },
   {
     number: 2422,
-    text: `Escríbete una carta para dentro de un año. Media página. «Espero que tengas...» —
+    text: `Escríbete una carta para dentro de un año. Media página. «Espero que tengas...» -
 ¿qué? ¿Qué esperas lograr?
 
-En un año llegará, y verás: o cumpliste — o viviste otro año pasando de largo.
+En un año llegará, y verás: o cumpliste - o viviste otro año pasando de largo.
 
 Media página. Hoy. Dentro de un año, uno de los dos tendrá razón. Que seas tú.`,
     source: null,
@@ -16818,7 +16818,7 @@ Media página. Hoy. Dentro de un año, uno de los dos tendrá razón. Que seas t
     text: `Antes de dormir, descarga tu cabeza en papel. Todo: pendientes, miedos, «no olvidar».
 Cinco minutos.
 
-El cerebro guarda la lista en el disco destinado al sueño — por eso no duermes:
+El cerebro guarda la lista en el disco destinado al sueño - por eso no duermes:
 teme borrarla. El papel es un disco externo. Transfiérela.
 
 Por la mañana la lista parecerá más tonta que por la noche. Siempre es así. Y esa es la prueba:
@@ -16841,31 +16841,31 @@ La puerta chirría. Ábrela.`,
     number: 2425,
     text: `Hoy no te obligues a meditar «bien». Siéntate e intenta meditar MAL.
 
-Una mala meditación: cinco minutos escarbando en los pensamientos — y esa es una práctica honesta.
+Una mala meditación: cinco minutos escarbando en los pensamientos - y esa es una práctica honesta.
 El objetivo de la práctica no es el resultado. El objetivo es volver.
-Cien veces caíste — cien veces volviste. Ese es el entrenamiento. Todo.`,
+Cien veces caíste - cien veces volviste. Ese es el entrenamiento. Todo.`,
     source: null,
     tags: ["silencio"]
   },
   {
     number: 2426,
-    text: `Una mañana — diferente. Se abrieron los ojos — primero el cuerpo, la respiración, la luz.
-Que el conferenciante espere cinco minutos. Esperará. Es muy paciente. Tú — aún no. Hazte.`,
+    text: `Una mañana - diferente. Se abrieron los ojos - primero el cuerpo, la respiración, la luz.
+Que el conferenciante espere cinco minutos. Esperará. Es muy paciente. Tú - aún no. Hazte.`,
     source: null,
     tags: ["silencio"]
   },
   {
     number: 2427,
-    text: `Hoy nota los puntos de elección. Té o café, ascensor o escaleras —
+    text: `Hoy nota los puntos de elección. Té o café, ascensor o escaleras -
 cientos de encrucijadas al día, y todas las pasaste en piloto automático.
 
 El piloto automático no es malo, ahorra energía.
 El problema es que es él quien conduce el coche por la vida: trabajo por inercia, reacciones por plantilla,
-noche por horario. Y luego «¿adónde se fueron los años?» — adonde todas
+noche por horario. Y luego «¿adónde se fueron los años?» - adonde todas
 las encrucijadas pasaron sin ti.
 
-Cinco encrucijadas hoy — conscientemente. Pequeñas.
-Café o té — elige con la mano, no por hábito. Recuperaste el volante por cinco segundos. El comienzo
+Cinco encrucijadas hoy - conscientemente. Pequeñas.
+Café o té - elige con la mano, no por hábito. Recuperaste el volante por cinco segundos. El comienzo
 del camino es exactamente así.`,
     source: null,
     tags: ["silencio"]
@@ -16873,13 +16873,13 @@ del camino es exactamente así.`,
   {
     number: 2428,
     text: `Comprueba hoy: ¿cuánto tiempo pasas en silencio sin señal entrante?
-No «en el descanso entre llamadas» — en el silencio del que no esperas nada.
+No «en el descanso entre llamadas» - en el silencio del que no esperas nada.
 
 Para ti el silencio es una «calma» en la que hay que meter algo:
 un pódcast, música, ansiedad. El tiempo vacío se percibe como una avería.
 Eres un receptor que teme quedarse sin emisión.
 
-Cinco minutos de silencio sin expectativa. No meditación, no descanso — solo silencio.
+Cinco minutos de silencio sin expectativa. No meditación, no descanso - solo silencio.
 Al principio zumbará. No es el silencio lo que zumba.
 Es el sistema nervioso, al que por primera vez en años le dejaron callar.`,
     source: null,
@@ -16887,29 +16887,29 @@ Es el sistema nervioso, al que por primera vez en años le dejaron callar.`,
   },
   {
     number: 2429,
-    text: `Hoy una pregunta para cada asunto: «¿Para qué hago esto?» —
+    text: `Hoy una pregunta para cada asunto: «¿Para qué hago esto?» -
 y una respuesta honesta, no la oficial.
 
 «¿Para qué?» revela las correas de transmisión: miedo, hábito, «así se hace», búsqueda de aprobación ajena.
-A veces — rara vez — hay algo vivo allí: interés, cuidado, amor.
-Pero más a menudo — un autómata heredado de alguien que tampoco preguntaba.
+A veces - rara vez - hay algo vivo allí: interés, cuidado, amor.
+Pero más a menudo - un autómata heredado de alguien que tampoco preguntaba.
 
-Tres «¿para qué?» al día. Destapa una correa — y verás qué hace girar tu vida. ¿Incómodo?
+Tres «¿para qué?» al día. Destapa una correa - y verás qué hace girar tu vida. ¿Incómodo?
 Entonces se revela no aquel de quien cuentas historias. La precisión vale más que los cumplidos.`,
     source: null,
     tags: ["silencio"]
   },
   {
     number: 2430,
-    text: `Hoy encuentra la incomodidad — y no huyas.
+    text: `Hoy encuentra la incomodidad - y no huyas.
 Espérala: frío, una pausa incómoda, una fila aburrida. Quédate dentro.
 
 La incomodidad es una alarma, no una sentencia.
-La mente grita «huye», pero mide honestamente: no duele, no es peligroso — solo es poco habitual.
+La mente grita «huye», pero mide honestamente: no duele, no es peligroso - solo es poco habitual.
 Entre «poco habitual» e «insoportable» tienes un signo de igualdad. Puesto en la infancia.
 Nunca verificado por nadie.
 
-Treinta segundos en la incomodidad — y la alarma se calla.
+Treinta segundos en la incomodidad - y la alarma se calla.
 Acabas de descubrir: la jaula estaba abierta.
 Lleva este conocimiento contigo todo el día.`,
     source: null,
@@ -16918,13 +16918,13 @@ Lleva este conocimiento contigo todo el día.`,
   {
     number: 2431,
     text: `Siéntate por la noche. Pregunta: ¿qué fue real hoy?
-No «qué pasó» — sino qué fue de verdad: un sabor, una mirada, un momento donde ESTUVISTE.
+No «qué pasó» - sino qué fue de verdad: un sabor, una mirada, un momento donde ESTUVISTE.
 
-Resultará — unos cinco minutos. Un día de dieciséis horas, y de lo real —
-cinco minutos robados al piloto automático. Así vive casi todo el mundo: años —
-en modo borrador, en limpio — nada.
+Resultará - unos cinco minutos. Un día de dieciséis horas, y de lo real -
+cinco minutos robados al piloto automático. Así vive casi todo el mundo: años -
+en modo borrador, en limpio - nada.
 
-No te reproches. Señala esos cinco minutos — y mañana encuentra seis.
+No te reproches. Señala esos cinco minutos - y mañana encuentra seis.
 El camino de la consciencia no es un salto al nirvana. Es un recuento cada noche:
 cuánta vida se vivió hoy. Empieza a contar hoy.`,
     source: null,
@@ -17010,7 +17010,7 @@ cuánta vida se vivió hoy. Empieza a contar hoy.`,
   },
   {
     number: 2445,
-    text: `Un lector vive mil vidas antes de morir. El que nunca lee vive solo una. Pero tú ni siquiera vives esa — solo la repites.`,
+    text: `Un lector vive mil vidas antes de morir. El que nunca lee vive solo una. Pero tú ni siquiera vives esa - solo la repites.`,
     source: "George R.R. Martin",
     tags: ["silencio"]
   },
@@ -17130,7 +17130,867 @@ cuánta vida se vivió hoy. Empieza a contar hoy.`,
   },
   {
     number: 2465,
-    text: `Hazte esta pregunta: "¿Qué le aconsejaría a mi mejor amigo en esta misma situación?" — y haz exactamente eso, sin concesiones contigo mismo.`,
+    text: `Hazte esta pregunta: "¿Qué le aconsejaría a mi mejor amigo en esta misma situación?" - y haz exactamente eso, sin concesiones contigo mismo.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2466,
+    text: `No has perdido el momento. El momento es ahora mismo. Empieza.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2467,
+    text: `La disciplina no es violencia contra ti mismo. Es respeto hacia tu yo del futuro.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2468,
+    text: `La motivación va y viene. El hábito se queda. Construye el hábito, no esperes a la inspiración.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2469,
+    text: `Un paso al día en un año son 365 pasos adelante. Cero pasos al día es cero.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2470,
+    text: `No abandonas porque no puedas. Abandonas porque decidiste que no puedes. Reconsidera tu decisión.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2471,
+    text: `La constancia vence a la intensidad. Quien hace un poco cada día siempre supera a quien lo hace todo de golpe una vez al mes.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2472,
+    text: `Cada vez que haces lo que te prometiste, construyes confianza en ti mismo. Cada vez que no lo haces, la destruyes.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2473,
+    text: `La fuerza de voluntad es un músculo. Cuanto más la usas, más fuerte se vuelve. Los primeros días son los más duros.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2474,
+    text: `No tienes que hacerlo todo perfecto. Tienes que hacerlo una y otra vez. Es la repetición la que crea la maestría.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2475,
+    text: `Si el elefante de la mente está firmemente atado por todos lados con la cuerda de la atención plena, todos los temores desaparecerán y todas las virtudes vendrán a las manos.`,
+    source: "Shantideva",
+    tags: ["silencio"]
+  },
+  {
+    number: 2476,
+    text: `El elefante de la mente, vagando a su antojo, acarrea calamidades tales que ninguna bestia salvaje en este mundo podría causar.`,
+    source: "Shantideva",
+    tags: ["silencio"]
+  },
+  {
+    number: 2477,
+    text: `Como pez sacado del agua y arrojado a tierra firme, que se agita y tiembla, así tiembla la mente a la que no se le permite desbocarse a su antojo.`,
+    source: "Dhammapada",
+    tags: ["silencio"]
+  },
+  {
+    number: 2478,
+    text: `Antes esta mente vagaba donde quería, como quería y hacia donde le apetecía. Ahora la domaré con sabiduría, como un mahout doma a un elefante en celo.`,
+    source: "Dhammapada",
+    tags: ["silencio"]
+  },
+  {
+    number: 2479,
+    text: `Sabiendo que este cuerpo es frágil como una vasija de barro, fortifica la mente como una fortaleza y lucha contra Mara con la espada de la sabiduría.`,
+    source: "Dhammapada",
+    tags: ["silencio"]
+  },
+  {
+    number: 2480,
+    text: `Corta la raíz de un árbol vivo, y cientos de miles de sus ramas y hojas se secarán. Así también, cuando se corta la raíz de la mente, el follaje del samsara perece.`,
+    source: "Tilopa",
+    tags: ["silencio"]
+  },
+  {
+    number: 2481,
+    text: `La oscuridad acumulada durante mil eones se disipa con la luz de una sola lámpara. Así también, la claridad de la mente disipa en un solo instante todo lo acumulado durante eones.`,
+    source: "Tilopa",
+    tags: ["silencio"]
+  },
+  {
+    number: 2482,
+    text: `Distraerse es igual que quedarse dormido al volante: uno no nota el momento exacto en que se duerme. Solo ves que el auto ya está en el arcén. Por eso lo valioso no es luchar contra el sueño, sino el hábito de despertar con frecuencia.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2483,
+    text: `Una mente sin supervisión es como un niño en una juguetería: detrás de cada estante hay un nuevo «lo quiero». No te enfadas con el niño. Simplemente lo llevas de la mano.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2484,
+    text: `La atención se sostiene como se sostiene a un pájaro: con la fuerza suficiente para que no vuele, y con la suavidad suficiente para no aplastarlo. Quien aprieta por miedo a perderlo, lo pierde primero.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2485,
+    text: `El hábito de perderse en los pensamientos es una rodada. Un solo regreso no la tapa, pero cada uno siguiente la hace un poco menos profunda. Mil regresos, y ya tienes un nuevo sendero.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2486,
+    text: `Darte cuenta de que te has distraído es el instante más valioso de la práctica, no un fracaso. Mientras la boya no se mueve, no sabes si pican. Se movió, y ya estás aquí de nuevo.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2487,
+    text: `Una atención débil es como una vela en una corriente de aire: basta una puerta abierta para que la llama se apague. Cierra las puertas una a una: el teléfono, las discusiones en la cabeza, la expectativa de resultados.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2488,
+    text: `La práctica no es un muro que se construye en un día, sino equilibrar una barca: se inclinó, la corriges; se inclinó, la corriges. Lo principal es no quedarse dormido en los remos.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2489,
+    text: `Abandona toda actividad corporal y relájate. Guarda silencio, que las palabras sean como un eco. Sin albergar un solo pensamiento, contempla aquello que reside más allá de la mente.`,
+    source: "Tilopa",
+    tags: ["silencio"]
+  },
+  {
+    number: 2490,
+    text: `Lo que está en calma es fácil de sostener. Lo que aún no se ha manifestado es fácil de prevenir. Actúa mientras todavía no hay nada; pon orden antes de que surja la confusión.`,
+    source: "Lao-Tse",
+    tags: ["silencio"]
+  },
+  {
+    number: 2491,
+    text: `No reprimas, no desarrolles, no juzgues. El enganche vive en cada uno de estos verbos. Queda un cuarto: observar.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2492,
+    text: `¿Hay que discutir? Discute. ¿Hay que ofenderse? Oféndete. Pero no te conviertas en el ofendido: se puede interpretar un papel sin convertirse en él.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2493,
+    text: `No te conviertas. Deja de convertirte.`,
+    source: "Jiddu Krishnamurti",
+    tags: ["silencio"]
+  },
+  {
+    number: 2494,
+    text: `Cuando desaparece el que mira el pensamiento, el pensamiento también desaparece. Solo queda el mirar.`,
+    source: "Atmananda",
+    tags: ["silencio"]
+  },
+  {
+    number: 2495,
+    text: `No te estás acercando a la verdad. Simplemente dejas de alejarte de ella mediante historias.`,
+    source: "Jim Newman",
+    tags: ["silencio"]
+  },
+  {
+    number: 2496,
+    text: `No hay ninguna práctica que deba hacerse de forma perfecta. Solo existe el momento en el que o te conviertes en alguien, o no.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2497,
+    text: `Tu «práctica» es solo la forma que tiene el ego de posponer su propia ejecución. Te sientas 20 minutos para sentirte santo y luego pasas 14 horas resentido con un compañero de trabajo. Esos 20 minutos son una mentira. Tus 14 horas son tu verdadera meditación.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 2498,
+    text: `Esperas que el maestro te dé una bofetada. Pero el maestro es tu propio aburrimiento. Cuando la mente suplica por una nueva técnica, ese es el momento exacto para sentarte sobre tus manos y mirar a la pared hasta que quieras aullar.`,
+    source: "Linji",
+    tags: ["silencio"]
+  },
+  {
+    number: 2499,
+    text: `Deja de buscar la «sensación» de conciencia. La conciencia no es una emoción. Es el hecho frío y duro de que ahora mismo estás leyendo esta frase. Si buscas un resplandor cálido y reconfortante, ve a comerte un chocolate.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 2500,
+    text: `Quieres un atajo. No hay ningún atajo. Solo existe el largo, aburrido y dolorosamente ordinario proceso de darte cuenta de que no eres especial en absoluto. Acepta tu profunda mediocridad. Eso es la libertad.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 2501,
+    text: `Quieres estar «en el momento». ¿Por qué? Porque el momento es aburrido y tu mente está aterrorizada ante su propio vacío. Deja de intentar «estar presente». Simplemente deja que el aburrimiento te queme vivo hasta que quien está aburrido desaparezca.`,
+    source: "U.G. Krishnamurti",
+    tags: ["silencio"]
+  },
+  {
+    number: 2502,
+    text: `El aburrimiento no es el enemigo de la práctica. El aburrimiento es una desintoxicación. Cuando la mente grita «me aburro, dame contenido», simplemente está sufriendo abstinencia de dopamina. Soporta este síndrome. Tras el muro del aburrimiento yace ese mismo silencio que llevas años buscando.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2503,
+    text: `Vives en el futuro. Crees que «algún día» despertarás, «algún día» tendrás éxito, «algún día» te relajarás. El futuro no existe. Solo existe este segundo. Si no puedes estar aquí ahora, no estarás en ninguna parte.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2504,
+    text: `Ahora mismo. No mañana. No después de que termines de leer este texto. Ahora mismo detente. Exhala. Siente el peso del cuerpo en la silla. Escucha los sonidos alrededor. Estás aquí. Estás vivo. Eres aquello que sabe esto. Todo lo demás es solo ruido.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2505,
+    text: `Los amigos con quienes has convivido largo tiempo se separarán de ti. Las riquezas obtenidas con esfuerzo quedarán atrás. La conciencia -la huésped- abandonará la posada del cuerpo. Abandona las preocupaciones de esta vida.`,
+    source: "Thogme Sangpo",
+    tags: ["silencio"]
+  },
+  {
+    number: 2506,
+    text: `El deseo promete: «Consíguelo y te calmarás». Comprueba: ¿ha cumplido su palabra alguna vez?`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2507,
+    text: `Pregunta ante cualquiera de tus anhelos: «¿Qué quiero sentir cuando lo consiga?». Luego siéntelo ahora, sin ningún motivo.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2508,
+    text: `La segunda razón por la cual pongo el desapego por encima del amor es la siguiente: si el amor me lleva a soportarlo todo por Dios, el desapego me hace receptivo solo a Dios. Y eso es lo más elevado.`,
+    source: "Maestro Eckhart",
+    tags: ["silencio"]
+  },
+  {
+    number: 2509,
+    text: `Te parece que primero existes tú, y luego tomas algo para ti. Mira un remolino en el río: no existe antes del agua ni es un objeto separado - aparece en el segundo exacto en que la corriente empieza a girar hacia adentro. Del mismo modo, el «yo» nace del mismo gesto de acaparar. No intentes disolver al propietario - simplemente deja de atraer lo que ocurre hacia ti, y el centro del giro desaparecerá por sí solo.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2510,
+    text: `De la ira y la ansiedad ya aprendiste a apartarte: pinchan, y soltarlas es fácil. Pero la verdadera prueba llega en un momento de ternura genuina, amor o preocupación afectuosa por alguien cercano. Precisamente en esos colores cálidos la mente pega sin que se note la etiqueta más cara: «Esto es el verdadero yo, este es mi corazón vivo». Deja que el amor y el cuidado ocurran libremente, como el calor de una estufa que calienta a todos en la habitación sin exigir recibo de propiedad.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2511,
+    text: `Vuestro cuerpo no es vuestro: es una envoltura que os han confiado el Cielo y la Tierra. La vida no es vuestra: es una armonía que os han confiado el Cielo y la Tierra.`,
+    source: "Zhuangzi",
+    tags: ["silencio"]
+  },
+  {
+    number: 2512,
+    text: `Me convierto en un globo ocular transparente. No soy nada; lo veo todo; las corrientes del Ser Universal fluyen a través de mí.`,
+    source: "Ralph Waldo Emerson",
+    tags: ["silencio"]
+  },
+  {
+    number: 2513,
+    text: `La barca debe estar en el agua, pero el agua no debe estar en la barca. Vive en el mundo, pero no dejes que el mundo viva en ti.`,
+    source: "Ramakrishna",
+    tags: ["silencio"]
+  },
+  {
+    number: 2514,
+    text: `Atrapa el «mío» no en el pensamiento, sino en el cuerpo. Cuando algo se declara tuyo, en algún lugar del pecho o del abdomen surge una ligera contracción. Obsérvala: toda «propiedad» resultará ser una tensión que simplemente puedes dejar de sostener.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2515,
+    text: `Amar a una persona y considerarla «tuya» son dos movimientos distintos. El primero calienta; el segundo comprueba si cumple el contrato. Nota en qué momento el amor se convierte en contabilidad.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2516,
+    text: `En un hotel usas con tranquilidad la toalla, la cama y la vista desde la ventana sin considerarlas tuyas. Así puedes tratar el cuerpo, los pensamientos y los sentimientos: usarlos por completo sin exigir escrituras de propiedad.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2517,
+    text: `La biografía es una pila de recibos que la mente emite con carácter retroactivo: «esto me pasó a mí». La experiencia en sí nunca necesitó ningún recibo. Intenta durante un minuto no emitir ni uno solo.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2518,
+    text: `Lo más difícil de soltar no son las cosas, sino los bienes invisibles: tener razón, el rencor, la reputación, tu versión de los hechos. No se pueden medir en dinero, pero por ellos se discute más fuerte que por una herencia. Empieza el inventario por ellos.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2519,
+    text: `No arranques los apegos a la fuerza. Los dientes de leche no se sacan con alicates: se caen solos. Mientras miras directamente al apego, ya está flojo.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2520,
+    text: `Recorre tu día como si fuera un museo. Sensaciones, pensamientos, sentimientos son piezas detrás del cristal: todo se ve perfectamente y en la placa no figura tu nombre. Nada se ha perdido; puedes mirar cuanto quieras.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2521,
+    text: `Todo lo que tocas como tuyo queda con huellas dactilares. La experiencia que no ha sido tocada es transparente: a través de ella se ve el mundo. Retira la mano y el cristal vuelve a estar limpio.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2522,
+    text: `Abandona el cuerpo y la mente, sin dejar ni siquiera rastro de quien los abandonó.`,
+    source: "Dogen",
+    tags: ["silencio"]
+  },
+  {
+    number: 2523,
+    text: `El verdadero despertar no es adquirir una nueva forma, sino la desaparición de toda forma a la que aferrarse.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2524,
+    text: `Cuando desaparece el centro desde el cual miras el mundo, el mundo mismo se convierte en tu propio rostro.`,
+    source: "Douglas Harding",
+    tags: ["silencio"]
+  },
+  {
+    number: 2525,
+    text: `No es lo que haces de vez en cuando lo que da forma a tu vida.
+Es lo que haces cada día.`,
+    source: "Tony Robbins",
+    tags: ["silencio"]
+  },
+  {
+    number: 2526,
+    text: `La diligencia es la madre de la buena suerte. El perezoso no es capaz
+de atrapar ni siquiera lo que llega solo a sus manos.`,
+    source: "Benjamin Franklin",
+    tags: ["silencio"]
+  },
+  {
+    number: 2527,
+    text: `La mente es como la tierra: si no se cultiva, se llenará
+de maleza. Y la maleza no necesita que la planten.`,
+    source: "Seneca",
+    tags: ["silencio"]
+  },
+  {
+    number: 2528,
+    text: `Cada mañana nacemos de nuevo.
+Lo que hacemos hoy es lo que realmente importa.`,
+    source: "Buda",
+    tags: ["silencio"]
+  },
+  {
+    number: 2529,
+    text: `La práctica y el despertar no son dos cosas distintas. La práctica en sí
+es el despertar ocurriendo ahora mismo.`,
+    source: "Dogen",
+    tags: ["silencio"]
+  },
+  {
+    number: 2530,
+    text: `No importa lo lento que vayas
+mientras no te detengas.`,
+    source: "Confucio",
+    tags: ["silencio"]
+  },
+  {
+    number: 2531,
+    text: `La perseverancia todo lo vence. Una gota de agua perfora
+la piedra no por su fuerza, sino por su constancia.`,
+    source: "Ovidio",
+    tags: ["silencio"]
+  },
+  {
+    number: 2532,
+    text: `La tenacidad hace posible lo imposible.
+La paciencia convierte el fruto amargo en dulce.`,
+    source: "Milarepa",
+    tags: ["silencio"]
+  },
+  {
+    number: 2533,
+    text: `Cuando crees que estás al límite, ese no es el final.
+Es el comienzo del verdadero trabajo. Todo lo anterior fue calentamiento.`,
+    source: "David Goggins",
+    tags: ["silencio"]
+  },
+  {
+    number: 2534,
+    text: `Todo santo tiene un pasado y todo pecador tiene un futuro.
+No te detengas ni en uno ni en otro.`,
+    source: "Oscar Wilde",
+    tags: ["silencio"]
+  },
+  {
+    number: 2535,
+    text: `No olvidaste la práctica. Elegiste otra cosa. Nómbralo con honestidad -
+y la próxima vez la elección será consciente.
+Y una elección consciente ya es práctica.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2536,
+    text: `Cinco minutos hoy valen más que una hora mañana. El mañana
+es un mito que la mente le cuenta a la pereza. Hoy es la única
+moneda que realmente tienes. Gasta al menos una.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2537,
+    text: `No compares tu práctica con la ajena. No te compares
+hoy con el de ayer. La única comparación que
+tiene sentido: ¿estás presente ahora mismo o no?
+Sí o no. Esa es toda la escala.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2538,
+    text: `No tienes que sentir motivación para practicar.
+La motivación es un extra, no el boleto de entrada. El profesional
+no espera inspiración. Simplemente se sienta y lo hace.
+Sé un profesional de tu silencio.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2539,
+    text: `Cada vez que vuelves a la práctica tras
+una pausa, no es un fracaso. Es la prueba de que dentro
+de ti hay algo que no se rinde. Y es más fuerte
+que cualquier pereza. Apóyate en ello.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2540,
+    text: `Durante diez años construiste el hábito de dormir despierto. No esperes que
+se derrumbe en una semana. Pero cada día que notas el sueño
+y regresas, pones un ladrillo en una nueva pared.
+Sigue poniéndolos.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2541,
+    text: `La práctica no es una montaña que haya que escalar. Es el suelo
+sobre el que estar de pie. Ya estás en él. Simplemente deja
+de buscar el ascensor y nota que ya estás en el piso correcto.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2542,
+    text: `No esperes a que la vida se calme para practicar.
+Practica en el caos. Practica en el cansancio. Practica cuando
+todo arde. Justo donde es difícil crece la verdadera fuerza.
+En la calma de un invernadero no crece un roble.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2543,
+    text: `No estás «perdiendo» tiempo en la práctica. Lo estás encontrando.
+Cada minuto de presencia es un minuto que le quitaste
+al piloto automático, ese mismo que llevaba años viviendo
+tu vida por ti.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2544,
+    text: `No conviertas la práctica en otra obligación que
+hay que «cumplir». No es un impuesto espiritual. Es una cita
+contigo mismo. Y a una cita no se va por deber.
+Se va porque apetece. Y si no apetece,
+se va por amor.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2545,
+    text: `No tienes que ser un practicante perfecto. Tienes que estar vivo.
+Vivo significa olvidar a veces, tener pereza a veces,
+enfadarse contigo a veces. Y volver de todos modos. Ese es el camino.
+No una línea recta. Un regreso.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2546,
+    text: `Cada vez que notas que te has distraído no es un error.
+Es un momento de despertar. No te regañes por dormir. Felicítate
+por haber despertado. Y vuelve a despertar. Tantas veces como haga falta.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2547,
+    text: `La práctica no te convertirá en otra persona. Te mostrará
+que aquel que crees ser nunca existió. Y eso
+no es una pérdida. Es el mayor alivio posible.
+Pero para verlo, solo hay que mirar con honestidad.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2548,
+    text: `La herida es el lugar
+por donde entra la luz en ti.`,
+    source: "Rumi",
+    tags: ["silencio"]
+  },
+  {
+    number: 2549,
+    text: `No hay nada fuera de ti
+que pueda ayudarte.`,
+    source: "Miyamoto Musashi",
+    tags: ["silencio"]
+  },
+  {
+    number: 2550,
+    text: `Te duchas cada día,
+incluso cuando el cuerpo no está sucio.
+La mente se ensucia seguro:
+con pensamientos, irritación, juicios ajenos.
+Dale una ducha.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2551,
+    text: `Un músico afina la guitarra antes de cada concierto,
+aunque ayer sonara perfecta.
+Afínate antes de cada acción.
+Un minuto de silencio.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2552,
+    text: `Los pensamientos son la corriente.
+La práctica es el ancla.
+No para detener el río,
+sino para que no te arrastre.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2553,
+    text: `La práctica no construye muros contra el mundo.
+Abre una ventana.
+Ves exactamente lo mismo,
+pero con aire fresco.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2554,
+    text: `La práctica no es un castigo por haberte dormido.
+Es un recordatorio de que puedes despertar.
+No te regañes.
+Despierta.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2555,
+    text: `La práctica no es una inhalación ni un esfuerzo por acumular más.
+Es una exhalación.
+Suelta lo acumulado.
+Y todo será más ligero.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2556,
+    text: `La práctica no te añade nada nuevo.
+Quita lo que sobra,
+como el escultor quita el mármol.
+Debajo ya está la forma.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2557,
+    text: `Una hazaña inspira una vez.
+Un hábito sostiene durante años.
+No busques hazañas.
+Construye un hábito.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2558,
+    text: `Lees libros para evitar la meditación.
+Escuchas a maestros para no escucharte a ti mismo.
+Cierra el libro. Apaga la pantalla.
+Siéntate frente a la pared y encuéntrate con aquel
+del que llevas toda la vida huyendo.`,
+    source: "Siddharameshwar Maharaj",
+    tags: ["silencio"]
+  },
+  {
+    number: 2559,
+    text: `La espada que no sale de la vaina se oxida.
+La mente que no se sumerge en el silencio
+se pudre con sus propios pensamientos.
+Entrena la hoja de la atención cada día,
+o se romperá en el momento de la batalla.`,
+    source: "Yagyu Munenori",
+    tags: ["silencio"]
+  },
+  {
+    number: 2560,
+    text: `La pereza es la piedra más pesada en el camino.
+Quien no puede levantarse de la cama
+para el silencio matutino,
+jamás podrá levantarse
+del océano de la inconsciencia.`,
+    source: "Paramahansa Yogananda",
+    tags: ["silencio"]
+  },
+  {
+    number: 2561,
+    text: `El agua no fluye cuesta arriba por sí sola.
+Si no aplicas esfuerzo a tu mente,
+caeras inevitablemente en el pantano más bajo
+de tus hábitos y reacciones automáticas.`,
+    source: "Liezi",
+    tags: ["silencio"]
+  },
+  {
+    number: 2562,
+    text: `Si no puedes permanecer sentado veinte minutos en un cojín,
+¿cómo piensas sostener toda tu vida?
+La paciencia en lo pequeño es la base
+de la firmeza en lo grande.`,
+    source: "Shodo Harada",
+    tags: ["silencio"]
+  },
+  {
+    number: 2563,
+    text: `El demonio no teme tus hermosos planes de santidad.
+Solo teme una cosa:
+que ahora mismo dejes todos los asuntos
+y te sumerjas en el silencio de tu corazón.`,
+    source: "Antonio Abad",
+    tags: ["silencio"]
+  },
+  {
+    number: 2564,
+    text: `La práctica no es una pastilla para el dolor de cabeza.
+Es una cirugía sin anestesia.
+Si buscas confort espiritual y relajación,
+ve a un spa. Aquí extirpamos el ego.`,
+    source: "Kalu Rinpoche",
+    tags: ["silencio"]
+  },
+  {
+    number: 2565,
+    text: `No pienses que la vida espiritual es un éxtasis constante.
+Es un trabajo duro y sudoroso en la mina de tu propia mente.
+Solo quien está dispuesto a picar piedra día tras día
+logrará abrirse paso hacia la luz.`,
+    source: "Sri Aurobindo",
+    tags: ["silencio"]
+  },
+  {
+    number: 2566,
+    text: `La mente susurra: «Hoy no se puede, mejor descansemos».
+Respóndele: «Descansaremos en la tumba.
+Ahora es tiempo de trabajo».
+No entres en discusión con ella.
+Simplemente siéntate y cierra los ojos.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2567,
+    text: `Tu pareja, hijos y colegas no son obstáculos.
+Son tus maestros más estrictos.
+Si no puedes estar consciente con ellos,
+tu meditación es solo una alucinación.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2568,
+    text: `Ya has pasado dormido la mitad de tu vida
+en fantasías mentales.
+¿Cuántas décadas más estás dispuesto a entregar a este sueño
+antes de abrir por fin los ojos?`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2569,
+    text: `No existe el día adecuado para practicar. La práctica hace adecuado el día.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2570,
+    text: `Al saltarte la práctica no te saltas un ritual. Te saltas a ti mismo.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2571,
+    text: `La disciplina es una palabra que te diste ayer, cumplida hoy.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2572,
+    text: `La persona de sabiduría superior, al oír hablar del Tao, se esfuerza por practicarlo.
+La de sabiduría media, al oír hablar del Tao, a veces lo sigue y a veces lo descuida.`,
+    source: "Lao-Tse",
+    tags: ["silencio"]
+  },
+  {
+    number: 2573,
+    text: `Quien quiera preservar la práctica, que guarde con cuidado la mente:
+quien no guarda la mente tampoco preservará la práctica.`,
+    source: "Shantideva",
+    tags: ["silencio"]
+  },
+  {
+    number: 2574,
+    text: `La rutina, en una persona inteligente, es señal de ambición.
+El estoico moderno sabe: la forma más segura de domar las pasiones es domar el tiempo.`,
+    source: "W. H. Auden",
+    tags: ["silencio"]
+  },
+  {
+    number: 2575,
+    text: `Recuerda: ¿alguna vez te arrepentiste de haber practicado?
+Ahora cuenta cuántas veces te arrepentiste de no haberlo hecho.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2576,
+    text: `Practica antes de que la mente despierte.
+Luego se levantará y empezará a organizar tu día sin práctica.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2577,
+    text: `Lo más difícil no es la práctica, sino el camino hacia el cojín.
+Acórtalo.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2578,
+    text: `Ahora es el único lugar donde estás vivo.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2579,
+    text: `Todo lo que no es el ahora es imaginación.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2580,
+    text: `Si quieres saber quién eres, deja de ser lo que piensas que eres.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"]
+  },
+  {
+    number: 2581,
+    text: `El silencio entre los pensamientos es tu verdadero hogar.`,
+    source: "Adyashanti",
+    tags: ["silencio"]
+  },
+  {
+    number: 2582,
+    text: `Si la eternidad se entiende no como duración temporal interminable, sino como intemporalidad, entonces vive eternamente quien vive en el presente.`,
+    source: "Ludwig Wittgenstein",
+    tags: ["silencio"]
+  },
+  {
+    number: 2583,
+    text: `No hay pensamientos peligrosos; el pensamiento mismo es peligroso.`,
+    source: "Hannah Arendt",
+    tags: ["silencio"]
+  },
+  {
+    number: 2584,
+    text: `Rara vez ves tu habitación o a un ser querido; más bien miras su fotografía de ayer en la memoria. Mira lo que tienes delante ahora mismo y encuentra un detalle que no habías notado antes.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2585,
+    text: `Sin girar la cabeza ni mover los ojos, expande tu atención hacia los bordes de tu campo de visión — donde se ven las paredes, las ventanas o el movimiento al lado. La ansiedad se mantiene con la visión de túnel. El espacio a los lados la disuelve en tres segundos.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2586,
+    text: `No esperes a que se haga silencio a tu alrededor. Escucha el sonido más lejano y de fondo ahora mismo — el zumbido de la calle, el refrigerador funcionando, el viento. Y luego nota el espacio silencioso sobre el cual este sonido puede ser escuchado.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2587,
+    text: `Comprueba ahora mismo: ¿está tu lengua presionada contra el paladar y tus dientes apretados? Deja que tu lengua caiga suavemente y que tu mandíbula cuelgue un milímetro. El cuerpo a menudo ya está discutiendo algo que tu cabeza ni siquiera ha empezado a pensar.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2588,
+    text: `La claridad no es el deber de estar cristalino y compuesto cada minuto. La niebla en la cabeza, la torpeza y la confusión también ocurren justo en la realidad, no fuera de ella. Deja de considerar la fatiga humana ordinaria como un fracaso de la práctica.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2589,
+    text: `Cuando cierres la laptop, pongas tu taza en la mesa o salgas de la habitación, deja que esa acción termine por completo. No cargues una discusión inconclusa o una pestaña abierta como cola hacia el siguiente minuto — da un paso hacia el nuevo espacio con las manos vacías.`,
     source: null,
     tags: ["silencio"]
   }

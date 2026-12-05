@@ -15249,7 +15249,7 @@ Investigate directly whether what the practice points to was ever absent.`,
   },
   {
     number: 2177,
-    text: `Don't wait for motivation to show up. Do the work when you least feel like it — that is the exact moment your character is forged.`,
+    text: `Don't wait for motivation to show up. Do the work when you least feel like it - that is the exact moment your character is forged.`,
     source: "David Goggins",
     tags: ["stillness"]
   },
@@ -15285,7 +15285,7 @@ Investigate directly whether what the practice points to was ever absent.`,
   },
   {
     number: 2183,
-    text: `There is no way around hard daily work. Embrace it, love the repetition itself — that is where the secret lies.`,
+    text: `There is no way around hard daily work. Embrace it, love the repetition itself - that is where the secret lies.`,
     source: "Roger Federer",
     tags: ["stillness"]
   },
@@ -15333,7 +15333,7 @@ Investigate directly whether what the practice points to was ever absent.`,
   },
   {
     number: 2191,
-    text: `Every single day you must conquer yourself — the one who wants to sleep longer, feel self-pity, and put off the effort until tomorrow.`,
+    text: `Every single day you must conquer yourself - the one who wants to sleep longer, feel self-pity, and put off the effort until tomorrow.`,
     source: "Aleksandr Karelin",
     tags: ["stillness"]
   },
@@ -15399,7 +15399,7 @@ Investigate directly whether what the practice points to was ever absent.`,
   },
   {
     number: 2202,
-    text: `The mind loves making grand plans for Monday. Real practice exists only in one day — today. What will you do in the next five minutes?`,
+    text: `The mind loves making grand plans for Monday. Real practice exists only in one day - today. What will you do in the next five minutes?`,
     source: null,
     tags: ["stillness"]
   },
@@ -15411,7 +15411,7 @@ Investigate directly whether what the practice points to was ever absent.`,
   },
   {
     number: 2204,
-    text: `Do not create an overwhelming one-hour plan if you might bail out. Commit to five minutes of honest, undivided attention — and keep that promise.`,
+    text: `Do not create an overwhelming one-hour plan if you might bail out. Commit to five minutes of honest, undivided attention - and keep that promise.`,
     source: null,
     tags: ["stillness"]
   },
@@ -15490,13 +15490,13 @@ Do not turn forgetting into a reason to abandon practice.`,
   },
   {
     number: 2217,
-    text: `Do not run away from restlessness and boredom in practice. Stay in the discomfort, do not look away — right where you want to quit is where true awakening begins.`,
+    text: `Do not run away from restlessness and boredom in practice. Stay in the discomfort, do not look away - right where you want to quit is where true awakening begins.`,
     source: "Pema Chodron",
     tags: ["stillness"]
   },
   {
     number: 2218,
-    text: `The path of mindfulness does not require perfect conditions. Do not wait for life to calm down — practice right in the midst of turmoil, returning to this moment again and again.`,
+    text: `The path of mindfulness does not require perfect conditions. Do not wait for life to calm down - practice right in the midst of turmoil, returning to this moment again and again.`,
     source: "Jack Kornfield",
     tags: ["stillness"]
   },
@@ -15514,13 +15514,13 @@ Do not turn forgetting into a reason to abandon practice.`,
   },
   {
     number: 2221,
-    text: `The very moment you catch yourself slipping into autopilot, you are already awake. Do not abandon this recognition — it is your greatest strength.`,
+    text: `The very moment you catch yourself slipping into autopilot, you are already awake. Do not abandon this recognition - it is your greatest strength.`,
     source: "Tara Brach",
     tags: ["stillness"]
   },
   {
     number: 2222,
-    text: `The mind cannot be freed by mere talk or reading books. Just like the body, attention requires daily training — little by little, but without skipping.`,
+    text: `The mind cannot be freed by mere talk or reading books. Just like the body, attention requires daily training - little by little, but without skipping.`,
     source: "Matthieu Ricard",
     tags: ["stillness"]
   },
@@ -15568,7 +15568,7 @@ Do not turn forgetting into a reason to abandon practice.`,
   },
   {
     number: 2230,
-    text: `If you wish to conquer the chaos around you, first conquer yourself — in the small, daily effort against your own distraction.`,
+    text: `If you wish to conquer the chaos around you, first conquer yourself - in the small, daily effort against your own distraction.`,
     source: "Fyodor Dostoevsky",
     tags: ["stillness"]
   },
@@ -15682,7 +15682,7 @@ Do not turn forgetting into a reason to abandon practice.`,
   },
   {
     number: 2249,
-    text: `Every single day leaves an imprint on your mind. You choose what to strengthen — habitual mental sleep or vibrant attention to the present.`,
+    text: `Every single day leaves an imprint on your mind. You choose what to strengthen - habitual mental sleep or vibrant attention to the present.`,
     source: "Jane Goodall",
     tags: ["stillness"]
   },
@@ -16066,7 +16066,7 @@ Do not turn forgetting into a reason to abandon practice.`,
   },
   {
     number: 2313,
-    text: `Concentration requires volitional efforts, but in meditation itself the opposite principle applies: as soon as tension arises, you go in the other direction. True practice is born in total effortlessness. Vigilance does not require effort—it is enough not to get involved.`,
+    text: `Concentration requires volitional efforts, but in meditation itself the opposite principle applies: as soon as tension arises, you go in the other direction. True practice is born in total effortlessness. Vigilance does not require effort-it is enough not to get involved.`,
     source: "Want Clarity",
     tags: ["stillness"]
   },
@@ -16264,7 +16264,7 @@ Do not turn forgetting into a reason to abandon practice.`,
   },
   {
     number: 2346,
-    text: `In the practice of mindful walking, you walk slowly and simply record the facts: a step, a thought, a feeling. It becomes obvious that no one is in control of this. Walk slowly with the understanding that both thoughts and steps arise on their own - after 10–20 minutes the “thinker” dissolves.`,
+    text: `In the practice of mindful walking, you walk slowly and simply record the facts: a step, a thought, a feeling. It becomes obvious that no one is in control of this. Walk slowly with the understanding that both thoughts and steps arise on their own - after 10-20 minutes the “thinker” dissolves.`,
     source: "Want Clarity",
     tags: ["stillness"]
   },
@@ -16450,7 +16450,7 @@ Do not turn forgetting into a reason to abandon practice.`,
   },
   {
     number: 2377,
-    text: `The more you learn and practice, the clearer you see how little you know. Keep a beginner's mind — that is the only way practice stays alive.`,
+    text: `The more you learn and practice, the clearer you see how little you know. Keep a beginner's mind - that is the only way practice stays alive.`,
     source: "Georges St-Pierre",
     tags: ["stillness"]
   },
@@ -16510,7 +16510,7 @@ Do not turn forgetting into a reason to abandon practice.`,
   },
   {
     number: 2387,
-    text: `Do not turn practice into a test of perfection. Got distracted twenty times? Excellent — that means you had twenty training reps to notice it and return.`,
+    text: `Do not turn practice into a test of perfection. Got distracted twenty times? Excellent - that means you had twenty training reps to notice it and return.`,
     source: null,
     tags: ["stillness"]
   },
@@ -16582,7 +16582,7 @@ Do not turn forgetting into a reason to abandon practice.`,
   },
   {
     number: 2399,
-    text: `Make consistency your anchor. There is no need for grand heroics once a month — simply show up for your meeting with reality every single day.`,
+    text: `Make consistency your anchor. There is no need for grand heroics once a month - simply show up for your meeting with reality every single day.`,
     source: null,
     tags: ["stillness"]
   },
@@ -16618,7 +16618,7 @@ Do not turn forgetting into a reason to abandon practice.`,
   },
   {
     number: 2405,
-    text: `Practice for the sake of practice itself. Learn to love the plateau — the long stretches where nothing seems to be changing.`,
+    text: `Practice for the sake of practice itself. Learn to love the plateau - the long stretches where nothing seems to be changing.`,
     source: "George Leonard",
     tags: ["wisdom"]
   },
@@ -16638,7 +16638,7 @@ Don't try to figure it out. Watch how the problem dissolves without your involve
   {
     number: 2408,
     text: `Freedom is not "freedom from something." Freedom is when there is no one left to be unfree.
-Who is the one that wants freedom? Find him — and you will see emptiness.`,
+Who is the one that wants freedom? Find him - and you will see emptiness.`,
     source: "Nisargadatta Maharaj",
     tags: ["stillness"]
   },
@@ -16647,7 +16647,7 @@ Who is the one that wants freedom? Find him — and you will see emptiness.`,
     text: `Don't try to "be here and now."
 "Here and now" is not a practice, it is a fact.
 You are already here. You cannot be not here.
-Drop the effort — and only what has always been will remain.`,
+Drop the effort - and only what has always been will remain.`,
     source: "Tony Parsons",
     tags: ["stillness"]
   },
@@ -16702,14 +16702,14 @@ That is freedom from the story.`,
   {
     number: 2415,
     text: `Do you know how many messages you've sent that you'd have been better off not sending?
-Over the past year — dozens.
-Over a lifetime — thousands. Every message sent in rage, in hurt, in "I'll show him now" — is a small war you declared and lost at the same time.
-Because an hour later you'll reread it — and feel ashamed.
+Over the past year - dozens.
+Over a lifetime - thousands. Every message sent in rage, in hurt, in "I'll show him now" - is a small war you declared and lost at the same time.
+Because an hour later you'll reread it - and feel ashamed.
 And it's too late to delete: read, screenshotted, sent to mom, by mom to auntie, by auntie to the whole clan.
 A message you did NOT send is a life you saved. Your own. And the person's it was meant for.
-Practice: today, before every message "with emotion" — ten seconds. Reread it.
+Practice: today, before every message "with emotion" - ten seconds. Reread it.
 Imagine it being read aloud at your funeral. To everyone. Including grandma. And the judge.
-If after ten seconds you still want to send it — send it. But 8 out of 10 will deflate in those ten seconds like a punctured balloon.
+If after ten seconds you still want to send it - send it. But 8 out of 10 will deflate in those ten seconds like a punctured balloon.
 What's left is "never mind, forget it." And that will be the best message of your day.`,
     source: null,
     tags: ["stillness"]
@@ -16718,9 +16718,9 @@ What's left is "never mind, forget it." And that will be the best message of you
     number: 2416,
     text: `Tonight you'll walk into a dark room. And, as always, immediately flick the switch.
 Automatically. In 0.2 seconds. Just as you've done for 25 years.
-Now — don't flick it. Stand for 10 seconds in the dark. Just stand.
-At first it will feel awkward: "why am I standing here like an idiot in the dark?" Then your eyes will begin to adjust — and outlines will appear.
-A chair. A wardrobe. A window. A familiar room you've seen a thousand times — and never seen once.
+Now - don't flick it. Stand for 10 seconds in the dark. Just stand.
+At first it will feel awkward: "why am I standing here like an idiot in the dark?" Then your eyes will begin to adjust - and outlines will appear.
+A chair. A wardrobe. A window. A familiar room you've seen a thousand times - and never seen once.
 Because you always turned on the light BEFORE looking.
 Darkness is not the enemy. Darkness is the pause of the world. You fear it not because something is there. But because no one is there.
 Including you. And this acquaintance with "no one" is the only thing you've truly been avoiding all these years.
@@ -16733,31 +16733,31 @@ It's worth meeting the one who hasn't had the chance yet.`,
     number: 2417,
     text: `Tomorrow you'll sit down at the computer. And in 0.4 seconds your hand will reach for the mouse, your finger for the button, your eye for the screen.
 And off it goes: tab, tab, tab, email, feed, email again.
-Now — not right away. Sit. For a minute. In front of the dark screen.
+Now - not right away. Sit. For a minute. In front of the dark screen.
 Don't meditate. Don't "get into work mode." Just sit. One minute. Before the screen starts feeding you.
 Do you know what you'll discover?
-That you haven't even sat down at the computer over the past year. You were sat down at it. A reflex. The body arrived, the hand landed, the eye opened — and you weren't there.
+That you haven't even sat down at the computer over the past year. You were sat down at it. A reflex. The body arrived, the hand landed, the eye opened - and you weren't there.
 There was an algorithm. The same one an alcoholic has: hand-glass-mouth. Only yours is hand-mouse-tab.
-One minute in front of the screen — and you become the master, not an app. Sounds small?
+One minute in front of the screen - and you become the master, not an app. Sounds small?
 It is the greatest freedom available to you for free, without a guru, without a retreat, without "success" courses. You simply stopped being auto-launched.
 A minute. Tomorrow. Before pressing the button.
-If you forget — no worries, autorun will do the job for you. As usual. Until retirement. Until the grave. With the exact same expression on your face.`,
+If you forget - no worries, autorun will do the job for you. As usual. Until retirement. Until the grave. With the exact same expression on your face.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 2418,
     text: `Every notification on your phone is a tiny electric shock.
-Ding — and you're no longer here. Ding — and your attention has flown away. Ding — and you're a stranger in your own life.
-In a day — 200 dings. In a year — 73,000. In 10 years — you didn't even live. You were jerked around. Like a puppet.
+Ding - and you're no longer here. Ding - and your attention has flown away. Ding - and you're a stranger in your own life.
+In a day - 200 dings. In a year - 73,000. In 10 years - you didn't even live. You were jerked around. Like a puppet.
 And you obediently twitched. Thinking "I'm just checking." Checking what? That you'll get jerked again? Spoiler: you will.
 Someone who is always available is truly needed by no one. They are a function. A "reply" button.
-They aren't valued — they are used. And they are the first to complain that "nobody values me."
+They aren't valued - they are used. And they are the first to complain that "nobody values me."
 People value those who are hard to reach.
 Not because they play games. But because they have their own life that doesn't get broken into 73,000 times a year.
-Practice: today — one hour.
+Practice: today - one hour.
 Notifications off. All of them. Except calls from three numbers (genuinely important ones). One hour. You won't miss anything. The world won't collapse.
-And you — for the first time in a year — will be alone. With yourself. Quietly. Without being jerked around.
+And you - for the first time in a year - will be alone. With yourself. Quietly. Without being jerked around.
 You have to get used to it. Like fresh air after a coal mine.`,
     source: null,
     tags: ["stillness"]
@@ -16766,27 +16766,27 @@ You have to get used to it. Like fresh air after a coal mine.`,
     number: 2419,
     text: `Sit down and write a letter to your 10-year-old self.
 
-Not "if I could go back." Just — a letter. "Hi. I'm this old now. I want to tell you...".
+Not "if I could go back." Just - a letter. "Hi. I'm this old now. I want to tell you...".
 Half a page. What would you tell him? What would you warn him about? How would you comfort him? What would you promise?
 
 Do you know what you'll discover? That half of what you tell him is about how he was afraid for no reason.
 Shy for no reason. Thought "I won't make it" for no reason. Believed those who said he was "not right" for no reason.
 
-And now — the twist. That 10-year-old is still you.
+And now - the twist. That 10-year-old is still you.
 He hasn't gone anywhere.
 He sits inside and is still afraid of the exact same things.
 And you are the only adult who can tell him what he needed to hear 25 years ago.
 You didn't do it. For 25 years. He waited.
 
 Write it. Today. Half a page. Read it aloud. In your own voice. To your 10-year-old self.
-If you cry — it means the letter arrived. He got it. Finally.`,
+If you cry - it means the letter arrived. He got it. Finally.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 2420,
     text: `Three gratitudes before sleep is a rewiring.
-In a month you'll start noticing warm evenings in the moment, not in hindsight. In six months —
+In a month you'll start noticing warm evenings in the moment, not in hindsight. In six months -
 you'll stop being a misery machine. Without a therapist. Without pills.
 Three lines. Every evening. In a notebook, not on your phone.`,
     source: null,
@@ -16800,17 +16800,17 @@ has already taken the shape of your life.
 By fifty, the shrimp will become permanent. Doctors will call it "osteochondrosis."
 The real name is "this is how I've been sitting since twenty-five."
 
-Straighten up. Breathe in. Notice? Breathing is literally easier. Living — too.
+Straighten up. Breathe in. Notice? Breathing is literally easier. Living - too.
 You only get one spine. They won't issue another.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 2422,
-    text: `Write a letter to yourself a year from now. Half a page. "I hope you..." —
+    text: `Write a letter to yourself a year from now. Half a page. "I hope you..." -
 what? What do you hope to accomplish?
 
-In a year it will arrive, and you'll see: either you kept your word — or you lived another year passing by.
+In a year it will arrive, and you'll see: either you kept your word - or you lived another year passing by.
 
 Half a page. Today. In a year, one of you will turn out to be right. Let it be you.`,
     source: null,
@@ -16821,7 +16821,7 @@ Half a page. Today. In a year, one of you will turn out to be right. Let it be y
     text: `Before sleep, offload your head onto paper. Everything: tasks, fears, "don't forget."
 Five minutes.
 
-The brain keeps the list on a drive meant for sleep — that's why you can't sleep:
+The brain keeps the list on a drive meant for sleep - that's why you can't sleep:
 it's afraid of erasing it. Paper is an external drive. Transfer it.
 
 In the morning the list will look sillier than at night. Always does. And that is the proof:
@@ -16844,31 +16844,31 @@ The door is creaking. Open it.`,
     number: 2425,
     text: `Today, don't force yourself to meditate "properly." Sit down and try to meditate BADLY.
 
-A bad meditation: five minutes of poking around in thoughts — and that is an honest practice.
+A bad meditation: five minutes of poking around in thoughts - and that is an honest practice.
 The goal of practice is not a result. The goal is returning.
-Fell a hundred times — returned a hundred times. That is the training. All of it.`,
+Fell a hundred times - returned a hundred times. That is the training. All of it.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 2426,
-    text: `One morning — differently. Eyes open — first the body, breathing, light.
+    text: `One morning - differently. Eyes open - first the body, breathing, light.
 Let the lecturer wait five minutes. He'll wait. He's very patient. You aren't yet. Become so.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 2427,
-    text: `Today, notice the choice points. Tea or coffee, elevator or stairs —
+    text: `Today, notice the choice points. Tea or coffee, elevator or stairs -
 hundreds of forks in the road a day, and you passed them all on autopilot.
 
 Autopilot isn't evil, it saves energy.
 The problem is that it's the one driving the car through life: work by inertia, reactions by template,
-evening by schedule. And then "where did the years go?" — to where all
+evening by schedule. And then "where did the years go?" - to where all
 the forks passed without you.
 
-Five forks today — consciously. Small ones.
-Coffee or tea — choose with your hand, not by habit. You took back the steering wheel for five seconds. The start
+Five forks today - consciously. Small ones.
+Coffee or tea - choose with your hand, not by habit. You took back the steering wheel for five seconds. The start
 of the path looks exactly like that.`,
     source: null,
     tags: ["stillness"]
@@ -16876,13 +16876,13 @@ of the path looks exactly like that.`,
   {
     number: 2428,
     text: `Check today: how much time do you spend in silence with no incoming signal?
-Not "in a break between calls" — in silence from which you expect nothing.
+Not "in a break between calls" - in silence from which you expect nothing.
 
 For you, silence is a "lull" that needs something stuffed into it:
 a podcast, music, anxiety. Empty time is perceived as a malfunction.
 You are a receiver afraid of being left without a broadcast.
 
-Five minutes of silence with no expectation. Not meditation, not rest — just silence.
+Five minutes of silence with no expectation. Not meditation, not rest - just silence.
 At first there will be ringing. It's not the silence ringing.
 It's your nervous system, allowed to be quiet for the first time in years.`,
     source: null,
@@ -16890,29 +16890,29 @@ It's your nervous system, allowed to be quiet for the first time in years.`,
   },
   {
     number: 2429,
-    text: `Today, one question for every task: "Why am I doing this?" —
+    text: `Today, one question for every task: "Why am I doing this?" -
 and an honest answer, not the official one.
 
 "Why" exposes the drive belts: fear, habit, "that's how it's done," chasing someone else's approval.
-Sometimes — rarely — something alive is there: interest, care, love.
-More often — an automaton inherited from someone who didn't ask either.
+Sometimes - rarely - something alive is there: interest, care, love.
+More often - an automaton inherited from someone who didn't ask either.
 
-Three "whys" in a day. Expose one belt — and you'll see what spins your life. Uncomfortable?
+Three "whys" in a day. Expose one belt - and you'll see what spins your life. Uncomfortable?
 Then what's being exposed isn't the person you tell stories about. Accuracy is worth more than compliments.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 2430,
-    text: `Today, meet discomfort — and don't run.
+    text: `Today, meet discomfort - and don't run.
 Wait for it: cold, an awkward pause, a boring line. Stand inside it.
 
 Discomfort is an alarm, not a sentence.
-The mind screams "run," but measure honestly: not painful, not dangerous — just unfamiliar.
+The mind screams "run," but measure honestly: not painful, not dangerous - just unfamiliar.
 Between "unfamiliar" and "unbearable" you have an equals sign. Placed in childhood.
 Never verified by anyone.
 
-Thirty seconds in discomfort — and the alarm goes silent.
+Thirty seconds in discomfort - and the alarm goes silent.
 You just learned: the cage was open.
 Keep this knowledge with you all day.`,
     source: null,
@@ -16921,13 +16921,13 @@ Keep this knowledge with you all day.`,
   {
     number: 2431,
     text: `Sit down in the evening. Question: what was real today?
-Not "what happened" — but what was truly real: a taste, a glance, a moment where you WERE there.
+Not "what happened" - but what was truly real: a taste, a glance, a moment where you WERE there.
 
-It will turn out to be about five minutes. A sixteen-hour day, and of what's real —
-five minutes stolen from autopilot. Almost everyone lives like this: years —
-in draft mode, clean copy — nothing.
+It will turn out to be about five minutes. A sixteen-hour day, and of what's real -
+five minutes stolen from autopilot. Almost everyone lives like this: years -
+in draft mode, clean copy - nothing.
 
-Don't scold yourself. Note those five minutes — and tomorrow find six.
+Don't scold yourself. Note those five minutes - and tomorrow find six.
 The path of awareness is not a leap into nirvana. It is a nightly recount:
 how much life was actually lived today. Start counting today.`,
     source: null,
@@ -17013,7 +17013,7 @@ how much life was actually lived today. Start counting today.`,
   },
   {
     number: 2445,
-    text: `A reader lives a thousand lives before he dies. The man who never reads lives only one. But you are not even living that one — you are merely retelling it.`,
+    text: `A reader lives a thousand lives before he dies. The man who never reads lives only one. But you are not even living that one - you are merely retelling it.`,
     source: "George R.R. Martin",
     tags: ["stillness"]
   },
@@ -17061,7 +17061,7 @@ how much life was actually lived today. Start counting today.`,
   },
   {
     number: 2453,
-    text: `You are not tired of life. You are tired of the role you play. Drop the script — and you'll find the stage has been empty all along.`,
+    text: `You are not tired of life. You are tired of the role you play. Drop the script - and you'll find the stage has been empty all along.`,
     source: null,
     tags: ["stillness"]
   },
@@ -17127,13 +17127,873 @@ how much life was actually lived today. Start counting today.`,
   },
   {
     number: 2464,
-    text: `Ask yourself right now: "Am I really still thinking — or am I just stalling because the decision is uncomfortable?"`,
+    text: `Ask yourself right now: "Am I really still thinking - or am I just stalling because the decision is uncomfortable?"`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 2465,
-    text: `Ask yourself: "What would I advise my best friend in this exact situation?" — and do that exact thing, with no excuses for yourself.`,
+    text: `Ask yourself: "What would I advise my best friend in this exact situation?" - and do that exact thing, with no excuses for yourself.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2466,
+    text: `You haven't missed the moment. The moment is right now. Start.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2467,
+    text: `Discipline is not violence against yourself. It is respect for your future self.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2468,
+    text: `Motivation comes and goes. Habit stays. Build the habit, don't wait for inspiration.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2469,
+    text: `One step a day in a year is 365 steps forward. Zero steps a day is zero.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2470,
+    text: `You don't quit because you can't. You quit because you decided you can't. Reconsider your decision.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2471,
+    text: `Consistency beats intensity. The one who does a little every day always overtakes the one who does everything at once once a month.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2472,
+    text: `Every time you do what you promised yourself, you build trust in yourself. Every time you don't, you destroy it.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2473,
+    text: `Willpower is a muscle. The more you use it, the stronger it gets. The first days are the hardest.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2474,
+    text: `You don't have to do everything perfectly. You have to do it over and over again. Repetition is what creates mastery.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2475,
+    text: `If the elephant of the mind is firmly bound on all sides by the rope of mindfulness, all fears will vanish and all virtues will fall into your hands.`,
+    source: "Shantideva",
+    tags: ["stillness"]
+  },
+  {
+    number: 2476,
+    text: `The elephant of the mind, wandering wherever it pleases, brings about calamities that no wild beast in this world could ever cause.`,
+    source: "Shantideva",
+    tags: ["stillness"]
+  },
+  {
+    number: 2477,
+    text: `Like a fish pulled from the water and cast onto dry land, thrashing and quivering, so quivers the mind when kept from breaking free to roam.`,
+    source: "Dhammapada",
+    tags: ["stillness"]
+  },
+  {
+    number: 2478,
+    text: `Formerly this mind wandered wherever it wished, as it wished, and where it pleased. Now I shall guide it with wisdom, as a mahout tames an elephant in rut.`,
+    source: "Dhammapada",
+    tags: ["stillness"]
+  },
+  {
+    number: 2479,
+    text: `Knowing that this body is fragile like a clay jar, fortify the mind like a stronghold, and fight Mara with the sword of wisdom.`,
+    source: "Dhammapada",
+    tags: ["stillness"]
+  },
+  {
+    number: 2480,
+    text: `Cut the root of a living tree, and hundreds of thousands of its branches and leaves will wither. Likewise, when the root of the mind is severed, the foliage of samsara perishes.`,
+    source: "Tilopa",
+    tags: ["stillness"]
+  },
+  {
+    number: 2481,
+    text: `Darkness that has accumulated for a thousand eons is dispelled by the light of a single lamp. Likewise, clarity of mind dispels in a single moment everything that has gathered over eons.`,
+    source: "Tilopa",
+    tags: ["stillness"]
+  },
+  {
+    number: 2482,
+    text: `Getting distracted is just like dozing off at the wheel: you never notice the moment you fall asleep. You only see that the car is already on the shoulder. Therefore, what matters is not fighting sleep, but the habit of waking up frequently.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2483,
+    text: `An unattended mind is like a child in a toy store: behind every shelf there is a new "I want". You don't get angry at the child. You simply hold their hand.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2484,
+    text: `Attention is held the way one holds a bird: tight enough so it does not fly away, and gentle enough so as not to crush it. Whoever squeezes out of fear of losing it, loses it first.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2485,
+    text: `The habit of drifting into thoughts is a rut. A single return does not fill it, but each subsequent one makes it a little shallower. A thousand returns - and there is a new path.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2486,
+    text: `Noticing that you got distracted is the most precious moment of practice, not a failure. Until the bobber twitches, you don't know there is a bite. It twitched - and you are back here again.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2487,
+    text: `Weak attention is like a candle in a draft: a single open door is enough for the flame to gutter. Close the doors one by one: the phone, disputes in your head, the expectation of a result.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2488,
+    text: `Practice is not a wall built in a single day, but leveling a boat: it rocked - you stabilized it, rocked - stabilized it. The key is not to fall asleep at the oars.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2489,
+    text: `Cease all bodily activity and relax. Remain silent, let words be like an echo. Having not a single thought, look at that which lies beyond the mind.`,
+    source: "Tilopa",
+    tags: ["stillness"]
+  },
+  {
+    number: 2490,
+    text: `What is still is easy to hold. What has not yet manifested is easy to prevent. Act while there is nothing yet; bring order before confusion arises.`,
+    source: "Lao Tzu",
+    tags: ["stillness"]
+  },
+  {
+    number: 2491,
+    text: `Do not suppress, do not elaborate, do not judge. Entanglement feeds on each of these verbs. That leaves a fourth: watch.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2492,
+    text: `Need to argue? Argue. Need to take offense? Take offense. Just do not become the one who is offended: you can play a role without becoming it.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2493,
+    text: `Do not become. Stop becoming.`,
+    source: "Jiddu Krishnamurti",
+    tags: ["stillness"]
+  },
+  {
+    number: 2494,
+    text: `When the one looking at the thought disappears, the thought also disappears. Only looking remains.`,
+    source: "Atmananda",
+    tags: ["stillness"]
+  },
+  {
+    number: 2495,
+    text: `You are not moving closer to the truth. You simply stop distancing yourself from it through stories.`,
+    source: "Jim Newman",
+    tags: ["stillness"]
+  },
+  {
+    number: 2496,
+    text: `There is no practice that must be done perfectly. There is only the moment in which you either become someone or you do not.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2497,
+    text: `Your “practice” is merely the ego's way of postponing its own execution. You sit for 20 minutes to feel holy, and then spend 14 hours holding a grudge against a coworker. Those 20 minutes are a lie. Your 14 hours - that is your true meditation.`,
+    source: "Jed McKenna",
+    tags: ["stillness"]
+  },
+  {
+    number: 2498,
+    text: `You expect the master to slap you in the face. But the master is your own boredom. When the mind begs for a new technique, that is the exact moment to sit on your hands and stare at the wall until you want to howl.`,
+    source: "Linji",
+    tags: ["stillness"]
+  },
+  {
+    number: 2499,
+    text: `Stop looking for a “feeling” of awareness. Awareness is not a emotion. It is the cold, hard fact that right now you are reading this sentence. If you are looking for a warm, fuzzy glow - go eat a chocolate bar.`,
+    source: "Jed McKenna",
+    tags: ["stillness"]
+  },
+  {
+    number: 2500,
+    text: `You want a shortcut. There is no shortcut. There is only the long, boring, agonizingly ordinary process of realizing that you are in no way special. Accept your profound mediocrity. That is what freedom is.`,
+    source: "Jed McKenna",
+    tags: ["stillness"]
+  },
+  {
+    number: 2501,
+    text: `You want to be “in the moment.” Why? Because the moment is boring, and your mind is terrified of its own emptiness. Stop trying to “be present.” Just let the boredom burn you alive until the one who is bored is gone.`,
+    source: "U.G. Krishnamurti",
+    tags: ["stillness"]
+  },
+  {
+    number: 2502,
+    text: `Boredom is not the enemy of practice. Boredom is a detox. When the mind screams “I'm bored, give me content,” it is simply going through dopamine withdrawal. Endure this withdrawal. Behind the wall of boredom lies the very silence you have been seeking for years.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2503,
+    text: `You live in the future. You think that “someday” you will awaken, “someday” you will succeed, “someday” you will relax. There is no future. There is only this second. If you cannot be here now, you will not be anywhere.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2504,
+    text: `Right now. Not tomorrow. Not after you finish reading this text. Right now, stop. Exhale. Feel the weight of the body on the chair. Hear the sounds around you. You are here. You are alive. You are that which knows this. Everything else is just noise.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2505,
+    text: `Friends with whom you have spent a long time will part from you. Wealth acquired with hardship will be left behind. Consciousness - the guest - will depart the guest house of the body. Let go of the concerns of this life.`,
+    source: "Thogme Sangpo",
+    tags: ["stillness"]
+  },
+  {
+    number: 2506,
+    text: `Desire promises: “Get this, and you will be at peace.” Check for yourself: has it ever once kept its word?`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2507,
+    text: `Ask of any aspiration: “What do I want to feel once I get this?” Then feel that right now, without a reason.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2508,
+    text: `The second reason why I place detachment above love is this: while love leads me to endure all things for the sake of God, detachment makes me receptive to God alone. And that is the highest.`,
+    source: "Meister Eckhart",
+    tags: ["stillness"]
+  },
+  {
+    number: 2509,
+    text: `It seems to you that first there is “you,” and then you take something for yourself. Look at a whirlpool in a river: it does not exist before the water and is not a separate object - it appears at the exact second the current begins to spiral inward. In the same way, the “I” is born from the very gesture of grasping. Do not try to dissolve the owner - simply stop pulling what happens toward yourself, and the center of the spiral will vanish on its own.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2510,
+    text: `You have already learned to step back from anger and anxiety: they sting, so letting them go is easy. But the real test comes in a moment of genuine tenderness, love, or anxious care for a loved one. It is onto those warm colors that the mind quietly sticks its most expensive label: “This is the real me, this is my living heart.” Let love and care happen freely, like warmth from a stove that heats everyone in the room without demanding a receipt of ownership.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2511,
+    text: `Your body is not yours: it is a shell entrusted to you by Heaven and Earth. Your life is not yours: it is a harmony entrusted to you by Heaven and Earth.`,
+    source: "Zhuangzi",
+    tags: ["stillness"]
+  },
+  {
+    number: 2512,
+    text: `I become a transparent eyeball; I am nothing; I see all; the currents of the Universal Being circulate through me.`,
+    source: "Ralph Waldo Emerson",
+    tags: ["stillness"]
+  },
+  {
+    number: 2513,
+    text: `A boat should be in the water, but water should not be in the boat. Live in the world, but do not let the world live in you.`,
+    source: "Ramakrishna",
+    tags: ["stillness"]
+  },
+  {
+    number: 2514,
+    text: `Catch “mine” not in thought, but in the body. When something is declared yours, a slight contraction arises somewhere in the chest or belly. Notice it: all “ownership” turns out to be a tension you can simply stop maintaining.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2515,
+    text: `Loving a person and considering them “yours” are two different movements. The first warms; the second checks whether they are keeping the contract. Notice the exact moment love turns into bookkeeping.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2516,
+    text: `In a hotel, you calmly use the towel, the bed, and the view from the window without considering them yours. You can treat the body, thoughts, and feelings the same way: use them fully and never demand title deeds.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2517,
+    text: `A biography is a stack of receipts the mind issues retroactively: “this happened to me.” The experience itself never needed any receipt. Try for one minute not to issue a single one.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2518,
+    text: `The hardest thing to give up is not physical possessions, but invisible property: being right, resentment, reputation, your version of events. They cannot be measured in money, yet people fight over them harder than over an inheritance. Start the inventory with those.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2519,
+    text: `Do not rip out attachments by force. Baby teeth are not pulled with pliers: they fall out on their own. As long as you look directly at an attachment, it is already loose.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2520,
+    text: `Walk through your day as if through a museum. Sensations, thoughts, feelings are exhibits behind glass: everything is clearly visible, and your name is not on the plaque. Nothing is lost, and you can look as long as you like.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2521,
+    text: `Everything you touch as “yours” is left with fingerprints. An experience left untouched is transparent: the world is seen through it. Take your hand away, and the glass is clean again.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2522,
+    text: `Cast off body and mind, leaving not even a trace of the one who cast them off.`,
+    source: "Dogen",
+    tags: ["stillness"]
+  },
+  {
+    number: 2523,
+    text: `True awakening is not acquiring a new form, but the disappearance of every form to cling to.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2524,
+    text: `When the center from which you look at the world disappears, the world itself becomes your own face.`,
+    source: "Douglas Harding",
+    tags: ["stillness"]
+  },
+  {
+    number: 2525,
+    text: `It is not what we do once in a while that shapes our lives.
+It is what we do consistently.`,
+    source: "Tony Robbins",
+    tags: ["stillness"]
+  },
+  {
+    number: 2526,
+    text: `Diligence is the mother of good luck. A lazy person cannot catch
+even what floats right into their hands.`,
+    source: "Benjamin Franklin",
+    tags: ["stillness"]
+  },
+  {
+    number: 2527,
+    text: `The mind is like soil: if left uncultivated, it will grow
+over with weeds. And weeds do not need to be planted.`,
+    source: "Seneca",
+    tags: ["stillness"]
+  },
+  {
+    number: 2528,
+    text: `Every morning we are born again.
+What we do today is what matters most.`,
+    source: "Buddha",
+    tags: ["stillness"]
+  },
+  {
+    number: 2529,
+    text: `Practice and awakening are not two separate things. Practice itself
+is awakening happening right now.`,
+    source: "Dogen",
+    tags: ["stillness"]
+  },
+  {
+    number: 2530,
+    text: `It does not matter how slowly you go
+as long as you do not stop.`,
+    source: "Confucius",
+    tags: ["stillness"]
+  },
+  {
+    number: 2531,
+    text: `Perseverance conquers all. A drop of water hollows out
+a stone not by force, but by falling often.`,
+    source: "Ovid",
+    tags: ["stillness"]
+  },
+  {
+    number: 2532,
+    text: `Persistence makes the impossible possible.
+Patience turns a bitter fruit into a sweet one.`,
+    source: "Milarepa",
+    tags: ["stillness"]
+  },
+  {
+    number: 2533,
+    text: `When you think you are at your limit, that is not the end.
+It is the beginning of the real work. Everything before was a warm-up.`,
+    source: "David Goggins",
+    tags: ["stillness"]
+  },
+  {
+    number: 2534,
+    text: `Every saint has a past, and every sinner has a future.
+Do not stop at either one.`,
+    source: "Oscar Wilde",
+    tags: ["stillness"]
+  },
+  {
+    number: 2535,
+    text: `You did not forget the practice. You chose something else. Name it honestly -
+and next time the choice will become conscious.
+And a conscious choice is already practice.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2536,
+    text: `Five minutes today are worth more than an hour tomorrow. Tomorrow
+is a myth the mind tells laziness. Today is the only
+currency you actually have. Spend at least a coin.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2537,
+    text: `Do not compare your practice with someone else's. Do not compare
+yourself today with yesterday. The only comparison that
+makes sense: are you present right now - or not?
+Yes or no. That is the entire scale.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2538,
+    text: `You do not have to feel motivated to practice.
+Motivation is a bonus, not an entry ticket. A professional
+does not wait for inspiration. They simply sit down and do it.
+Be a professional of your stillness.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2539,
+    text: `Every time you return to practice after
+a break, it is not a failure. It is proof that inside
+you there is something that does not give up. And it is stronger
+than any laziness. Lean on it.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2540,
+    text: `For ten years you built the habit of sleepwalking. Do not expect it
+to collapse in a week. Yet every day you notice the dream
+and return, you lay one brick in a new wall.
+Keep laying them.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2541,
+    text: `Practice is not a mountain to climb. It is the floor
+to stand on. You are already on it. Simply stop
+looking for the elevator and notice you are already on the right floor.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2542,
+    text: `Do not wait for life to become calm in order to practice.
+Practice in chaos. Practice in fatigue. Practice when
+everything is on fire. True strength grows right where it is hard.
+An oak does not grow in the quiet of a greenhouse.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2543,
+    text: `You are not “wasting” time on practice. You are finding it.
+Every minute of presence is a minute you took back
+from autopilot - the very one that has been living
+your life for you for years.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2544,
+    text: `Do not turn practice into another chore to be
+“completed.” It is not a spirituality tax. It is a date
+with yourself. And you do not go on a date out of obligation.
+You go because you want to. And if you don't want to -
+you go because you love.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2545,
+    text: `You do not have to be a perfect practitioner. You have to be alive.
+Alive means sometimes forgetting, sometimes feeling lazy, sometimes
+getting angry at yourself. And returning anyway. That is the path.
+Not a straight line. A returning.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2546,
+    text: `Every time you notice you got distracted, it is not a mistake.
+It is a moment of awakening. Do not scold yourself for sleeping. Praise yourself
+for waking up. And wake up again. As many times as needed.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2547,
+    text: `Practice will not make you a different person. It will show you
+that the one you take yourself to be never existed. And that
+is not a loss. It is the greatest relief possible.
+Yet to see it, you simply have to look honestly.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2548,
+    text: `The wound is the place
+where the Light enters you.`,
+    source: "Rumi",
+    tags: ["stillness"]
+  },
+  {
+    number: 2549,
+    text: `There is nothing outside of yourself
+that can ever enable you to get better.`,
+    source: "Miyamoto Musashi",
+    tags: ["stillness"]
+  },
+  {
+    number: 2550,
+    text: `You take a shower every day,
+even when the body is not dirty.
+The mind gets dirty guaranteed:
+with thoughts, irritation, others' judgments.
+Give it a shower.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2551,
+    text: `A musician tunes the guitar before every concert,
+even if it sounded perfect yesterday.
+Tune yourself before every action.
+One minute of stillness.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2552,
+    text: `Thoughts are the current.
+Practice is the anchor.
+Not to stop the river,
+but so you are not swept away.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2553,
+    text: `Practice does not build walls against the world.
+It opens a window.
+You see all the same things,
+but with fresh air.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2554,
+    text: `Practice is not a punishment for oversleeping.
+It is a reminder that you can wake up.
+Do not scold yourself.
+Wake up.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2555,
+    text: `Practice is not an inhale, nor an effort to take in more.
+It is an exhale.
+Let go of what has accumulated.
+And it will grow lighter.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2556,
+    text: `Practice does not add anything new to you.
+It removes what is excess,
+like a sculptor chipping away marble.
+The form is already underneath.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2557,
+    text: `A heroic feat inspires once.
+A habit sustains for years.
+Do not chase a feat.
+Build a habit.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2558,
+    text: `You read books to avoid meditation.
+You listen to teachers so as not to hear yourself.
+Close the book. Turn off the screen.
+Sit facing the wall and meet the one
+you have been running from all your life.`,
+    source: "Siddharameshwar Maharaj",
+    tags: ["stillness"]
+  },
+  {
+    number: 2559,
+    text: `A sword never drawn from its scabbard rusts.
+A mind never immersed in stillness
+rots from its own thoughts.
+Train the blade of attention every day,
+or it will snap in the moment of battle.`,
+    source: "Yagyu Munenori",
+    tags: ["stillness"]
+  },
+  {
+    number: 2560,
+    text: `Laziness is the heaviest stone on the path.
+Whoever cannot lift themselves out of bed
+for morning stillness
+will never be able to lift themselves
+out of the ocean of unconsciousness.`,
+    source: "Paramahansa Yogananda",
+    tags: ["stillness"]
+  },
+  {
+    number: 2561,
+    text: `Water does not flow uphill on its own.
+If you do not apply effort to your mind,
+you will inevitably slide down into the lowest swamp
+of your habits and automatic reactions.`,
+    source: "Liezi",
+    tags: ["stillness"]
+  },
+  {
+    number: 2562,
+    text: `If you cannot sit for twenty minutes on a cushion,
+how do you expect to sit through your entire life?
+Patience in small things is the foundation
+for unshakability in great ones.`,
+    source: "Shodo Harada",
+    tags: ["stillness"]
+  },
+  {
+    number: 2563,
+    text: `The demon does not fear your grand plans of holiness.
+It fears only one thing:
+that right now you will set all affairs aside
+and sink into the silence of your heart.`,
+    source: "Anthony the Great",
+    tags: ["stillness"]
+  },
+  {
+    number: 2564,
+    text: `Practice is not a headache pill.
+It is surgery without anesthesia.
+If you are looking for spiritual comfort and relaxation,
+go to a spa. Here we cut out the ego.`,
+    source: "Kalu Rinpoche",
+    tags: ["stillness"]
+  },
+  {
+    number: 2565,
+    text: `Do not think the spiritual life is constant ecstasy.
+It is hard, sweaty labor in the mine of your own mind.
+Only one who is ready to chip away at stone day after day
+will break through to the light.`,
+    source: "Sri Aurobindo",
+    tags: ["stillness"]
+  },
+  {
+    number: 2566,
+    text: `The mind whispers: “Not today, let's just rest.”
+Answer it: “We will rest in the grave.
+Now is time for work.”
+Do not enter into debate with it.
+Just sit down and close your eyes.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2567,
+    text: `Your partner, children, and colleagues are not obstacles.
+They are your strictest teachers.
+If you cannot be aware with them,
+your meditation is merely a hallucination.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2568,
+    text: `You have already slept through half your life
+in mental fantasies.
+How many more decades are you willing to give to this sleep
+before you finally open your eyes?`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2569,
+    text: `There is no right day for practice. Practice makes the day right.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2570,
+    text: `By skipping practice, you are not skipping a ritual. You are skipping yourself.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2571,
+    text: `Discipline is a promise made to yourself yesterday, kept today.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2572,
+    text: `A person of the highest learning, upon hearing of the Tao, diligently practices it.
+A person of average learning, upon hearing of the Tao, sometimes keeps it and sometimes loses it.`,
+    source: "Lao Tzu",
+    tags: ["stillness"]
+  },
+  {
+    number: 2573,
+    text: `Whoever wishes to preserve practice, let them carefully guard the mind:
+one who does not guard the mind will not preserve practice either.`,
+    source: "Shantideva",
+    tags: ["stillness"]
+  },
+  {
+    number: 2574,
+    text: `Routine, in an intelligent person, is a sign of ambition.
+A modern Stoic knows: the surest way to discipline passion is to discipline time.`,
+    source: "W. H. Auden",
+    tags: ["stillness"]
+  },
+  {
+    number: 2575,
+    text: `Recall: have you ever once regretted practicing?
+Now count how many times you regretted not starting.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2576,
+    text: `Practice before the mind wakes up.
+Otherwise it will get up and schedule your entire day without practice.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2577,
+    text: `The hardest part is not the practice, but the walk to the cushion.
+Shorten it.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2578,
+    text: `Now is the only place where you are alive.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2579,
+    text: `Everything that is not now is imagination.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2580,
+    text: `If you want to know who you are, stop being what you think you are.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["stillness"]
+  },
+  {
+    number: 2581,
+    text: `The silence between thoughts is your true home.`,
+    source: "Adyashanti",
+    tags: ["stillness"]
+  },
+  {
+    number: 2582,
+    text: `If eternity is understood not as endless temporal duration, but as timelessness, then he lives eternally who lives in the present.`,
+    source: "Ludwig Wittgenstein",
+    tags: ["stillness"]
+  },
+  {
+    number: 2583,
+    text: `There are no dangerous thoughts; thinking itself is dangerous.`,
+    source: "Hannah Arendt",
+    tags: ["stillness"]
+  },
+  {
+    number: 2584,
+    text: `You rarely see your room or a loved one — more often you look at their yesterday's photograph in memory. Look at what is in front of you right now, and find one detail you haven't noticed before.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2585,
+    text: `Without turning your head or moving your eyes, widen your attention to the edges of your field of vision — where walls, windows, or movement on the side are visible. Anxiety is maintained by tunnel vision. The space on the sides dissolves it in three seconds.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2586,
+    text: `Don't wait for things to become quiet around you. Hear the furthest, most background sound right now — the street hum, the refrigerator working, the wind. And then notice the silent space against which this sound can be heard at all.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2587,
+    text: `Check right now: is your tongue pressed against your palate and are your teeth clenched? Let your tongue drop softly down, and let your jaw hang for a millimeter. The body is often already arguing about something your head hasn't even started thinking about yet.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2588,
+    text: `Clarity is not the duty to be crystal-clear and composed every single minute. Fog in the head, awkwardness, and confusion also happen right in reality, not outside of it. Stop treating ordinary human fatigue as a failure of practice.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2589,
+    text: `When you close your laptop, put your cup on the table, or leave the room, let that action finish completely. Do not carry an unfinished argument or an open tab as a tail into the next minute — take a step into the new space with empty hands.`,
     source: null,
     tags: ["stillness"]
   }
