@@ -17993,5 +17993,215 @@ Acórtalo.`,
     text: `Cuando cierres la laptop, pongas tu taza en la mesa o salgas de la habitación, deja que esa acción termine por completo. No cargues una discusión inconclusa o una pestaña abierta como cola hacia el siguiente minuto — da un paso hacia el nuevo espacio con las manos vacías.`,
     source: null,
     tags: ["silencio"]
+  },
+  {
+    number: 2590,
+    text: `Mejor una palabra, al oírla hallas paz, que mil palabras vacías.`,
+    source: "Dhammapada",
+    tags: ["silencio"]
+  },
+  {
+    number: 2591,
+    text: `La próxima vez que te pregunten «¿Cómo estás?», no respondas «Bien» de inmediato.
+Mira hacia adentro durante medio segundo y compruébalo de verdad.
+La mayoría de las veces resulta que no respondiste tú, sino el hábito.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2592,
+    text: `Al subir las escaleras, observa dónde está la mente: en el escalón bajo tu pie o ya arriba, en la conversación que te espera allí.
+Casi siempre está un piso por delante de ti.
+Vuelve al escalón. Es el único en el que realmente estás de pie.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2593,
+    text: `Intenta encontrar los límites de este momento: ¿cuándo comenzó y dónde terminará?
+Cuanto más atentamente busques, menos encontrarás — ni principio ni fin, solo lo que está sucediendo.
+El pasado y el futuro los has visto solo en pensamientos. En la vida nunca los has encontrado.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2594,
+    text: `Cuando se apaga el refrigerador o el ventilador en casa, de repente escuchas que zumbaba.
+Mientras el zumbido era constante, parecía no existir.
+¿Qué más en ti zumba sin parar — prisa, ligera tensión, el comentarista — y por eso no lo has oído durante mucho tiempo?`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2595,
+    text: `Te interrumpieron, y el pensamiento desapareció.
+Lo buscas con molestia, como llaves, aunque no lo inventaste tú: llegó solo y se fue solo.
+Y la vida, como ves, no se detuvo. Espera, vendrá la siguiente.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2596,
+    text: `Le das un consejo a un amigo, y sale claro y simple.
+Porque miras la situación desde afuera, sin estar en ella.
+Ese lado desde el que miras no se va a ninguna parte cuando el problema es tuyo. Simplemente olvidas volver allí.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2597,
+    text: `La resistencia es siempre máxima un minuto antes de comenzar. La mente sabe: solo un poco más, y perderá el contrôle. Siéntate, y caerá.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2598,
+    text: `Plan de hoy: sentarse, cronometrar, no iluminarse. El plan se cumplirá al cien por cien.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2599,
+    text: `¿No puedes sentarte, piernas entumecidas, cabeza zumbando? Levántate y camina cinco minutos lentamente por la habitación. La práctica no tiene por qué verse bonita ni ocurrir sobre un cojín.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2600,
+    text: `¿No lograste sentarte como planeabas? No te rindas, reduce. El cien por cien de cinco minutos es mejor que el cero por cien de media hora.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2601,
+    text: `¿Dudas de si la práctica funciona? Comprueba por acciones, no por sensaciones: ¿hiciste una pausa antes de responder, ¿subiste la voz? Esto se ve, las sensaciones mienten.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2602,
+    text: `¿Te duele la espalda? Coloca una manta doblada bajo la pelvis para que las rodillas queden más bajas que las caderas. El dolor de espalda a menudo se resuelve con la altura del asiento, no con la fuerza de voluntad.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2603,
+    text: `¿La mente corre como un cachorro? No regañes, devuelve. El cachorro no es malo, solo es curioso y aún no conoce las reglas.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2604,
+    text: `¿Te parece que lo haces mal? Revisa tres cosas: ¿recordaste la práctica hoy, ¿regresaste cuando te fuiste a los pensamientos, ¿planeas continuar mañana? Tres "sí" significa que lo haces bien.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2605,
+    text: `Una vez salió genial, luego no? Eso no es un retroceso. Una buena sesión es un regalo, una mala es entrenamiento. Los regalos no se programan.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2606,
+    text: `¿Para qué sirve todo esto, si no es para filosofía? Para reventar un poco menos a los seres queridos y notar un poco más a menudo que estás comiendo. Estos dos puntos se comprueban rápido.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2607,
+    text: `¿Miedo a volverte pasivo y no desear nada? Los deseos no irán a ninguna parte, simplemente dejarán de mandar.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2608,
+    text: `¿El crítico interior dice que todo está mal? Es ruidoso, pero no es un experto. Continúa.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 2609,
+    text: `La capacidad de volver a traer la atención errante una y otra vez — la raíz del juicio, el carácter y la voluntad.`,
+    source: "William James",
+    tags: ["silencio"]
+  },
+  {
+    number: 2610,
+    text: `La práctica es la habilidad de empezar de nuevo. Las veces que haga falta.`,
+    source: "Sharon Salzberg",
+    tags: ["silencio"]
+  },
+  {
+    number: 2611,
+    text: `Cada día o dos haz algo solo porque no te apetece. Así se mantiene la capacidad de esfuerzo.`,
+    source: "William James",
+    tags: ["silencio"]
+  },
+  {
+    number: 2612,
+    text: `Una mente errante es una mente infeliz.`,
+    source: "Killingsworth, Gilbert",
+    tags: ["silencio"]
+  },
+  {
+    number: 2613,
+    text: `Después de que yo [acción habitual], yo [acción nueva pequeña].`,
+    source: "BJ Fogg",
+    tags: ["silencio"]
+  },
+  {
+    number: 2614,
+    text: `Cada acción es un voto por quien quieres llegar a ser.`,
+    source: "James Clear",
+    tags: ["silencio"]
+  },
+  {
+    number: 2615,
+    text: `Un hábito se forma en promedio en 66 días. Rango: de 18 a 254.`,
+    source: "Philippa Lally",
+    tags: ["silencio"]
+  },
+  {
+    number: 2616,
+    text: `Lo más importante no debe depender de lo menos importante.`,
+    source: "Goethe",
+    tags: ["silencio"]
+  },
+  {
+    number: 2617,
+    text: `Después de una distracción, se necesitan en promedio veintitrés minutos para volver a la tarea.`,
+    source: "Gloria Mark",
+    tags: ["silencio"]
+  },
+  {
+    number: 2618,
+    text: `Cuatro días de práctica de veinte minutos mejoran la atención y la memoria de trabajo.`,
+    source: "Fadel Zeidan",
+    tags: ["silencio"]
+  },
+  {
+    number: 2619,
+    text: `Una tarea interrumpida permanece en la memoria hasta que se completa.`,
+    source: "Bluma Zeigarnik",
+    tags: ["silencio"]
+  },
+  {
+    number: 2620,
+    text: `Mejorando un un por ciento al día, en un año serás treinta y siete veces mejor.`,
+    source: "James Clear",
+    tags: ["silencio"]
+  },
+  {
+    number: 2621,
+    text: `La confianza en uno mismo crece a partir de pequeñas victorias experimentadas.`,
+    source: "Albert Bandura",
+    tags: ["silencio"]
+  },
+  {
+    number: 2622,
+    text: `La acción engendra confianza y coraje. ¿Quieres vencer el miedo? No te sientes en casa y no pienses en ello.`,
+    source: "Dale Carnegie",
+    tags: ["silencio"]
   }
 ];

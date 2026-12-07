@@ -17996,5 +17996,215 @@ Shorten it.`,
     text: `When you close your laptop, put your cup on the table, or leave the room, let that action finish completely. Do not carry an unfinished argument or an open tab as a tail into the next minute — take a step into the new space with empty hands.`,
     source: null,
     tags: ["stillness"]
+  },
+  {
+    number: 2590,
+    text: `Better one word, hearing which you find peace, than a thousand empty words.`,
+    source: "Dhammapada",
+    tags: ["stillness"]
+  },
+  {
+    number: 2591,
+    text: `Next time someone asks you “How are you?”, don't answer “Fine” right away.
+Look inside for half a second and check for real.
+Most of the time it turns out it wasn't you answering, but habit.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2592,
+    text: `As you climb the stairs, notice where the mind is: on the step under your foot or already upstairs, in the conversation waiting for you there.
+It's almost always one floor ahead of you.
+Return to the step. It's the only one you're actually standing on.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2593,
+    text: `Try to find the boundaries of this moment: when did it begin and where will it end?
+The more attentively you search, the less you find — neither beginning nor end, only what is happening.
+You've seen the past and future only in thoughts. In life you've never met them once.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2594,
+    text: `When the refrigerator or fan is turned off in the house, you suddenly hear that it was humming.
+While the hum was constant, it seemed not to exist.
+What else in you hums without stopping — hurry, slight tension, the commentator — and because of that you haven't heard it for a long time?`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2595,
+    text: `You were interrupted, and the thought disappeared.
+You look for it with annoyance, like keys, although you didn't come up with it: it came by itself and left by itself.
+And life, as you see, didn't stop. Wait, the next one will come.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2596,
+    text: `You give a friend advice, and it comes out clear and simple.
+Because you look at the situation from the outside, not being in it.
+That side from which you look doesn't go anywhere when the problem is yours. You just forget to return there.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2597,
+    text: `Resistance is always maximal one minute before the start. The mind knows: just a little more, and it will lose control. Sit down, and it will fall.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2598,
+    text: `Today's plan: sit down, time it, don't get enlightened. Plan will be fulfilled to a hundred percent.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2599,
+    text: `Can't sit, legs numb, head buzzing? Stand up and walk five minutes slowly around the room. Practice doesn't have to look beautiful and happen on a cushion.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2600,
+    text: `Didn't manage to sit as planned? Don't give up, reduce it. One hundred percent of five minutes is better than zero percent of half an hour.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2601,
+    text: `Doubting whether the practice works? Check by actions, not feelings: did you pause before answering, did you raise your voice. This is visible, feelings lie.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2602,
+    text: `Back hurts? Put a folded blanket under your pelvis so your knees are lower than your hips. Back pain is often solved by seat height, not willpower.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2603,
+    text: `Mind running around like a puppy? Don't scold, return. The puppy isn't evil, it's just curious and doesn't know the rules yet.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2604,
+    text: `Feels like you're doing it wrong? Check three things: did you remember the practice today, did you return when you went into thoughts, do you plan to continue tomorrow. Three "yeses" means you're doing everything right.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2605,
+    text: `Once it went great, then not? That's not a setback. A good session is a gift, a bad one is training. Gifts are not put on the schedule.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2606,
+    text: `What's all this for, if not for philosophy? To snap at loved ones a little less and notice a little more often that you're eating. These two points are checked quickly.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2607,
+    text: `Afraid you'll become passive and want nothing? Desires won't go anywhere, they'll just stop commanding.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2608,
+    text: `Inner critic says everything is wrong? He's loud, but not an expert. Continue.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 2609,
+    text: `The ability to bring wandering attention back again and again — the root of judgment, character, and will.`,
+    source: "William James",
+    tags: ["stillness"]
+  },
+  {
+    number: 2610,
+    text: `Practice is the skill of starting over. As many times as needed.`,
+    source: "Sharon Salzberg",
+    tags: ["stillness"]
+  },
+  {
+    number: 2611,
+    text: `Every day or two do something only because you don't want to. That's how the ability to make an effort is maintained.`,
+    source: "William James",
+    tags: ["stillness"]
+  },
+  {
+    number: 2612,
+    text: `A wandering mind is an unhappy mind.`,
+    source: "Killingsworth, Gilbert",
+    tags: ["stillness"]
+  },
+  {
+    number: 2613,
+    text: `After I [habitual action], I [tiny new action].`,
+    source: "BJ Fogg",
+    tags: ["stillness"]
+  },
+  {
+    number: 2614,
+    text: `Every action is a vote for who you want to become.`,
+    source: "James Clear",
+    tags: ["stillness"]
+  },
+  {
+    number: 2615,
+    text: `A habit is formed on average in 66 days. Range — from 18 to 254.`,
+    source: "Philippa Lally",
+    tags: ["stillness"]
+  },
+  {
+    number: 2616,
+    text: `The most important must not depend on the least important.`,
+    source: "Goethe",
+    tags: ["stillness"]
+  },
+  {
+    number: 2617,
+    text: `After distraction, on average it takes twenty-three minutes to return to the task.`,
+    source: "Gloria Mark",
+    tags: ["stillness"]
+  },
+  {
+    number: 2618,
+    text: `Four days of twenty-minute practice improve attention and working memory.`,
+    source: "Fadel Zeidan",
+    tags: ["stillness"]
+  },
+  {
+    number: 2619,
+    text: `An interrupted task stays in memory until completed.`,
+    source: "Bluma Zeigarnik",
+    tags: ["stillness"]
+  },
+  {
+    number: 2620,
+    text: `Improving by one percent a day, in a year you'll be thirty-seven times better.`,
+    source: "James Clear",
+    tags: ["stillness"]
+  },
+  {
+    number: 2621,
+    text: `Self-confidence grows from small experienced victories.`,
+    source: "Albert Bandura",
+    tags: ["stillness"]
+  },
+  {
+    number: 2622,
+    text: `Action breeds confidence and courage. Want to defeat fear — don't sit at home and think about it.`,
+    source: "Dale Carnegie",
+    tags: ["stillness"]
   }
 ];

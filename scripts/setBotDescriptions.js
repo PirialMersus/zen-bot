@@ -15,7 +15,7 @@ const spanishBotName = 'Punteros de claridad | Recordatorios';
 const englishDescription = `This bot is designed to gently bring you back to clarity.
 
 What's inside:
-🧘‍♂️ 1,000+ non-duality pointers (Nisargadatta, Ramana Maharshi, Papaji, Tolle, Spira) anytime at a tap.
+🧘‍♂️ 2600+ non-duality pointers (Nisargadatta, Ramana Maharshi, Papaji, Tolle, Spira, Andrey Veretenikov, Jed McKenna) anytime at a tap.
 ⏳ Smart reminders — texts, photos, or videos with flexible intervals.
 🌙 Quiet Hours — respects your sleep at night.
 🗑 Auto-clean mode — keeps chat distraction-free.
@@ -25,7 +25,7 @@ Press "Start" below to begin 👇`;
 const russianDescription = `Этот бот создан, чтобы мягко возвращать тебя в состояние ясности.
 
 Что внутри:
-🧘‍♂️ 1000+ указателей недвойственности (Нисаргадатта, Рамана Махарши, Пападжи, Толле, Спайра) — в любой момент.
+🧘‍♂️ 2600+ указателей недвойственности (Нисаргадатта, Рамана Махарши, Пападжи, Толле, Спайра, Андрей Веретенников, Джед Маккена) — в любой момент.
 ⏳ Умные напоминания — фразы, фото или видео с любой частотой.
 🌙 Режим «Не беспокоить» — молчит ночью.
 🗑 Автоудаление — чат не захламляется.
@@ -35,7 +35,7 @@ const russianDescription = `Этот бот создан, чтобы мягко 
 const ukrainianDescription = `Цей бот створений, щоб м'яко повертати тебе у стан ясності.
 
 Що всередині:
-🧘‍♂️ 1000+ вказівників недвоїстості (Нісаргадатта, Рамана Махарші, Пападжі, Толле, Спайра) — у будь-який момент.
+🧘‍♂️ 2600+ вказівників недвоїстості (Нісаргадатта, Рамана Махарші, Пападжі, Толле, Спайра, Андрій Веретенніков, Джед Маккена) — у будь-який момент.
 ⏳ Розумні нагадування — фрази, фото або відео з будь-якою частотою.
 🌙 Режим «Не турбувати» — мовчить уночі.
 🗑 Автовидалення — чат не захаращується.
@@ -45,7 +45,7 @@ const ukrainianDescription = `Цей бот створений, щоб м'яко
 const spanishDescription = `Este bot está creado para devolverte suavemente al estado de claridad.
 
 Qué hay dentro:
-🧘‍♂️ Más de 1000 punteros de no-dualidad (Nisargadatta, Ramana Maharshi, Papaji, Tolle, Spira) en cualquier momento.
+🧘‍♂️ Más de 2600 punteros de no-dualidad (Nisargadatta, Ramana Maharshi, Papaji, Tolle, Spira, Andrey Veretenikov, Jed McKenna) en cualquier momento.
 ⏳ Recordatorios inteligentes: frases, fotos o videos con cualquier frecuencia.
 🌙 Modo «No molestar»: silencio durante la noche.
 🗑 Autoeliminación: el chat se mantiene despejado.
