@@ -279,7 +279,7 @@ You grow tired not because you lack energy, but because you experience yourself 
   },
   {
     number: 27,
-    text: `There is a word that brings you home and sets life right again. That word is "Untouchedness".`,
+    text: `There is a word that brings you home and sets life right again. That word is “Untouchedness”.`,
     source: "Want Clarity",
     tags: ["stillness"]
   },
@@ -3503,7 +3503,7 @@ Investigate where you find the time you supposedly need to return to.`,
   {
     number: 431,
     text: `The habitual mind claims even liberation as its own.
-Notice how the thought arises: "This happened/is happening to me."`,
+Notice how the thought arises: “This happened/is happening to me.”`,
     source: null,
     tags: ["stillness"]
   },
@@ -3739,7 +3739,7 @@ Notice how it feels, how it changes, and what makes it seem so convincing.`,
   },
   {
     number: 467,
-    text: `You do not need to ask "who am I?" every second. Sometimes it is enough to see how a thought, a sensation, and an action arise without a prior inner commentary.`,
+    text: `You do not need to ask “who am I?” every second. Sometimes it is enough to see how a thought, a sensation, and an action arise without a prior inner commentary.`,
     source: null,
     tags: ["stillness"]
   },
@@ -4081,7 +4081,7 @@ Stop constantly modeling the next step and leave attention with the present fact
   {
     number: 520,
     text: `Physical pain is simply a biological signal.
-Suffering appears only together with the tale: "this is happening to me."`,
+Suffering appears only together with the tale: “this is happening to me.”`,
     source: null,
     tags: ["stillness"]
   },
@@ -4143,7 +4143,7 @@ Everything happens within you.`,
   },
   {
     number: 530,
-    text: `Do not try to "live in the present moment."
+    text: `Do not try to “live in the present moment.”
 The present moment is a concept of the mind.
 Perception simply happens, without timestamps.`,
     source: null,
@@ -4157,8 +4157,8 @@ Perception simply happens, without timestamps.`,
   },
   {
     number: 532,
-    text: `Every time you say "I am not the body," you create a new image that supposedly is not the body.
-Discard the very concept of "I."`,
+    text: `Every time you say “I am not the body,” you create a new image that supposedly is not the body.
+Discard the very concept of “I.”`,
     source: null,
     tags: ["stillness"]
   },
@@ -4193,8 +4193,8 @@ from time to time, but never move toward it.`,
   },
   {
     number: 537,
-    text: `There is no "doer" inside.
-Action occurs, a decision is formed, and then the mind comes running with the shout: "I decided this."`,
+    text: `There is no “doer” inside.
+Action occurs, a decision is formed, and then the mind comes running with the shout: “I decided this.”`,
     source: null,
     tags: ["stillness"]
   },
@@ -4206,8 +4206,8 @@ Action occurs, a decision is formed, and then the mind comes running with the sh
   },
   {
     number: 539,
-    text: `Do not try to expand your "I" to the size of the Absolute - that is simply the ego inflating itself.
-Discard the initial "I."`,
+    text: `Do not try to expand your “I” to the size of the Absolute - that is simply the ego inflating itself.
+Discard the initial “I.”`,
     source: null,
     tags: ["stillness"]
   },
@@ -4243,7 +4243,7 @@ Discard the initial "I."`,
   },
   {
     number: 545,
-    text: `Every time the timer beeps, do not look for deep states, but simply remember: everything is, while "I" am not.`,
+    text: `Every time the timer beeps, do not look for deep states, but simply remember: everything is, while “I” am not.`,
     source: null,
     tags: ["stillness"]
   },
@@ -4364,10 +4364,10 @@ Do not strive to obtain what is absent, and do not reject what comes.`,
   },
   {
     number: 565,
-    text: `Make the inquiry, together with the wise, into these questions the work of your whole life: "What am I?
+    text: `Make the inquiry, together with the wise, into these questions the work of your whole life: “What am I?
 What are visible objects?
 What are life and the living soul?
-How and from where do they arise?"`,
+How and from where do they arise?”`,
     source: "Yoga Vasistha",
     tags: ["stillness"]
   },
@@ -4599,7 +4599,7 @@ Notice that the story itself exists as a thought right now.`,
   {
     number: 603,
     text: `For a long time you have been a prisoner of identification with the body.
-Sever this bond with the knowledge: "I am awareness."`,
+Sever this bond with the knowledge: “I am awareness.”`,
     source: "Ashtavakra Gita, I.14",
     tags: ["stillness"]
   },
@@ -5125,8 +5125,8 @@ Investigate the changing nature of these states, and do not rush to identify you
   },
   {
     number: 684,
-    text: `"Only Consciousness is alive.
-Everything objective is dead and inert."`,
+    text: `“Only Consciousness is alive.
+Everything objective is dead and inert.”`,
     source: "Sri Atmananda Krishna Menon",
     tags: ["stillness"]
   },
@@ -5230,7 +5230,7 @@ Do not turn awakening into a dream of some future event. Be attentive to reality
   },
   {
     number: 700,
-    text: `Ask yourself: "Am I aware?"
+    text: `Ask yourself: “Am I aware?”
 Do not answer in words.
 Simply stop and recognize immediate presence.`,
     source: "Sailor Bob Adamson",
@@ -5860,7 +5860,7 @@ Every anxiety is an opportunity to see the mechanism of identification.`,
     text: `Stop piecing yourself together through a stream of thoughts
 and allow yourself simply to be what you are.
 
-When mental activity in maintaining the image of "I" ceases,
+When mental activity in maintaining the image of “I” ceases,
 immense energy is released,
 naturally giving birth to peace and bliss.`,
     source: "Want Clarity",
@@ -6219,7 +6219,7 @@ Do not hand another person control over your attention.`,
   },
   {
     number: 852,
-    text: `Name three situations in which you most often lose clarity. Do not say "life as a whole." Name specific situations.`,
+    text: `Name three situations in which you most often lose clarity. Do not say “life as a whole.” Name specific situations.`,
     source: null,
     tags: ["stillness"]
   },
@@ -6385,7 +6385,7 @@ See the false as false - and the war is over.`,
   },
   {
     number: 878,
-    text: `There is no "higher self." Where there is Truth, there is no "you."`,
+    text: `There is no “higher self.” Where there is Truth, there is no “you.”`,
     source: "Jed McKenna",
     tags: ["stillness"]
   },
@@ -6433,7 +6433,7 @@ See the false as false - and the war is over.`,
   },
   {
     number: 886,
-    text: `There is no separate "I", and nothing to realize. To realize that there is nothing to achieve - that is realization.`,
+    text: `There is no separate “I”, and nothing to realize. To realize that there is nothing to achieve - that is realization.`,
     source: "U. G. Krishnamurti",
     tags: ["stillness"]
   },
@@ -6684,7 +6684,7 @@ Do not walk away.`,
   },
   {
     number: 927,
-    text: `Before falling asleep, ask just one question: what happened today without "me"?`,
+    text: `Before falling asleep, ask just one question: what happened today without “me”?`,
     source: null,
     tags: ["stillness"]
   },
@@ -6765,7 +6765,7 @@ Do not accept it as payment.`,
   },
   {
     number: 940,
-    text: `Enlightenment is not "another state I haven't seen yet." It is the end of the one who collects states.`,
+    text: `Enlightenment is not “another state I haven't seen yet.” It is the end of the one who collects states.`,
     source: null,
     tags: ["stillness"]
   },
@@ -6790,14 +6790,14 @@ Rehearse.`,
   },
   {
     number: 944,
-    text: `You do not "lose awareness." You notice the loss - and that noticing is awareness itself.
+    text: `You do not “lose awareness.” You notice the loss - and that noticing is awareness itself.
 Do not miss it a second time.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 945,
-    text: `Tomorrow you will be whoever you are today - until you check whether the one who "was" ever existed at all.`,
+    text: `Tomorrow you will be whoever you are today - until you check whether the one who “was” ever existed at all.`,
     source: null,
     tags: ["stillness"]
   },
@@ -6858,7 +6858,7 @@ Practice will finish you.`,
   },
   {
     number: 955,
-    text: `You are not postponing practice because you "haven't understood yet." You "haven't understood yet" because you are postponing practice.`,
+    text: `You are not postponing practice because you “haven't understood yet.” You “haven't understood yet” because you are postponing practice.`,
     source: null,
     tags: ["stillness"]
   },
@@ -6882,7 +6882,7 @@ Practice will finish you.`,
   },
   {
     number: 959,
-    text: `The question "how is my state?" is already a state. Who is asking it?`,
+    text: `The question “how is my state?” is already a state. Who is asking it?`,
     source: null,
     tags: ["stillness"]
   },
@@ -6925,7 +6925,7 @@ The answer shows who is practicing.`,
   },
   {
     number: 966,
-    text: `Behind every "I finally got it," the mind lays a foundation and moves in.
+    text: `Behind every “I finally got it,” the mind lays a foundation and moves in.
 Do not build. Understanding is nobody's property.`,
     source: null,
     tags: ["stillness"]
@@ -6956,13 +6956,13 @@ Do not build. Understanding is nobody's property.`,
   },
   {
     number: 971,
-    text: `If practice "isn't working," examine what you were counting on. Expectation is the mind's rake.`,
+    text: `If practice “isn't working,” examine what you were counting on. Expectation is the mind's rake.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 972,
-    text: `Your phone is the most honest coach: every time you reach for it mindlessly, the mind confesses, "I cannot bear myself." Listen to that confession.`,
+    text: `Your phone is the most honest coach: every time you reach for it mindlessly, the mind confesses, “I cannot bear myself.” Listen to that confession.`,
     source: null,
     tags: ["stillness"]
   },
@@ -6975,25 +6975,25 @@ Give one of them to practice.`,
   },
   {
     number: 974,
-    text: `The mind sells you "I'll start on Monday." The mind does not live in any Monday.`,
+    text: `The mind sells you “I'll start on Monday.” The mind does not live in any Monday.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 975,
-    text: `You don't need a "deep" practice. You need to stop being superficial with yourself.`,
+    text: `You don't need a “deep” practice. You need to stop being superficial with yourself.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 976,
-    text: `When the mind says "I already know this," it means you read it but never tested it. Knowledge without verification is just an ornament for the ego.`,
+    text: `When the mind says “I already know this,” it means you read it but never tested it. Knowledge without verification is just an ornament for the ego.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 977,
-    text: `Every time you catch yourself thinking "I am already practicing," ask: who exactly is practicing?
+    text: `Every time you catch yourself thinking “I am already practicing,” ask: who exactly is practicing?
 Right now.`,
     source: null,
     tags: ["stillness"]
@@ -7144,7 +7144,7 @@ Get to know him before the chores are done.`,
   },
   {
     number: 1001,
-    text: `The mind says "not yet time." Time is what disappears when you disappear.
+    text: `The mind says “not yet time.” Time is what disappears when you disappear.
 Find it.`,
     source: null,
     tags: ["stillness"]
@@ -7165,7 +7165,7 @@ Do not rush it.`,
   },
   {
     number: 1004,
-    text: `Pain says "this is with me." Silence says "this." Listen to both - and choose the one that requires no choosing.`,
+    text: `Pain says “this is with me.” Silence says “this.” Listen to both - and choose the one that requires no choosing.`,
     source: null,
     tags: ["stillness"]
   },
@@ -7209,7 +7209,7 @@ Find the only place where nothing is born.`,
   },
   {
     number: 1011,
-    text: `Your suffering is a precise portrait of your "I." Turn the portrait toward yourself.`,
+    text: `Your suffering is a precise portrait of your “I.” Turn the portrait toward yourself.`,
     source: null,
     tags: ["stillness"]
   },
@@ -7247,7 +7247,7 @@ See who looks away first.`,
   },
   {
     number: 1017,
-    text: `Do not say "I understood." Say: "understanding." And notice who has been left unemployed.`,
+    text: `Do not say “I understood.” Say: “understanding.” And notice who has been left unemployed.`,
     source: null,
     tags: ["stillness"]
   },
@@ -7386,7 +7386,7 @@ Any chore done this way is meditation.`,
   },
   {
     number: 1039,
-    text: `"I'll start on Monday" is the mind's favorite lie, with which it kills your aliveness every day. Tomorrow does not exist; there is only the raw friction of the present moment.`,
+    text: `“I'll start on Monday” is the mind's favorite lie, with which it kills your aliveness every day. Tomorrow does not exist; there is only the raw friction of the present moment.`,
     source: null,
     tags: ["stillness"]
   },
@@ -7398,7 +7398,7 @@ Any chore done this way is meditation.`,
   },
   {
     number: 1041,
-    text: `You call it "trusting the flow" when you're simply too lazy to look your own inertia in the face. That is not surrender to being; it is surrender to mediocrity.`,
+    text: `You call it “trusting the flow” when you're simply too lazy to look your own inertia in the face. That is not surrender to being; it is surrender to mediocrity.`,
     source: null,
     tags: ["stillness"]
   },
@@ -7423,7 +7423,7 @@ Any chore done this way is meditation.`,
   {
     number: 1045,
     text: `Stop bargaining with your laziness.
-The mind loves debates about whether "today is a good day for practice."
+The mind loves debates about whether “today is a good day for practice.”
 For the ego, the day of its demise is never a convenient one.`,
     source: null,
     tags: ["stillness"]
@@ -7455,7 +7455,7 @@ Exactly: that ancient survival algorithm that has driven you in circles of resen
   },
   {
     number: 1050,
-    text: `Your favorite excuse is "I need a rest."
+    text: `Your favorite excuse is “I need a rest.”
 A corpse rests forever.
 While you breathe, be alive or stop pretending to be a seeker.`,
     source: null,
@@ -7489,7 +7489,7 @@ The matrix adores submissive elders.`,
   },
   {
     number: 1055,
-    text: `You fear losing your "uniqueness," even though your individuality is just a worn-out record playing other people's traumas and fears.`,
+    text: `You fear losing your “uniqueness,” even though your individuality is just a worn-out record playing other people's traumas and fears.`,
     source: null,
     tags: ["stillness"]
   },
@@ -7507,7 +7507,7 @@ The matrix adores submissive elders.`,
   },
   {
     number: 1058,
-    text: `The mind whispers: "Let's analyze why I feel so sluggish today." The seeker replies: "There is no sluggish one," - and does what must be done.`,
+    text: `The mind whispers: “Let's analyze why I feel so sluggish today.” The seeker replies: “There is no sluggish one,” - and does what must be done.`,
     source: null,
     tags: ["stillness"]
   },
@@ -7526,7 +7526,7 @@ Stop turning away the moment it gets hot.`,
   },
   {
     number: 1061,
-    text: `Stop calling procrastination "intuitive relaxation."
+    text: `Stop calling procrastination “intuitive relaxation.”
 Your body wants to idle; your true nature demands a breakthrough.
 Choose consciously.`,
     source: null,
@@ -7552,7 +7552,7 @@ Choose consciously.`,
   },
   {
     number: 1065,
-    text: `Do not look for "peace of mind." A mind at peace is merely a sleeping predator.
+    text: `Do not look for “peace of mind.” A mind at peace is merely a sleeping predator.
 Seek that which sees the mind itself.`,
     source: null,
     tags: ["stillness"]
@@ -7625,8 +7625,8 @@ Do not fall for its bargaining - practice through reluctance.`,
   {
     number: 1076,
     text: `Every time you postpone contemplation for cheap dopamine, the mind checks a bold box:
-"This guy is back on the leash again.
-Let's continue the game."`,
+“This guy is back on the leash again.
+Let's continue the game.”`,
     source: null,
     tags: ["stillness"]
   },
@@ -7668,7 +7668,7 @@ Let's continue the game."`,
   },
   {
     number: 1083,
-    text: `If you meet the concept of "enlightenment" on the way, kill it. Any mental image of a goal becomes your greatest obstacle.`,
+    text: `If you meet the concept of “enlightenment” on the way, kill it. Any mental image of a goal becomes your greatest obstacle.`,
     source: "Huangbo",
     tags: ["stillness"]
   },
@@ -7711,7 +7711,7 @@ but about presence that shines through any dynamic of states.`,
 in the process of thinking, even when it is suffering or sorrow.
 
 It is this craving for the micro-pleasure
-of feeling yourself to be the "thinker" that constantly pulls you
+of feeling yourself to be the “thinker” that constantly pulls you
 back into identification.`,
     source: "Want Clarity",
     tags: ["stillness"]
@@ -7729,14 +7729,14 @@ Someone might say, the character. But there is no character either. There is onl
   },
   {
     number: 1091,
-    text: `There is perception, and there is perception from the perspective of "I". The latter is a limitation of perception to "I".
-To remain as perception, one must perceive the perception from the perspective of "I".`,
+    text: `There is perception, and there is perception from the perspective of “I”. The latter is a limitation of perception to “I”.
+To remain as perception, one must perceive the perception from the perspective of “I”.`,
     source: "Want Clarity",
     tags: ["stillness"]
   },
   {
     number: 1092,
-    text: `As soon as the thought "later" appears, don't argue with it. Take one step toward your practice before the next thought appears.
+    text: `As soon as the thought “later” appears, don't argue with it. Take one step toward your practice before the next thought appears.
 Procrastination feeds on discussion.`,
     source: null,
     tags: ["stillness"]
@@ -7760,14 +7760,14 @@ Don't turn another impulse into another wasted minute.`,
   },
   {
     number: 1095,
-    text: `Before distracting or entertaining yourself, ask: "What exactly am I looking for right now?" Don't settle for the answer "rest." Identify the real need. What are you trying to escape from?`,
+    text: `Before distracting or entertaining yourself, ask: “What exactly am I looking for right now?” Don't settle for the answer “rest.” Identify the real need. What are you trying to escape from?`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1096,
     text: `Don't start your day with a stream of other people's information.
-Before letting other people's thoughts into your head, investigate the very sensation of "I woke up."`,
+Before letting other people's thoughts into your head, investigate the very sensation of “I woke up.”`,
     source: null,
     tags: ["stillness"]
   },
@@ -7836,7 +7836,7 @@ Pause for a moment and discover what you're seeking beyond nourishment.`,
   },
   {
     number: 1106,
-    text: `Every desire promises: "Do this - and it will get better."
+    text: `Every desire promises: “Do this - and it will get better.”
 Test that promise. What exactly is being sought?
 And who is supposed to feel better?`,
     source: null,
@@ -7938,7 +7938,7 @@ Ask yourself: if this were your last day, would you be sitting here exactly as y
   },
   {
     number: 1121,
-    text: `Gurdjieff called it the only miracle available to human beings: a person is capable of anything. Every time you say "I can't," you trade that miracle for the comfort of an excuse.`,
+    text: `Gurdjieff called it the only miracle available to human beings: a person is capable of anything. Every time you say “I can't,” you trade that miracle for the comfort of an excuse.`,
     source: "Gurdjieff",
     tags: ["stillness"]
   },
@@ -7952,20 +7952,20 @@ Good. Irritation is a tentacle pulling you out of automatic behavior. Who gave t
   {
     number: 1123,
     text: `You want motivation?
-Here it is: you have already spent so many days on everything except what matters most. Every new day that begins with the same "later" is not a repetition - it is a deeper surrender.`,
+Here it is: you have already spent so many days on everything except what matters most. Every new day that begins with the same “later” is not a repetition - it is a deeper surrender.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1124,
-    text: `Nietzsche: "What does not kill me makes me stronger."
+    text: `Nietzsche: “What does not kill me makes me stronger.”
 But this applies to someone who willingly walks toward what challenges them. A person who merely survives through inaction does not become stronger - only quieter.`,
     source: "Nietzsche",
     tags: ["stillness"]
   },
   {
     number: 1125,
-    text: `Bruce Lee: "Don't think. Feel. It is like a finger pointing away to the moon. Do not concentrate on the finger, or you will miss all that heavenly glory."
+    text: `Bruce Lee: “Don't think. Feel. It is like a finger pointing away to the moon. Do not concentrate on the finger, or you will miss all that heavenly glory.”
 Stop thinking about the practice. Do it.`,
     source: "Bruce Lee",
     tags: ["stillness"]
@@ -7980,13 +7980,13 @@ Take back at least your morning. Make the first hour of the day yours, and the r
   {
     number: 1127,
     text: `Steve Jobs asked himself every morning: if today were the last day of my life, would I want to do what I am about to do today?
-When the answer is "no" for too many days in a row, it is time to change something.`,
+When the answer is “no” for too many days in a row, it is time to change something.`,
     source: "Steve Jobs",
     tags: ["stillness"]
   },
   {
     number: 1128,
-    text: `Milarepa said: "Last year, I thought about meditating. Today, I meditate."
+    text: `Milarepa said: “Last year, I thought about meditating. Today, I meditate.”
 Between those two sentences lies a year lost to overthinking.`,
     source: "Milarepa",
     tags: ["stillness"]
@@ -8014,7 +8014,7 @@ Count. Act.`,
   },
   {
     number: 1132,
-    text: `One day you will lie in a hospital bed, and the doctor will utter a phrase after which all your "laters" become "nevers."
+    text: `One day you will lie in a hospital bed, and the doctor will utter a phrase after which all your “laters” become “nevers.”
 You don't need to wait for that bed. Say that phrase to yourself now.`,
     source: null,
     tags: ["stillness"]
@@ -8028,7 +8028,7 @@ You can stand in the middle of a storm without allowing it to settle inside you.
   },
   {
     number: 1134,
-    text: `Arnold Schwarzenegger: "You have two voices. One says: give up, you're tired. The other: one more rep."
+    text: `Arnold Schwarzenegger: “You have two voices. One says: give up, you're tired. The other: one more rep.”
 The voice you obey most often is the one that eventually becomes you.`,
     source: "Arnold Schwarzenegger",
     tags: ["stillness"]
@@ -8042,7 +8042,7 @@ One honest day. That may be enough to see what your life was before it.`,
   },
   {
     number: 1136,
-    text: `You ask yourself: "Why am I doing this?" Because a year from now, you will either thank yourself for this day or ask "why?" all over again. Only the question will weigh more heavily.`,
+    text: `You ask yourself: “Why am I doing this?” Because a year from now, you will either thank yourself for this day or ask “why?” all over again. Only the question will weigh more heavily.`,
     source: null,
     tags: ["stillness"]
   },
@@ -8076,7 +8076,7 @@ Take your morning back.`,
   },
   {
     number: 1141,
-    text: `Practice first, then email. Practice first, then news. Practice first, then everything else. Never the reverse - otherwise "everything else" will consume everything.`,
+    text: `Practice first, then email. Practice first, then news. Practice first, then everything else. Never the reverse - otherwise “everything else” will consume everything.`,
     source: null,
     tags: ["stillness"]
   },
@@ -8101,7 +8101,7 @@ Not for a result. Simply so the mind does not begin your day.`,
   },
   {
     number: 1145,
-    text: `Set three alarms a day with one word: "Stop." Not for meditation. Simply to notice three times where attention is resting right now.`,
+    text: `Set three alarms a day with one word: “Stop.” Not for meditation. Simply to notice three times where attention is resting right now.`,
     source: null,
     tags: ["stillness"]
   },
@@ -8126,7 +8126,7 @@ One breath. Start with a single breath.`,
   },
   {
     number: 1149,
-    text: `You did not "forget" about the practice. You chose your phone, conversation, food, sleep, drama. Call it a choice - and it becomes yours. And what is yours, you can change.`,
+    text: `You did not “forget” about the practice. You chose your phone, conversation, food, sleep, drama. Call it a choice - and it becomes yours. And what is yours, you can change.`,
     source: null,
     tags: ["stillness"]
   },
@@ -8165,7 +8165,7 @@ Do not compensate and do not repent. The rule: never miss more than one. Two mis
   },
   {
     number: 1155,
-    text: `Forbid yourself from saying "now is not the time." Replace it with: "what single minute of practice can this exact moment offer?" There is always an answer.`,
+    text: `Forbid yourself from saying “now is not the time.” Replace it with: “what single minute of practice can this exact moment offer?” There is always an answer.`,
     source: null,
     tags: ["stillness"]
   },
@@ -8209,7 +8209,7 @@ You are not caught between them.`,
   },
   {
     number: 1162,
-    text: `Turn fatigue into a signal, not an excuse. Fatigue is when the familiar "I" begins to fracture. The perfect moment to look and see who is tired.`,
+    text: `Turn fatigue into a signal, not an excuse. Fatigue is when the familiar “I” begins to fracture. The perfect moment to look and see who is tired.`,
     source: null,
     tags: ["stillness"]
   },
@@ -8228,7 +8228,7 @@ Pay immediately: lie down - stand up - sit down.`,
   },
   {
     number: 1165,
-    text: `Sit down and say aloud: "Today, practice matters more than my mood, my tasks, and my relationships." If that feels shameful, you are living in reverse.`,
+    text: `Sit down and say aloud: “Today, practice matters more than my mood, my tasks, and my relationships.” If that feels shameful, you are living in reverse.`,
     source: null,
     tags: ["stillness"]
   },
@@ -8248,7 +8248,7 @@ The evening has no voting rights.`,
   },
   {
     number: 1168,
-    text: `Make a list of ten things that "interfere with practice." Now rewrite it: "ten things I choose instead of practice." Reads differently, doesn't it?`,
+    text: `Make a list of ten things that “interfere with practice.” Now rewrite it: “ten things I choose instead of practice.” Reads differently, doesn't it?`,
     source: null,
     tags: ["stillness"]
   },
@@ -8300,7 +8300,7 @@ A conscious refusal is better than a hundred unconscious ones.`,
   },
   {
     number: 1176,
-    text: `Every time you catch yourself thinking "there is no time," stop and take one breath slower than usual.
+    text: `Every time you catch yourself thinking “there is no time,” stop and take one breath slower than usual.
 Just one. Now there was time. Remember that feeling.`,
     source: null,
     tags: ["stillness"]
@@ -8314,7 +8314,7 @@ Do not avoid difficult days - they are your training ground, not your excuse.`,
   },
   {
     number: 1178,
-    text: `The mind says: "practice can wait, first I will deal with life." Life is the sorting out. Practice is the place from which it is sorted.
+    text: `The mind says: “practice can wait, first I will deal with life.” Life is the sorting out. Practice is the place from which it is sorted.
 You have mistaken the address again.`,
     source: null,
     tags: ["stillness"]
@@ -8328,7 +8328,7 @@ Laziness is a landscape. Change the landscape, do not try to be a hero.`,
   },
   {
     number: 1180,
-    text: `Today, don't do anything "spiritual." Simply do everything ten percent slower: eat, write, speak, walk.
+    text: `Today, don't do anything “spiritual.” Simply do everything ten percent slower: eat, write, speak, walk.
 Slowness does not require time - it requires a master.`,
     source: null,
     tags: ["stillness"]
@@ -8355,14 +8355,14 @@ The mind dislikes what cannot be purchased.`,
   },
   {
     number: 1184,
-    text: `Do not abandon practice because "it is not working." People abandon what has already worked. Practice that "does not work" is the only real one.
+    text: `Do not abandon practice because “it is not working.” People abandon what has already worked. Practice that “does not work” is the only real one.
 The rest is rehearsing an image.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1185,
-    text: `Say "no" to one task today - and give that freed minute to practice. That is what priority looks like not in your head, but in action.`,
+    text: `Say “no” to one task today - and give that freed minute to practice. That is what priority looks like not in your head, but in action.`,
     source: null,
     tags: ["stillness"]
   },
@@ -8409,20 +8409,20 @@ Hours spent asleep on autopilot can never be reclaimed by any practice.`,
   {
     number: 1192,
     text: `Practice is not a supplement to your day like vitamins. Practice is the fabric from which the day is woven.
-If it is a "supplement" - weave at least one hour out of it.
+If it is a “supplement” - weave at least one hour out of it.
 See what remains.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1193,
-    text: `For a week, do not track your practice - track its killers: the exact moment when "now" turned into "later." Catch that moment once, and you will see the killer face to face.`,
+    text: `For a week, do not track your practice - track its killers: the exact moment when “now” turned into “later.” Catch that moment once, and you will see the killer face to face.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1194,
-    text: `When everything falls apart, do not wait for "better times for practice." The crumbling is the practice arriving early as an unexpected guest.
+    text: `When everything falls apart, do not wait for “better times for practice.” The crumbling is the practice arriving early as an unexpected guest.
 Meet it at the door.`,
     source: null,
     tags: ["stillness"]
@@ -8583,7 +8583,7 @@ from self-importance and the hustle of life.`,
   },
   {
     number: 1219,
-    text: `Even if you "slept through" the whole day - the moment you notice it, you are already awake.`,
+    text: `Even if you “slept through” the whole day - the moment you notice it, you are already awake.`,
     source: null,
     tags: ["stillness"]
   },
@@ -10123,7 +10123,7 @@ Choose right now.`,
   },
   {
     number: 1461,
-    text: `Every time the mind demands new agitation or entertainment, strike at this impulse with the question: «Who demands this right now?»`,
+    text: `Every time the mind demands new agitation or entertainment, strike at this impulse with the question: “Who demands this right now?”`,
     source: "Sri Shankaracharya",
     tags: ["stillness"]
   },
@@ -10183,7 +10183,7 @@ Choose right now.`,
   },
   {
     number: 1471,
-    text: `Hold attention on the pure perception of «I am» before any mental concepts adhere to it.`,
+    text: `Hold attention on the pure perception of “I am” before any mental concepts adhere to it.`,
     source: "Sri Shankaracharya",
     tags: ["stillness"]
   },
@@ -10213,7 +10213,7 @@ Choose right now.`,
   },
   {
     number: 1476,
-    text: `Whenever the sense of «I am the doer» arises, shift focus to the fact that everything happens spontaneously within the space of consciousness.`,
+    text: `Whenever the sense of “I am the doer” arises, shift focus to the fact that everything happens spontaneously within the space of consciousness.`,
     source: "Sri Shankaracharya",
     tags: ["stillness"]
   },
@@ -10255,7 +10255,7 @@ Choose right now.`,
   },
   {
     number: 1483,
-    text: `Use the method of disidentification: for every internal movement (pain, fear, desire), silently note: «This is observed, but this is not me.»`,
+    text: `Use the method of disidentification: for every internal movement (pain, fear, desire), silently note: “This is observed, but this is not me.”`,
     source: "Sri Shankaracharya",
     tags: ["stillness"]
   },
@@ -10273,13 +10273,13 @@ Choose right now.`,
   },
   {
     number: 1486,
-    text: `Turn routine actions into a practice of presence, completely erasing the divide between «meditation» and «life.»`,
+    text: `Turn routine actions into a practice of presence, completely erasing the divide between “meditation” and “life.”`,
     source: "Sri Shankaracharya",
     tags: ["stillness"]
   },
   {
     number: 1487,
-    text: `Wash away any display of mental pride with the question: «By whom was this knowledge acquired, and to whom does it belong?»`,
+    text: `Wash away any display of mental pride with the question: “By whom was this knowledge acquired, and to whom does it belong?”`,
     source: "Sri Shankaracharya",
     tags: ["stillness"]
   },
@@ -10423,7 +10423,7 @@ Choose right now.`,
   },
   {
     number: 1511,
-    text: `Drop the burden of accumulated memories and projections, sinking into the pure, resonant space of the wordless «now.»`,
+    text: `Drop the burden of accumulated memories and projections, sinking into the pure, resonant space of the wordless “now.”`,
     source: "Sri Shankaracharya",
     tags: ["stillness"]
   },
@@ -10495,7 +10495,7 @@ Choose right now.`,
   },
   {
     number: 1523,
-    text: `Stop clinging to mental constructs of time and space; plunge into the absolute «now,» where there is no movement whatsoever.`,
+    text: `Stop clinging to mental constructs of time and space; plunge into the absolute “now,” where there is no movement whatsoever.`,
     source: "Sri Shankaracharya",
     tags: ["stillness"]
   },
@@ -10566,7 +10566,7 @@ your capacity for discernment and sobriety.
 
 Awareness is not a pursuit of ecstatic states,
 but the capacity to remain in inquiry, even when the mind demands
-another scoop of "spiritual ice cream."`,
+another scoop of “spiritual ice cream.”`,
     source: "Want Clarity",
     tags: ["stillness"]
   },
@@ -10650,13 +10650,13 @@ another scoop of "spiritual ice cream."`,
   },
   {
     number: 1548,
-    text: `Observe how all pain or discomfort loses its edge once you stop labeling them as «mine» and fighting them.`,
+    text: `Observe how all pain or discomfort loses its edge once you stop labeling them as “mine” and fighting them.`,
     source: "Sri Shankaracharya",
     tags: ["stillness"]
   },
   {
     number: 1549,
-    text: `Erase every trace of mental conceit and «knowing» the very instant they try to claim ground.`,
+    text: `Erase every trace of mental conceit and “knowing” the very instant they try to claim ground.`,
     source: "Sri Shankaracharya",
     tags: ["stillness"]
   },
@@ -10692,7 +10692,7 @@ another scoop of "spiritual ice cream."`,
   },
   {
     number: 1555,
-    text: `Notice every time the mind attempts to cling to the status of a «disciple» or «seeker,» and shed that disguise.`,
+    text: `Notice every time the mind attempts to cling to the status of a “disciple” or “seeker,” and shed that disguise.`,
     source: "Sri Shankaracharya",
     tags: ["stillness"]
   },
@@ -10742,7 +10742,7 @@ another scoop of "spiritual ice cream."`,
     number: 1563,
     text: `You cannot deconstruct and assemble yourself at the same time.
 The more actively you preach spirituality to others, the further
-you stray from the essence, as the teacher's role reinforces the conceptual "I."
+you stray from the essence, as the teacher's role reinforces the conceptual “I.”
 
 Try keeping silent for a couple of weeks and stop offering advice -
 you will see how personal inquiry
@@ -10926,7 +10926,7 @@ resumes with renewed power.`,
   },
   {
     number: 1593,
-    text: `If a street loudspeaker broadcast the thoughts from your head, the medics would have taken you away long ago. Yet you consider this internal mumbling "yourself". Smile at it.`,
+    text: `If a street loudspeaker broadcast the thoughts from your head, the medics would have taken you away long ago. Yet you consider this internal mumbling “yourself”. Smile at it.`,
     source: null,
     tags: ["stillness"]
   },
@@ -10950,7 +10950,7 @@ resumes with renewed power.`,
   },
   {
     number: 1597,
-    text: `Your whole practice is when one thought ("must be mindful") beats another thought ("want a cake") with a stick. While pure presence sits with popcorn watching this circus.`,
+    text: `Your whole practice is when one thought (“must be mindful”) beats another thought (“want a cake”) with a stick. While pure presence sits with popcorn watching this circus.`,
     source: null,
     tags: ["stillness"]
   },
@@ -10962,7 +10962,7 @@ resumes with renewed power.`,
   },
   {
     number: 1599,
-    text: `You are afraid of missing the "here and now" moment. Where are you going to miss it to? A parallel universe? You are sentenced to "here and now" for life.`,
+    text: `You are afraid of missing the “here and now” moment. Where are you going to miss it to? A parallel universe? You are sentenced to “here and now” for life.`,
     source: null,
     tags: ["stillness"]
   },
@@ -10980,7 +10980,7 @@ resumes with renewed power.`,
   },
   {
     number: 1602,
-    text: `"I must get rid of my ego!" proudly declared the ego, putting on white robes and buying prayer beads.`,
+    text: `“I must get rid of my ego!” proudly declared the ego, putting on white robes and buying prayer beads.`,
     source: null,
     tags: ["stillness"]
   },
@@ -10992,19 +10992,19 @@ resumes with renewed power.`,
   },
   {
     number: 1604,
-    text: `Your personality is a free app that installed itself without your consent, drains 90% of your battery, constantly demands paid updates, and shows ads for the apocalypse. Go into settings and click "Force Stop".`,
+    text: `Your personality is a free app that installed itself without your consent, drains 90% of your battery, constantly demands paid updates, and shows ads for the apocalypse. Go into settings and click “Force Stop”.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1605,
-    text: `You sit in lotus pose with a perfectly straight back, breathing evenly, thoughts dissolving... and suddenly an insidious voice: "I wonder how long penguins live?". Congratulations: the penguin just defeated the Buddha 1:0.`,
+    text: `You sit in lotus pose with a perfectly straight back, breathing evenly, thoughts dissolving... and suddenly an insidious voice: “I wonder how long penguins live?”. Congratulations: the penguin just defeated the Buddha 1:0.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1606,
-    text: `"I'm trying to hold onto the state of presence." Hold it with what, your teeth? Presence is a room, not a suitcase. You can't drop it, even if you trip and fall face-first into the rug.`,
+    text: `“I'm trying to hold onto the state of presence.” Hold it with what, your teeth? Presence is a room, not a suitcase. You can't drop it, even if you trip and fall face-first into the rug.`,
     source: null,
     tags: ["stillness"]
   },
@@ -11022,8 +11022,8 @@ resumes with renewed power.`,
   },
   {
     number: 1609,
-    text: `The mind loves to ask the question: "Who am I?"
-Try asking it in return: "And who are you to interrogate me?"
+    text: `The mind loves to ask the question: “Who am I?”
+Try asking it in return: “And who are you to interrogate me?”
 Perhaps the conversation will get more interesting.`,
     source: null,
     tags: ["stillness"]
@@ -11065,8 +11065,8 @@ In fact, he never arrives at all.`,
   {
     number: 1614,
     text: `Morning. The alarm is blaring.
-First thought: "Who am I?".
-Second: "Where is the coffee?".
+First thought: “Who am I?”.
+Second: “Where is the coffee?”.
 The second usually wins and is noticeably more productive.`,
     source: null,
     tags: ["stillness"]
@@ -11083,7 +11083,7 @@ Bad news: you will actually have to look.`,
     number: 1616,
     text: `Airplane instructions: put on your own mask first when cabin pressure drops. 
 Pressure has been dropping since the moment of your birth. 
-The mask is called "stillness".`,
+The mask is called “stillness”.`,
     source: null,
     tags: ["stillness"]
   },
@@ -11098,7 +11098,7 @@ Throw them away right now.`,
   {
     number: 1618,
     text: `Advertisement: 
-"Immortality! Only for those who have ceased to be someone. Call right now." 
+“Immortality! Only for those who have ceased to be someone. Call right now.” 
 Phone number: stillness. 
 Price: you.`,
     source: null,
@@ -11130,13 +11130,13 @@ Think about which of them you have spent the last thirty years on.`,
   },
   {
     number: 1622,
-    text: `The fear of death is an alarm clock, and you keep hitting "snooze". The final ring with no "snooze" button does exist after all.`,
+    text: `The fear of death is an alarm clock, and you keep hitting “snooze”. The final ring with no “snooze” button does exist after all.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1623,
-    text: `Your precious "I" is merely mold on the mirror of perception that imagined itself the master of the house. 
+    text: `Your precious “I” is merely mold on the mirror of perception that imagined itself the master of the house. 
 Wiping it away takes one second of genuine sobriety.`,
     source: null,
     tags: ["stillness"]
@@ -11144,7 +11144,7 @@ Wiping it away takes one second of genuine sobriety.`,
   {
     number: 1624,
     text: `You fear the unknown more than death. 
-Even though the unknown is the only living reality, while your "known" is nothing but memories and patterns.`,
+Even though the unknown is the only living reality, while your “known” is nothing but memories and patterns.`,
     source: null,
     tags: ["stillness"]
   },
@@ -11199,7 +11199,7 @@ The most shameful part is not that you fear them, but that you paint them yourse
   },
   {
     number: 1632,
-    text: `You look like someone standing neck-deep in filth who refuses to climb out because "it's already warm and familiar here, while up there the wind blows and it's unclear how to live at all."`,
+    text: `You look like someone standing neck-deep in filth who refuses to climb out because “it's already warm and familiar here, while up there the wind blows and it's unclear how to live at all.”`,
     source: null,
     tags: ["stillness"]
   },
@@ -11212,14 +11212,14 @@ Yet for some reason, you made him the CEO.`,
   },
   {
     number: 1634,
-    text: `The mind whispers: "Let's sleep five more minutes in illusions." 
+    text: `The mind whispers: “Let's sleep five more minutes in illusions.” 
 Yeah, on the Titanic and before every stroke, people also thought they had plenty of time to spare.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1635,
-    text: `If after such words you are merely "intrigued" - prepare the soil. 
+    text: `If after such words you are merely “intrigued” - prepare the soil. 
 Curiosity is a corpse's hobby. Fear, shame, and the count of heartbeats bring you to the floor. 
 Curiosity sinks you into an armchair and turns on the next video.`,
     source: null,
@@ -11229,7 +11229,7 @@ Curiosity sinks you into an armchair and turns on the next video.`,
     number: 1636,
     text: `It wasn't harshness that finished you. 
 It was softness. 
-A blanket. A "gentle approach". 
+A blanket. A “gentle approach”. 
 A voice that pets lies on the head. 
 Harshness is simply the truth refusing to apologize for the fact that you are rotting on schedule.`,
     source: null,
@@ -11305,7 +11305,7 @@ Except for one thing. No one will ever do that one for you.`,
   },
   {
     number: 1645,
-    text: `Every night you die. Every morning you carefully assemble the exact same person from yesterday's grievances and plans - and call it "waking up."
+    text: `Every night you die. Every morning you carefully assemble the exact same person from yesterday's grievances and plans - and call it “waking up.”
 That isn't immortality. That is the most stubborn habit in the universe.
 Try not assembling yourself in the morning.`,
     source: null,
@@ -11319,7 +11319,7 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1647,
-    text: `The "I" precedes both awareness and un-awareness. I exist as the one aware of these states, which come and go.`,
+    text: `The “I” precedes both awareness and un-awareness. I exist as the one aware of these states, which come and go.`,
     source: "Nisargadatta Maharaj",
     tags: ["stillness"]
   },
@@ -11343,7 +11343,7 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1651,
-    text: `All experiences of happiness, misery, and death itself are merely a play of concepts. Abandon the concept "I am the body" and savor the triumph of freedom in this very lifetime.`,
+    text: `All experiences of happiness, misery, and death itself are merely a play of concepts. Abandon the concept “I am the body” and savor the triumph of freedom in this very lifetime.`,
     source: "Nisargadatta Maharaj",
     tags: ["stillness"]
   },
@@ -11361,7 +11361,7 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1654,
-    text: `Do you know why a monkey cannot pull its hand out of the jar? Because it will not let go of the nut. Your "spiritual progress", your "insights", your "deep meditation yesterday" - that is the nut. Unclench your fist, idiot.`,
+    text: `Do you know why a monkey cannot pull its hand out of the jar? Because it will not let go of the nut. Your “spiritual progress”, your “insights”, your “deep meditation yesterday” - that is the nut. Unclench your fist, idiot.`,
     source: null,
     tags: ["stillness"]
   },
@@ -11373,7 +11373,7 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1656,
-    text: `Master Bankei once said to a monk complaining of an uncontrollable temper: "Show me this temper right now." The monk replied: "Right now I don't have it." Bankei said: "Then it is not yours. If it were yours, you could present it at any moment."`,
+    text: `Master Bankei once said to a monk complaining of an uncontrollable temper: “Show me this temper right now.” The monk replied: “Right now I don't have it.” Bankei said: “Then it is not yours. If it were yours, you could present it at any moment.”`,
     source: "Bankei Yotaku",
     tags: ["stillness"]
   },
@@ -11397,7 +11397,7 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1660,
-    text: `Neuroscience has proven: a decision is made by the brain 6 to 10 seconds before you "consciously decide". You literally learn about your own choice from the news. And after that, you seriously consider yourself the author of your life?`,
+    text: `Neuroscience has proven: a decision is made by the brain 6 to 10 seconds before you “consciously decide”. You literally learn about your own choice from the news. And after that, you seriously consider yourself the author of your life?`,
     source: null,
     tags: ["stillness"]
   },
@@ -11409,7 +11409,7 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1662,
-    text: `You don't practice because there is "no time"? You have the exact same number of hours in a day as Ramana Maharshi, the Buddha, and every master who ever lived. The difference is not in time. The difference is in priority.`,
+    text: `You don't practice because there is “no time”? You have the exact same number of hours in a day as Ramana Maharshi, the Buddha, and every master who ever lived. The difference is not in time. The difference is in priority.`,
     source: null,
     tags: ["stillness"]
   },
@@ -11421,7 +11421,7 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1664,
-    text: `A samurai came to Master Hakuin and asked: "Does hell exist?" Hakuin asked: "Who are you?" - "A samurai." - "You? A samurai? You look like a beggar!" The samurai flushed with rage and drew his sword. Hakuin whispered: "Here open the gates of hell." The samurai paused and realized. "And here open the gates of heaven."`,
+    text: `A samurai came to Master Hakuin and asked: “Does hell exist?” Hakuin asked: “Who are you?” - “A samurai.” - “You? A samurai? You look like a beggar!” The samurai flushed with rage and drew his sword. Hakuin whispered: “Here open the gates of hell.” The samurai paused and realized. “And here open the gates of heaven.”`,
     source: "Hakuin Ekaku",
     tags: ["stillness"]
   },
@@ -11451,7 +11451,7 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1669,
-    text: `Master Ikkyu wrote for a family who asked for an auspicious blessing: "Grandfather dies. Father dies. Son dies." The family was enraged. Ikkyu replied: "If your son died before his father, that would be true grief. I wished for you the supreme natural order." Death is not a tragedy. The tragedy is living a life without ever waking up.`,
+    text: `Master Ikkyu wrote for a family who asked for an auspicious blessing: “Grandfather dies. Father dies. Son dies.” The family was enraged. Ikkyu replied: “If your son died before his father, that would be true grief. I wished for you the supreme natural order.” Death is not a tragedy. The tragedy is living a life without ever waking up.`,
     source: "Ikkyu Sojun",
     tags: ["stillness"]
   },
@@ -11463,13 +11463,13 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1671,
-    text: `A moth flying into a flame is convinced it is heading toward the light. Your mind rushing toward another "insight" is convinced of the same. The outcome is identical - both get burned and continue circling.`,
+    text: `A moth flying into a flame is convinced it is heading toward the light. Your mind rushing toward another “insight” is convinced of the same. The outcome is identical - both get burned and continue circling.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1672,
-    text: `A dog chases its own tail and is genuinely baffled that it cannot catch it. You chase your "authentic self" and are baffled by the exact same thing. Stand still - and the tail stops running. It was never separate.`,
+    text: `A dog chases its own tail and is genuinely baffled that it cannot catch it. You chase your “authentic self” and are baffled by the exact same thing. Stand still - and the tail stops running. It was never separate.`,
     source: null,
     tags: ["stillness"]
   },
@@ -11523,7 +11523,7 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1681,
-    text: `Abu Yazid al-Bistami said: "For thirty years I sought God, only to discover at the end that the sought and the seeker were one and the same." Thirty years. You do not have that long. Stop putting it off.`,
+    text: `Abu Yazid al-Bistami said: “For thirty years I sought God, only to discover at the end that the sought and the seeker were one and the same.” Thirty years. You do not have that long. Stop putting it off.`,
     source: "Abu Yazid al-Bistami",
     tags: ["stillness"]
   },
@@ -11535,7 +11535,7 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1683,
-    text: `Albert Einstein: "Insanity is doing the same thing over and over again and expecting different results." Every day you think the exact same thoughts and expect one of them to set you free. That is the definition of madness.`,
+    text: `Albert Einstein: “Insanity is doing the same thing over and over again and expecting different results.” Every day you think the exact same thoughts and expect one of them to set you free. That is the definition of madness.`,
     source: null,
     tags: ["stillness"]
   },
@@ -11553,13 +11553,13 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1686,
-    text: `Once Joshu asked Nansen: "What is the Way?" Nansen replied: "Ordinary mind is the Way." - "How do I approach it?" - "If you try to approach it, you veer away from it." Stop striving. You are already here.`,
+    text: `Once Joshu asked Nansen: “What is the Way?” Nansen replied: “Ordinary mind is the Way.” - “How do I approach it?” - “If you try to approach it, you veer away from it.” Stop striving. You are already here.`,
     source: "Nansen",
     tags: ["stillness"]
   },
   {
     number: 1687,
-    text: `In medieval monasteries, monks slept in coffins to wake each morning with a single thought: "I have been granted one more day." You do not need a coffin. Just remember: this morning was never guaranteed to come.`,
+    text: `In medieval monasteries, monks slept in coffins to wake each morning with a single thought: “I have been granted one more day.” You do not need a coffin. Just remember: this morning was never guaranteed to come.`,
     source: null,
     tags: ["stillness"]
   },
@@ -11571,7 +11571,7 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1689,
-    text: `Viktor Frankl, who survived Auschwitz, wrote: "Between stimulus and response there is a space. In that space is our freedom." That space is precisely what practice cultivates. Frankl found it in hell. Your circumstances are considerably better.`,
+    text: `Viktor Frankl, who survived Auschwitz, wrote: “Between stimulus and response there is a space. In that space is our freedom.” That space is precisely what practice cultivates. Frankl found it in hell. Your circumstances are considerably better.`,
     source: "Viktor Frankl",
     tags: ["stillness"]
   },
@@ -11595,19 +11595,19 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1693,
-    text: `Roman commanders hired a slave to stand behind them in triumphant processions and whisper: "Memento mori - remember you are mortal." Where is your whisper?`,
+    text: `Roman commanders hired a slave to stand behind them in triumphant processions and whisper: “Memento mori - remember you are mortal.” Where is your whisper?`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1694,
-    text: `A butcher came to Master Bankei and said: "My trade is killing; I cannot practice." Bankei replied: "The Unborn Mind is present when you slaughter meat and when you pray. It does not depend on what the hands do." Practice requires no special conditions. Conditions are the mind's excuse.`,
+    text: `A butcher came to Master Bankei and said: “My trade is killing; I cannot practice.” Bankei replied: “The Unborn Mind is present when you slaughter meat and when you pray. It does not depend on what the hands do.” Practice requires no special conditions. Conditions are the mind's excuse.`,
     source: "Bankei Yotaku",
     tags: ["stillness"]
   },
   {
     number: 1695,
-    text: `A hyena laughs. But that does not mean it is joyful. You "practice". But that does not mean you are practicing. Check: are you resting in silence, or is an emergency committee of 47 voices holding a meeting in your skull?`,
+    text: `A hyena laughs. But that does not mean it is joyful. You “practice”. But that does not mean you are practicing. Check: are you resting in silence, or is an emergency committee of 47 voices holding a meeting in your skull?`,
     source: null,
     tags: ["stillness"]
   },
@@ -11643,13 +11643,13 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1701,
-    text: `An athlete trains daily, even when they don't want to. Especially when they don't want to. Awareness practice is athletics of the spirit. "I don't feel like it" is the sound the mind makes when the training is actually working.`,
+    text: `An athlete trains daily, even when they don't want to. Especially when they don't want to. Awareness practice is athletics of the spirit. “I don't feel like it” is the sound the mind makes when the training is actually working.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1702,
-    text: `Pharaohs erected pyramids to endure forever. They are dust. The pyramids remain. You construct a career, a reputation, a "legacy". You will die too. They will crumble too. What remains? Only that which was never constructed.`,
+    text: `Pharaohs erected pyramids to endure forever. They are dust. The pyramids remain. You construct a career, a reputation, a “legacy”. You will die too. They will crumble too. What remains? Only that which was never constructed.`,
     source: null,
     tags: ["stillness"]
   },
@@ -11679,7 +11679,7 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1707,
-    text: `There is an ancient Sufi parable: a fish asks a wise elder, "Where is this ocean everyone speaks of?" You are that fish. Awareness is the ocean you are already swimming in while asking foolish questions.`,
+    text: `There is an ancient Sufi parable: a fish asks a wise elder, “Where is this ocean everyone speaks of?” You are that fish. Awareness is the ocean you are already swimming in while asking foolish questions.`,
     source: null,
     tags: ["stillness"]
   },
@@ -11691,31 +11691,31 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1709,
-    text: `Rainer Maria Rilke wrote: "If your everyday life seems poor, do not blame it; blame yourself; admit to yourself that you are not enough of a poet to call forth its riches." If your practice feels dry, you have not plunged deep enough. Dive.`,
+    text: `Rainer Maria Rilke wrote: “If your everyday life seems poor, do not blame it; blame yourself; admit to yourself that you are not enough of a poet to call forth its riches.” If your practice feels dry, you have not plunged deep enough. Dive.`,
     source: "Rainer Maria Rilke",
     tags: ["stillness"]
   },
   {
     number: 1710,
-    text: `David Goggins ran 100 miles with broken bones in his feet. Not for a trophy. But to prove the mind lies whenever it whispers "I can't". Your mind says "I can't practice". It lies with that identical conviction.`,
+    text: `David Goggins ran 100 miles with broken bones in his feet. Not for a trophy. But to prove the mind lies whenever it whispers “I can't”. Your mind says “I can't practice”. It lies with that identical conviction.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1711,
-    text: `A thorough spring cleaning is needed not for your apartment, but for your mind. Yet instead of throwing out the mental trash, you spend decades filing it neatly onto shelves and calling it "inner work".`,
+    text: `A thorough spring cleaning is needed not for your apartment, but for your mind. Yet instead of throwing out the mental trash, you spend decades filing it neatly onto shelves and calling it “inner work”.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1712,
-    text: `A Zen master placed a glass of muddy water before his student: "Do not stir it; simply wait." An hour later, the water was clear. The master said: "The mind works the same way. Leave it alone, and it settles on its own. But every ten seconds you dip a spoon in and wonder why it stays murky."`,
+    text: `A Zen master placed a glass of muddy water before his student: “Do not stir it; simply wait.” An hour later, the water was clear. The master said: “The mind works the same way. Leave it alone, and it settles on its own. But every ten seconds you dip a spoon in and wonder why it stays murky.”`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1713,
-    text: `When you are told "practice every day", the mind hears hard labor. When you are told "scroll social media every day", the mind hears pleasure. Both consume identical time. One leads to liberation, the other to servitude. Guess which one you choose more often.`,
+    text: `When you are told “practice every day”, the mind hears hard labor. When you are told “scroll social media every day”, the mind hears pleasure. Both consume identical time. One leads to liberation, the other to servitude. Guess which one you choose more often.`,
     source: null,
     tags: ["stillness"]
   },
@@ -11745,7 +11745,7 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1718,
-    text: `A disciple once complained to Ramakrishna: "Master, I cannot meditate." Ramakrishna grabbed the man's head and plunged it into water, holding it until the disciple was gasping for life. Releasing him, he asked: "What did you desire beneath the water?" - "Air!" - "When you crave God as desperately as you craved air, you will never need to ask how to meditate."`,
+    text: `A disciple once complained to Ramakrishna: “Master, I cannot meditate.” Ramakrishna grabbed the man's head and plunged it into water, holding it until the disciple was gasping for life. Releasing him, he asked: “What did you desire beneath the water?” - “Air!” - “When you crave God as desperately as you craved air, you will never need to ask how to meditate.”`,
     source: "Ramakrishna",
     tags: ["stillness"]
   },
@@ -11757,13 +11757,13 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1720,
-    text: `You feel as though you are "in process". That you are "on the path". That "everything is unfolding as it should". This is the sweetest trap: the illusion of progress. Check honestly - what changed over the past year? If the answer is "nothing", you are standing still and calling it a path.`,
+    text: `You feel as though you are “in process”. That you are “on the path”. That “everything is unfolding as it should”. This is the sweetest trap: the illusion of progress. Check honestly - what changed over the past year? If the answer is “nothing”, you are standing still and calling it a path.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1721,
-    text: `Master Shido Bunan said: "Die while alive, die completely. Then do whatever you wish - everything will be right." Not a poetic metaphor. A literal instruction. Let the persona die. Everything else is mere cosmetic renovation of your prison.`,
+    text: `Master Shido Bunan said: “Die while alive, die completely. Then do whatever you wish - everything will be right.” Not a poetic metaphor. A literal instruction. Let the persona die. Everything else is mere cosmetic renovation of your prison.`,
     source: "Shido Bunan",
     tags: ["stillness"]
   },
@@ -11775,7 +11775,7 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1723,
-    text: `Benjamin Franklin asked himself each evening: "What good have I done today?" Ask yourself a different question: "For how many minutes of this day was I truly awake?" An honest answer can mark the birth of something real.`,
+    text: `Benjamin Franklin asked himself each evening: “What good have I done today?” Ask yourself a different question: “For how many minutes of this day was I truly awake?” An honest answer can mark the birth of something real.`,
     source: null,
     tags: ["stillness"]
   },
@@ -11787,7 +11787,7 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1725,
-    text: `Master Yunmen once stated: "Every day is a good day." Not out of sunny optimism. But because a day stripped of mental labeling contains no category for "bad".`,
+    text: `Master Yunmen once stated: “Every day is a good day.” Not out of sunny optimism. But because a day stripped of mental labeling contains no category for “bad”.`,
     source: "Master Yunmen",
     tags: ["stillness"]
   },
@@ -11799,13 +11799,13 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1727,
-    text: `Genghis Khan told his warriors before every battle: "If you are afraid, do not advance. If you advance, do not be afraid." You stepped onto the path of practice. Stop trembling and see it through to the end.`,
+    text: `Genghis Khan told his warriors before every battle: “If you are afraid, do not advance. If you advance, do not be afraid.” You stepped onto the path of practice. Stop trembling and see it through to the end.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1728,
-    text: `When you postpone practice for "later", you wager on the assumption that "later" will arrive. That is the riskiest bet in existence. Ask any dead man.`,
+    text: `When you postpone practice for “later”, you wager on the assumption that “later” will arrive. That is the riskiest bet in existence. Ask any dead man.`,
     source: null,
     tags: ["stillness"]
   },
@@ -11817,7 +11817,7 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1730,
-    text: `Nietzsche said: "He who has a why to live can bear almost any how." You have a why to practice: the sole chance to know who you are before this body collapses. Any "how" after that is child's play.`,
+    text: `Nietzsche said: “He who has a why to live can bear almost any how.” You have a why to practice: the sole chance to know who you are before this body collapses. Any “how” after that is child's play.`,
     source: null,
     tags: ["stillness"]
   },
@@ -11835,13 +11835,13 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1733,
-    text: `Master Keizan wrote: "Do not say you lack time for practice. When walking, walk as Buddha. When sitting, sit as Buddha. When eating, eat as Buddha. All of life is practice." If you are not practicing, you are simply not alive.`,
+    text: `Master Keizan wrote: “Do not say you lack time for practice. When walking, walk as Buddha. When sitting, sit as Buddha. When eating, eat as Buddha. All of life is practice.” If you are not practicing, you are simply not alive.`,
     source: "Keizan Jokin",
     tags: ["stillness"]
   },
   {
     number: 1734,
-    text: `A monk complained: "Thoughts disturb me." The master replied: "Disturb whom? Strip thoughts of their owner - and they turn into homeless drifters that pass by and vanish."`,
+    text: `A monk complained: “Thoughts disturb me.” The master replied: “Disturb whom? Strip thoughts of their owner - and they turn into homeless drifters that pass by and vanish.”`,
     source: null,
     tags: ["stillness"]
   },
@@ -11859,7 +11859,7 @@ Try not assembling yourself in the morning.`,
   },
   {
     number: 1737,
-    text: `There is a Native American saying: "Inside you are two wolves - one fear, one love. Which one wins?" - "The one you feed." Every minute of practice feeds awareness. Every minute of drifting feeds autopilot. Which one did you feed today?`,
+    text: `There is a Native American saying: “Inside you are two wolves - one fear, one love. Which one wins?” - “The one you feed.” Every minute of practice feeds awareness. Every minute of drifting feeds autopilot. Which one did you feed today?`,
     source: null,
     tags: ["stillness"]
   },
@@ -11875,7 +11875,7 @@ Try not assembling yourself in the morning.`,
 Do not scroll any further.
 You will scroll past this text just like yesterday's, and nothing will change.
 Lock your screen and be aware.
-Before the mind invents a "later".`,
+Before the mind invents a “later”.`,
     source: null,
     tags: ["stillness"]
   },
@@ -11950,7 +11950,7 @@ Speak and act with a pure mind, and happiness will follow you like a shadow that
   },
   {
     number: 1748,
-    text: `At dawn, when you have trouble getting out of bed, keep this thought ready: "I am rising to do the work of a human being."
+    text: `At dawn, when you have trouble getting out of bed, keep this thought ready: “I am rising to do the work of a human being.”
 Or was I made to lie under the blankets and keep warm?`,
     source: "Marcus Aurelius, Meditations, V.1",
     tags: ["stillness"]
@@ -12150,7 +12150,7 @@ Leave all becoming behind.`,
   },
   {
     number: 1773,
-    text: `Remove the word "mine"
+    text: `Remove the word “mine”
 from every experience.
 Do not claim breath, thought,
 feeling, or action.
@@ -12230,7 +12230,7 @@ adding nothing to it.`,
   },
   {
     number: 1781,
-    text: `Stop saying "I" internally.
+    text: `Stop saying “I” internally.
 Do not suppress the word -
 simply do not repeat it after
 every thought
@@ -12269,7 +12269,7 @@ in that which needs no stillness.`,
   },
   {
     number: 1785,
-    text: `Do not cling to the sense of "I am."
+    text: `Do not cling to the sense of “I am.”
 Notice it as well.
 Do not turn even the subtlest
 feeling of presence into yourself.`,
@@ -12282,7 +12282,7 @@ feeling of presence into yourself.`,
 Let events happen,
 people speak, the body act -
 without the need to attach everything
-to a separate "I."`,
+to a separate “I.”`,
     source: null,
     tags: ["stillness"]
   },
@@ -12299,7 +12299,7 @@ a separate owner of the action.`,
   {
     number: 1788,
     text: `See how first a thought arises,
-and then "I thought"
+and then “I thought”
 is added to it.
 Do not miss this moment of appropriation.`,
     source: null,
@@ -12327,7 +12327,7 @@ and pass away.`,
   {
     number: 1791,
     text: `Do not become even the one
-who "does nothing."
+who “does nothing.”
 Let even this final role
 disappear.`,
     source: null,
@@ -12358,7 +12358,7 @@ you must disappear.`,
   },
   {
     number: 1795,
-    text: `Upon close examination you will see that there is no "I"
+    text: `Upon close examination you will see that there is no “I”
 and that this universe disappears, dissolving into emptiness.
 Nothing has ever arisen in consciousness - this is the ultimate truth.`,
     source: "Papaji",
@@ -12467,8 +12467,8 @@ those who are in darkness and those who are already in the light do not need it.
   {
     number: 1807,
     text: `We live in this world because we have not finished our work: to know ourselves.
-Know your "I", and you will know the whole universe. People are unhappy because
-they do not know who they are; if you know your "I",
+Know your “I”, and you will know the whole universe. People are unhappy because
+they do not know who they are; if you know your “I”,
 you will have no need to reach out for God.`,
     source: "Papaji",
     tags: ["stillness"]
@@ -12495,7 +12495,7 @@ If you attach yourself to form, you make a great mistake.`,
     number: 1810,
     text: `Right now, check your jaw, shoulders, and lower abdomen.
 The ego is sustained not only by thoughts - it lives in a chronic muscular spasm of defensiveness.
-Relax these three points on an exhale and see how much of "you" remains without armor.`,
+Relax these three points on an exhale and see how much of “you” remains without armor.`,
     source: null,
     tags: ["stillness"]
   },
@@ -12509,7 +12509,7 @@ Fire the PR department for at least an hour.`,
   },
   {
     number: 1812,
-    text: `Your brain works like the yellow press: it invents alarming headlines ("Everything will collapse", "You are late", "They are hiding something") solely so that you click with your attention.
+    text: `Your brain works like the yellow press: it invents alarming headlines (“Everything will collapse”, “You are late”, “They are hiding something”) solely so that you click with your attention.
 Don't open the article just because the headline screams in red font.`,
     source: null,
     tags: ["stillness"]
@@ -12539,7 +12539,7 @@ It's time to update the firmware, or at least notice who has grabbed the control
   {
     number: 1816,
     text: `Reality right now unfolds in 8K resolution: the texture of light, dozens of shades of sound, the air temperature on your skin.
-Yet as soon as the inner commentator switches on, it compresses this living world into a murky summary: "fine / annoying / boring".
+Yet as soon as the inner commentator switches on, it compresses this living world into a murky summary: “fine / annoying / boring”.
 Don't trade reality for its cheap retelling.`,
     source: null,
     tags: ["stillness"]
@@ -12561,8 +12561,8 @@ Defocus your eyes, notice the space to the right and left simultaneously - and t
   },
   {
     number: 1819,
-    text: `Behind the fear of "losing yourself" there is almost never some grand existential dread, but a mundane fear of losing control over the opinions of neighbors, relatives, and colleagues.
-"You" without their appraisals is simply a living, breathing space.
+    text: `Behind the fear of “losing yourself” there is almost never some grand existential dread, but a mundane fear of losing control over the opinions of neighbors, relatives, and colleagues.
+“You” without their appraisals is simply a living, breathing space.
 What is there to fear?`,
     source: null,
     tags: ["stillness"]
@@ -12577,7 +12577,7 @@ See it operating and refuse to use its numbers.`,
   },
   {
     number: 1821,
-    text: `Chronic "overthinking the future" rarely has anything to do with actual planning.
+    text: `Chronic “overthinking the future” rarely has anything to do with actual planning.
 More often it is merely the mental masturbation of anxiety: the mind replays disasters to create the illusion that it has its finger on the pulse.
 Let go of the pulse - the heart will manage on its own.`,
     source: null,
@@ -12618,7 +12618,7 @@ Lower the club. The attack ended an hour ago.`,
   {
     number: 1826,
     text: `The first arrow is physical pain or an unpleasant fact: they are unavoidable.
-The second arrow is suffering over the pain ("why me?", "everything is ruined"): this one you plunge into yourself voluntarily.
+The second arrow is suffering over the pain (“why me?”, “everything is ruined”): this one you plunge into yourself voluntarily.
 Take your hand off the second arrow.`,
     source: null,
     tags: ["stillness"]
@@ -12626,7 +12626,7 @@ Take your hand off the second arrow.`,
   {
     number: 1827,
     text: `The world outside the window is neither good nor bad - it is simply happening.
-Labels like "terrible", "unfair", "catastrophe" you print yourself on your own printer and paste onto every post.
+Labels like “terrible”, “unfair”, “catastrophe” you print yourself on your own printer and paste onto every post.
 Turn off the printer.`,
     source: null,
     tags: ["stillness"]
@@ -12642,7 +12642,7 @@ Bring your hands back to your side of the board.`,
   {
     number: 1829,
     text: `Anger is not born inside you as a full-fledged monster.
-First, a spark appears - a bodily impulse. You bring the straw of thoughts to it ("how dare he!") and fan the flames.
+First, a spark appears - a bodily impulse. You bring the straw of thoughts to it (“how dare he!”) and fan the flames.
 Notice the spark and don't feed it firewood.`,
     source: null,
     tags: ["stillness"]
@@ -12680,14 +12680,14 @@ They silently consume 70% of your RAM. Don't inspect each one - simply close the
   },
   {
     number: 1834,
-    text: `Waiting for a "pure, deep, proper state" for practice is pure ego perfectionism disguised as diligence.
+    text: `Waiting for a “pure, deep, proper state” for practice is pure ego perfectionism disguised as diligence.
 A raw, clumsy, irritated minute of awareness right in the middle of chaos is worth more than your fantasies of ideal meditation.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1835,
-    text: `One of the most costly illusions is the need for "closure": you believe it will get easier if you understand why they acted that way, or if you have the last word.
+    text: `One of the most costly illusions is the need for “closure”: you believe it will get easier if you understand why they acted that way, or if you have the last word.
 Reality is under no obligation to provide an explanatory note.
 Let go without explanations.`,
     source: null,
@@ -12719,14 +12719,14 @@ Start with trembling hands and a doubting mind - otherwise you will never start.
   },
   {
     number: 1839,
-    text: `Check how many of your "deep experiences" actually belong to you.
+    text: `Check how many of your “deep experiences” actually belong to you.
 Often you simply catch someone else's anxiety, hurry, or anger like a virus on a bus, and a minute later you are proudly defending them as your own mood.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1840,
-    text: `In the moment of being seized by an emotion, don't look for lofty truths - name the process dryly, like a lab technician: "Heat in the chest, tightness in the throat, impulse to be rude".
+    text: `In the moment of being seized by an emotion, don't look for lofty truths - name the process dryly, like a lab technician: “Heat in the chest, tightness in the throat, impulse to be rude”.
 A precise physical description instantly reduces the fear center's activity in the brain and restores control.`,
     source: null,
     tags: ["stillness"]
@@ -12756,7 +12756,7 @@ Behavior is the only honest exam.`,
   {
     number: 1844,
     text: `Nobody becomes gray, dim, and half-alive in a single Monday.
-It happens quietly: one small "oh well, I'll deal with it later" per day.
+It happens quietly: one small “oh well, I'll deal with it later” per day.
 Notice this quiet drift into the swamp today, while you can still feel the difference.`,
     source: null,
     tags: ["stillness"]
@@ -12788,15 +12788,15 @@ The mind hates such specificity: from a pure physical fact, it is impossible to 
   },
   {
     number: 1848,
-    text: `Stop dividing the day into "convenient time" and "disruptions".
-Slow internet, a traffic jam, a demanding client, a tedious interlocutor - these are not schedule breakdowns, but your personal trainer's whistle: "Attention! The set has begun!"`,
+    text: `Stop dividing the day into “convenient time” and “disruptions”.
+Slow internet, a traffic jam, a demanding client, a tedious interlocutor - these are not schedule breakdowns, but your personal trainer's whistle: “Attention! The set has begun!”`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1849,
     text: `You have only two options for this life:
-either you yourself, voluntarily and while still vibrant, dismantle the fabricated "I" for parts,
+either you yourself, voluntarily and while still vibrant, dismantle the fabricated “I” for parts,
 or old age, illness, and loss will do it for you - crudely, slowly, and without your consent.`,
     source: null,
     tags: ["stillness"]
@@ -12804,7 +12804,7 @@ or old age, illness, and loss will do it for you - crudely, slowly, and without 
   {
     number: 1850,
     text: `Imagine that tonight you have an exit interview with your entire lived life.
-What percentage of working hours would the HR department honestly enter under "Body present, owner absent from the desk"?
+What percentage of working hours would the HR department honestly enter under “Body present, owner absent from the desk”?
 You still have a few hours to improve the statistics.`,
     source: null,
     tags: ["stillness"]
@@ -12820,7 +12820,7 @@ Catch your hand on the latch.`,
   {
     number: 1852,
     text: `A thief, weary of the chase, simply put on the uniform of the head of security and now strictly reports:
-"Today I was very detached, and right here I lost mindfulness for a bit".
+“Today I was very detached, and right here I lost mindfulness for a bit”.
 Don't fall for the uniform.
 Frisk the one who reports the successes.`,
     source: null,
@@ -12874,7 +12874,7 @@ Do not fill it. One gap left empty - and the entire story of you hangs suspended
   },
   {
     number: 1859,
-    text: `Every "later" was invented by someone who fears it might happen today.
+    text: `Every “later” was invented by someone who fears it might happen today.
 You are not afraid that it won't arrive. You are afraid that it will - and there will be no one left to return to the habitual life.`,
     source: null,
     tags: ["stillness"]
@@ -12905,15 +12905,15 @@ You are being called right now.`,
   },
   {
     number: 1863,
-    text: `"Just a little more" is the most enduring lie on the path.
+    text: `“Just a little more” is the most enduring lie on the path.
 There is no distance.
-There is only "noticed" and "not yet noticed".`,
+There is only “noticed” and “not yet noticed”.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1864,
-    text: `The mind asks: "What if everything is truly that simple?" Great. Then years of searching look ridiculous.
+    text: `The mind asks: “What if everything is truly that simple?” Great. Then years of searching look ridiculous.
 It is not defending the truth. It is defending its own employment.`,
     source: null,
     tags: ["stillness"]
@@ -12929,7 +12929,7 @@ Years provide habit, not insight.`,
   },
   {
     number: 1866,
-    text: `You cannot draw closer to what you already are. Every step "closer" leads astray and leaves everything as it is.
+    text: `You cannot draw closer to what you already are. Every step “closer” leads astray and leaves everything as it is.
 The only honest step is to slow down the race and stop.`,
     source: null,
     tags: ["stillness"]
@@ -12951,7 +12951,7 @@ Therefore, after sudden awakening, gradual practice is needed.`,
   },
   {
     number: 1869,
-    text: `Do not ask for enlightenment to stay forever. It does not "come".
+    text: `Do not ask for enlightenment to stay forever. It does not “come”.
 You recognize and forget, recognize and forget - until the forgetting becomes too brief to be called forgetting.`,
     source: null,
     tags: ["stillness"]
@@ -12973,14 +12973,14 @@ Crossing over to the other shore of existence and freeing the mind in everything
   },
   {
     number: 1872,
-    text: `Escape always looks like business: checking email, drafting a plan, "let me finish this first". Nothing about it resembles fleeing, which is why it works.
+    text: `Escape always looks like business: checking email, drafting a plan, “let me finish this first”. Nothing about it resembles fleeing, which is why it works.
 The test is simple: are you doing something, or running away from something?`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1873,
-    text: `You have three refuges: yesterday, tomorrow, and "how it could have been".
+    text: `You have three refuges: yesterday, tomorrow, and “how it could have been”.
 In the first, regret greets you; in the second, anxiety; in the third, reverie.
 In each there is an armchair and tea.
 Only there are no windows to see what is happening now.`,
@@ -13022,7 +13022,7 @@ So imprudent are we that we wander in times which are not ours, and do not think
   },
   {
     number: 1878,
-    text: `When "it used to be..." rises within you, notice: this is not a memory, but a doorway through which you are already halfway out of this room.
+    text: `When “it used to be...” rises within you, notice: this is not a memory, but a doorway through which you are already halfway out of this room.
 Pause on the threshold.
 For just one breath.`,
     source: null,
@@ -13076,7 +13076,7 @@ Notice that you have never left.`,
   },
   {
     number: 1885,
-    text: `Non-involvement is not "I don't care". It is: "I hear the thought calling, and I do not follow the call".`,
+    text: `Non-involvement is not “I don't care”. It is: “I hear the thought calling, and I do not follow the call”.`,
     source: null,
     tags: ["stillness"]
   },
@@ -13108,13 +13108,13 @@ It is simply that there is nothing to catch onto.`,
   },
   {
     number: 1890,
-    text: `To entertain no notion of a "self", of a "person", of a "living being", of a "life".`,
+    text: `To entertain no notion of a “self”, of a “person”, of a “living being”, of a “life”.`,
     source: "Diamond Sutra",
     tags: ["stillness"]
   },
   {
     number: 1891,
-    text: `He who casts off "mine" and "I" attains peace.`,
+    text: `He who casts off “mine” and “I” attains peace.`,
     source: "Bhagavad Gita",
     tags: ["stillness"]
   },
@@ -13122,7 +13122,7 @@ It is simply that there is nothing to catch onto.`,
     number: 1892,
     text: `Stop considering yourself to be anyone.
 Right now, not later.
-Not "try", not "work on it".
+Not “try”, not “work on it”.
 Simply stop.`,
     source: null,
     tags: ["stillness"]
@@ -13140,13 +13140,13 @@ Beneath it there is no other.`,
     number: 1894,
     text: `The sensation in the body is not you. The thought is not you. The mood is not you. The self-image is not you.
 Do not be any of these.
-Do not even be "the one who is none of these".`,
+Do not even be “the one who is none of these”.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1895,
-    text: `Anxiety says: "I am anxious".
+    text: `Anxiety says: “I am anxious”.
 Stop assuming there is anyone in that sentence who is anxious, and the anxiety is left without an owner.`,
     source: null,
     tags: ["stillness"]
@@ -13283,14 +13283,14 @@ Now you can stop.`,
   {
     number: 1914,
     text: `The mind demands an answer right now. 
-Reply to it: «I do not know». 
+Reply to it: “I do not know”. 
 This is an honest answer, and before it the mind gradually falls silent.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1915,
-    text: `The question «what will happen?» is always asked in the present, and in the present nothing terrible is happening right now. 
+    text: `The question “what will happen?” is always asked in the present, and in the present nothing terrible is happening right now. 
 Check right now.`,
     source: null,
     tags: ["stillness"]
@@ -13340,7 +13340,7 @@ Each morning you do not make it anew; you simply remember it.`,
   },
   {
     number: 1923,
-    text: `As long as you are «trying», you leave yourself an exit. 
+    text: `As long as you are “trying”, you leave yourself an exit. 
 Decide and shut the door.`,
     source: null,
     tags: ["stillness"]
@@ -13355,7 +13355,7 @@ A decision is what remains when the weather is foul.`,
   {
     number: 1925,
     text: `If you have not decided, the mind decides for you. 
-And its choice is always quick: «later».`,
+And its choice is always quick: “later”.`,
     source: null,
     tags: ["stillness"]
   },
@@ -13403,7 +13403,7 @@ Simply to see it.`,
   },
   {
     number: 1931,
-    text: `One day you stop asking: «How do I awaken?» 
+    text: `One day you stop asking: “How do I awaken?” 
 Not because you found an answer, but because the question turned out to have no owner.`,
     source: null,
     tags: ["stillness"]
@@ -13467,8 +13467,8 @@ Simply observe where the blow lands.`,
   {
     number: 1940,
     text: `A problem arrives looking for someone to latch onto. 
-Only the «I» has a hook. 
-No «I» means no hook, and the problem wanders off with mild bewilderment.`,
+Only the “I” has a hook. 
+No “I” means no hook, and the problem wanders off with mild bewilderment.`,
     source: null,
     tags: ["stillness"]
   },
@@ -13578,7 +13578,7 @@ habitual concepts and expectations regarding reality.`,
   },
   {
     number: 1957,
-    text: `The one who does not want to today, and the one who will say «thank you» tomorrow, are the same person. Decide which one you are helping.`,
+    text: `The one who does not want to today, and the one who will say “thank you” tomorrow, are the same person. Decide which one you are helping.`,
     source: null,
     tags: ["stillness"]
   },
@@ -13650,7 +13650,7 @@ habitual concepts and expectations regarding reality.`,
   },
   {
     number: 1969,
-    text: `If a fish could describe water, it would no longer be a fish. If you can describe «yourself», you are describing what you are not.`,
+    text: `If a fish could describe water, it would no longer be a fish. If you can describe “yourself”, you are describing what you are not.`,
     source: "Alan Watts",
     tags: ["stillness"]
   },
@@ -13668,7 +13668,7 @@ habitual concepts and expectations regarding reality.`,
   },
   {
     number: 1972,
-    text: `Understanding happens when it becomes clear to «me» that neither understanding nor lack of understanding is within «my» control.`,
+    text: `Understanding happens when it becomes clear to “me” that neither understanding nor lack of understanding is within “my” control.`,
     source: "Ramesh Balsekar",
     tags: ["stillness"]
   },
@@ -13716,7 +13716,7 @@ habitual concepts and expectations regarding reality.`,
   },
   {
     number: 1980,
-    text: `Bring your hand to your nose. Slowly. Notice: the decision to do it was already made BEFORE you «decided». The hand moved on its own. «You» merely found out after the fact and claimed credit. That is how everything in your life works.`,
+    text: `Bring your hand to your nose. Slowly. Notice: the decision to do it was already made BEFORE you “decided”. The hand moved on its own. “You” merely found out after the fact and claimed credit. That is how everything in your life works.`,
     source: null,
     tags: ["stillness"]
   },
@@ -13734,7 +13734,7 @@ habitual concepts and expectations regarding reality.`,
   },
   {
     number: 1983,
-    text: `Here is an experiment: live the next five minutes as if you were an actor who forgot their lines. You do not know what to say, what to do, or who to be. The body will keep acting on its own. And «you» will finally get some rest.`,
+    text: `Here is an experiment: live the next five minutes as if you were an actor who forgot their lines. You do not know what to say, what to do, or who to be. The body will keep acting on its own. And “you” will finally get some rest.`,
     source: null,
     tags: ["stillness"]
   },
@@ -13746,13 +13746,13 @@ habitual concepts and expectations regarding reality.`,
   },
   {
     number: 1985,
-    text: `The ultimate argument: imagine you will die in sixty seconds. Not abstractly «someday», but literally in one minute. Where did all your problems go? Where is the «spiritual path» now? Only this remains. Breath. The screen. Silence. Live from here.`,
+    text: `The ultimate argument: imagine you will die in sixty seconds. Not abstractly “someday”, but literally in one minute. Where did all your problems go? Where is the “spiritual path” now? Only this remains. Breath. The screen. Silence. Live from here.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 1986,
-    text: `In the morning, before the very first thought, there is a gap. Pristine and bare. You usually rush past it in half a second, diving straight into «my day, my tasks, me». Tomorrow, catch that gap. Rest in it for just three breaths. That is who you are before «you».`,
+    text: `In the morning, before the very first thought, there is a gap. Pristine and bare. You usually rush past it in half a second, diving straight into “my day, my tasks, me”. Tomorrow, catch that gap. Rest in it for just three breaths. That is who you are before “you”.`,
     source: null,
     tags: ["stillness"]
   },
@@ -13770,7 +13770,7 @@ habitual concepts and expectations regarding reality.`,
   },
   {
     number: 1989,
-    text: `Have you noticed that during genuine laughter «you» are gone? There is only pure laughter. No owner, no observer, no censor. That is what presence looks like. It holds no artificial seriousness.`,
+    text: `Have you noticed that during genuine laughter “you” are gone? There is only pure laughter. No owner, no observer, no censor. That is what presence looks like. It holds no artificial seriousness.`,
     source: null,
     tags: ["stillness"]
   },
@@ -13782,7 +13782,7 @@ habitual concepts and expectations regarding reality.`,
   },
   {
     number: 1991,
-    text: `A one-day experiment: in every conversation, whenever the mind urges you to voice an expert opinion, stay silent. Not by forceful suppression, but out of genuine curiosity: what actually remains of «you» once all those opinions are dropped?`,
+    text: `A one-day experiment: in every conversation, whenever the mind urges you to voice an expert opinion, stay silent. Not by forceful suppression, but out of genuine curiosity: what actually remains of “you” once all those opinions are dropped?`,
     source: null,
     tags: ["stillness"]
   },
@@ -14033,7 +14033,7 @@ Be the one who simply stays grounded in place - and the ships of your life will 
   {
     number: 2029,
     text: `As a child, you could watch an ant carry a blade of grass for hours, completely losing track of time.
-That wasn't childish weakness. That was something taken from you and labeled "growing up."
+That wasn't childish weakness. That was something taken from you and labeled “growing up.”
 Practice brings it back.`,
     source: null,
     tags: ["stillness"]
@@ -14106,7 +14106,7 @@ Walking in is up to you.`,
   },
   {
     number: 2038,
-    text: `You are reading this because somewhere deep inside, there is still a quiet wish: "I want to live differently."
+    text: `You are reading this because somewhere deep inside, there is still a quiet wish: “I want to live differently.”
 Don't put it out. That is the most precious fire you have.
 Give it some air: give it at least five minutes of stillness today.`,
     source: null,
@@ -14147,7 +14147,7 @@ Your true goal is to learn to let go of control.`,
   },
   {
     number: 2042,
-    text: `If you want to break the program called "destiny", remember:
+    text: `If you want to break the program called “destiny”, remember:
 tomorrow there will be less free time, and the closer to the finale,
 the harder it will be to find it.`,
     source: "Want Clarity",
@@ -14196,7 +14196,7 @@ Therefore, what matters is not your understanding, but what happens afterward.
 
 Glimpses during seated meditation are important,
 but what is more important is whether you are able to live
-in the state of "there is no one, thoughts on their own, the body on its own"
+in the state of “there is no one, thoughts on their own, the body on its own”
 after meditation.`,
     source: "Want Clarity",
     tags: ["stillness"]
@@ -14330,7 +14330,7 @@ The key is stillness.`,
   },
   {
     number: 2057,
-    text: `What I call the "idea of me", Lakshmi called the "Mental Phantom".
+    text: `What I call the “idea of me”, Lakshmi called the “Mental Phantom”.
 Holding on to it is meaningless. For it is precisely this that is the source
 of all fears, problems, anxieties, and worries.
 
@@ -14358,15 +14358,15 @@ Feel the stillness. Peace.`,
     number: 2059,
     text: `Do not look at the object, but become aware of the process of seeing
 (attention on attention), and in doing so, see not only the object,
-but also how the idea "It is I who is looking" is created.
+but also how the idea “It is I who is looking” is created.
 
 Awareness of the process of looking (observing, perceiving) allows you to see
 both ends of the arrow. At one end - what I see. At the other - the idea
 that seeing happens on my behalf (the illusion of the observer).
 
-But if you do not do this, belief that "I am looking" prevents you from seeing this idea.
+But if you do not do this, belief that “I am looking” prevents you from seeing this idea.
 Looking happens as if on its (seemingly your own) behalf.
-You got hooked on this "I am looking", but what is needed is to see it.`,
+You got hooked on this “I am looking”, but what is needed is to see it.`,
     source: "Want Clarity",
     tags: ["stillness"]
   },
@@ -14411,7 +14411,7 @@ In the search there is no place for pity or a shoulder to cry on.
 
 If you want warmth, compassion, and gentle support, then have the courage
 to strip away the status of spiritual seeker and confess:
-"I need Love more than clarity."
+“I need Love more than clarity.”
 
 After that, leave the bot and look for someone who will give all that to you.`,
     source: "Want Clarity",
@@ -14435,7 +14435,7 @@ And then atma-vichara becomes the sadguru who leads.`,
     number: 2065,
     text: `Enlightenment is the realization that you are transparent untouchedness.
 Everything happens within it. All thoughts, sensations, the feeling of presence,
-situations, desires, and the feeling "I am".
+situations, desires, and the feeling “I am”.
 
 All of this is created out of this stillness, and nothing affects it.
 Sense that this is not an allegory. And this can be felt right now.
@@ -14526,8 +14526,8 @@ without your participation.`,
   },
       {
     number: 2073,
-    text: `The constant feeling of "I", "me", and "mine" demands enormous amounts of vital energy.
-Most of your energy is spent maintaining the illusion of a separate human "I" through the continuous work of the mind.`,
+    text: `The constant feeling of “I”, “me”, and “mine” demands enormous amounts of vital energy.
+Most of your energy is spent maintaining the illusion of a separate human “I” through the continuous work of the mind.`,
     source: "Want Clarity",
     tags: ["stillness"]
   },
@@ -14722,14 +14722,14 @@ Absolutely everything can be observed: external situations, your internal reacti
   },
   {
     number: 2101,
-    text: `Personality is merely a conventional set of habits, perspectives, and skills that we perceive as a whole. When external circumstances or internal values change, the "inner roads" are rerouted, creating the sensation of a personality shift.
+    text: `Personality is merely a conventional set of habits, perspectives, and skills that we perceive as a whole. When external circumstances or internal values change, the “inner roads” are rerouted, creating the sensation of a personality shift.
 Some call it growth, others degradation, but essentially it is just the emergence of new concepts. Spirituality has nothing to do with it: your set of habits would change just the same if you simply moved to the mountains. There was no personality to begin with, and there still isn't - only the set of programs changes.`,
     source: "Want Clarity",
     tags: ["personality","ego","conditioning"]
   },
   {
     number: 2102,
-    text: `Keep only one action to watch over: knock the ground out from under the mind. As soon as any thought, emotion, or sensation appears that the mind latches onto and begins to "spin"-remove that foothold, turn away.
+    text: `Keep only one action to watch over: knock the ground out from under the mind. As soon as any thought, emotion, or sensation appears that the mind latches onto and begins to “spin”-remove that foothold, turn away.
 Do not let the mind lean on any experience, be it a sound, a feeling, or a plan. In this way, you will remain in a non-involved, groundless state of uncertainty, from which the true flow of change and correct perception of the world opens up.`,
     source: "Want Clarity",
     tags: ["mind","practice","groundlessness"]
@@ -14737,20 +14737,20 @@ Do not let the mind lean on any experience, be it a sound, a feeling, or a plan.
   {
     number: 2103,
     text: `If you need to contemplate something, do it consciously.
-Tell yourself clearly: "Right now, I am solving only this specific task." Once the issue is resolved, it is vital not to miss the moment when the mind, out of habit, tries to latch onto the next thing and launch an endless cycle of reflection.`,
+Tell yourself clearly: “Right now, I am solving only this specific task.” Once the issue is resolved, it is vital not to miss the moment when the mind, out of habit, tries to latch onto the next thing and launch an endless cycle of reflection.`,
     source: "Want Clarity",
     tags: ["mindfulness","thinking"]
   },
   {
     number: 2104,
-    text: `The depth of your immersion into presence depends directly on how long you can continuously remain in a non-involved state without slipping into "unconsciousness."`,
+    text: `The depth of your immersion into presence depends directly on how long you can continuously remain in a non-involved state without slipping into “unconsciousness.”`,
     source: "Want Clarity",
     tags: ["presence","awareness"]
   },
   {
     number: 2105,
     text: `Real practice begins with a strict allocation of time where you decide to be so vigilantly attentive that you do not allow yourself to get caught in the flow of thoughts.
-A common mistake is trying to practice "on the go," mixed in with daily chores. You can practice like that for lifetimes and nothing will change.`,
+A common mistake is trying to practice “on the go,” mixed in with daily chores. You can practice like that for lifetimes and nothing will change.`,
     source: "Want Clarity",
     tags: ["practice","discipline"]
   },
@@ -14764,7 +14764,7 @@ If you are unable to maintain vigilance even for a short period, admit that the 
   {
     number: 2107,
     text: `In the practice of non-involvement, your attention should flow outward. Do not try to examine your inner world or dig through your thoughts - this only creates tension and hinders presence.
-The true "here and now" is possible only when attention is directed outward, toward the perception of what is happening around you.`,
+The true “here and now” is possible only when attention is directed outward, toward the perception of what is happening around you.`,
     source: "Want Clarity",
     tags: ["attention","presence","perception"]
   },
@@ -16630,22 +16630,22 @@ Do not turn forgetting into a reason to abandon practice.`,
   },
   {
     number: 2407,
-    text: `Every time you say "I need to figure this out," you create a "me" that needs to figure it out.
+    text: `Every time you say “I need to figure this out,” you create a “me” that needs to figure it out.
 Don't try to figure it out. Watch how the problem dissolves without your involvement.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 2408,
-    text: `Freedom is not "freedom from something." Freedom is when there is no one left to be unfree.
+    text: `Freedom is not “freedom from something.” Freedom is when there is no one left to be unfree.
 Who is the one that wants freedom? Find him - and you will see emptiness.`,
     source: "Nisargadatta Maharaj",
     tags: ["stillness"]
   },
   {
     number: 2409,
-    text: `Don't try to "be here and now."
-"Here and now" is not a practice, it is a fact.
+    text: `Don't try to “be here and now.”
+“Here and now” is not a practice, it is a fact.
 You are already here. You cannot be not here.
 Drop the effort - and only what has always been will remain.`,
     source: "Tony Parsons",
@@ -16653,7 +16653,7 @@ Drop the effort - and only what has always been will remain.`,
   },
   {
     number: 2410,
-    text: `Are you looking for an "experience of emptiness"?
+    text: `Are you looking for an “experience of emptiness”?
 Emptiness is not an experience. Experience is an object.
 Emptiness is that in which experience arises.
 Don't look for it. You are it.`,
@@ -16662,26 +16662,26 @@ Don't look for it. You are it.`,
   },
   {
     number: 2411,
-    text: `You don't have to be "mindful."
-The very thought "I should be mindful" is a new trap.
+    text: `You don't have to be “mindful.”
+The very thought “I should be mindful” is a new trap.
 Simply notice: awareness is already happening. Sight sees, hearing hears.
-Don't add an "I" to it.`,
+Don't add an “I” to it.`,
     source: "Douglas Harding",
     tags: ["stillness"]
   },
   {
     number: 2412,
-    text: `You are afraid of "losing yourself."
-But what will you lose? A pile of memories and habits that you call "yourself"?
+    text: `You are afraid of “losing yourself.”
+But what will you lose? A pile of memories and habits that you call “yourself”?
 That is not a loss. That is liberation from baggage.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 2413,
-    text: `"I cannot stop my thoughts" is a thought.
-"I want peace" is a thought.
-"I am seeking enlightenment" is a thought.
+    text: `“I cannot stop my thoughts” is a thought.
+“I want peace” is a thought.
+“I am seeking enlightenment” is a thought.
 Who is the one who believes all these thoughts?
 Find him.
 He doesn't exist.`,
@@ -16690,7 +16690,7 @@ He doesn't exist.`,
   },
   {
     number: 2414,
-    text: `Stop looking for "meaning."
+    text: `Stop looking for “meaning.”
 Meaning is a story the mind tells about events.
 Events are without meaning.
 Life is without meaning.
@@ -16703,14 +16703,14 @@ That is freedom from the story.`,
     number: 2415,
     text: `Do you know how many messages you've sent that you'd have been better off not sending?
 Over the past year - dozens.
-Over a lifetime - thousands. Every message sent in rage, in hurt, in "I'll show him now" - is a small war you declared and lost at the same time.
+Over a lifetime - thousands. Every message sent in rage, in hurt, in “I'll show him now” - is a small war you declared and lost at the same time.
 Because an hour later you'll reread it - and feel ashamed.
 And it's too late to delete: read, screenshotted, sent to mom, by mom to auntie, by auntie to the whole clan.
 A message you did NOT send is a life you saved. Your own. And the person's it was meant for.
-Practice: today, before every message "with emotion" - ten seconds. Reread it.
+Practice: today, before every message “with emotion” - ten seconds. Reread it.
 Imagine it being read aloud at your funeral. To everyone. Including grandma. And the judge.
 If after ten seconds you still want to send it - send it. But 8 out of 10 will deflate in those ten seconds like a punctured balloon.
-What's left is "never mind, forget it." And that will be the best message of your day.`,
+What's left is “never mind, forget it.” And that will be the best message of your day.`,
     source: null,
     tags: ["stillness"]
   },
@@ -16719,11 +16719,11 @@ What's left is "never mind, forget it." And that will be the best message of you
     text: `Tonight you'll walk into a dark room. And, as always, immediately flick the switch.
 Automatically. In 0.2 seconds. Just as you've done for 25 years.
 Now - don't flick it. Stand for 10 seconds in the dark. Just stand.
-At first it will feel awkward: "why am I standing here like an idiot in the dark?" Then your eyes will begin to adjust - and outlines will appear.
+At first it will feel awkward: “why am I standing here like an idiot in the dark?” Then your eyes will begin to adjust - and outlines will appear.
 A chair. A wardrobe. A window. A familiar room you've seen a thousand times - and never seen once.
 Because you always turned on the light BEFORE looking.
 Darkness is not the enemy. Darkness is the pause of the world. You fear it not because something is there. But because no one is there.
-Including you. And this acquaintance with "no one" is the only thing you've truly been avoiding all these years.
+Including you. And this acquaintance with “no one” is the only thing you've truly been avoiding all these years.
 10 seconds. Once. Today. The light will wait. It's not going anywhere. You, on the other hand, are. Soon.
 It's worth meeting the one who hasn't had the chance yet.`,
     source: null,
@@ -16734,12 +16734,12 @@ It's worth meeting the one who hasn't had the chance yet.`,
     text: `Tomorrow you'll sit down at the computer. And in 0.4 seconds your hand will reach for the mouse, your finger for the button, your eye for the screen.
 And off it goes: tab, tab, tab, email, feed, email again.
 Now - not right away. Sit. For a minute. In front of the dark screen.
-Don't meditate. Don't "get into work mode." Just sit. One minute. Before the screen starts feeding you.
+Don't meditate. Don't “get into work mode.” Just sit. One minute. Before the screen starts feeding you.
 Do you know what you'll discover?
 That you haven't even sat down at the computer over the past year. You were sat down at it. A reflex. The body arrived, the hand landed, the eye opened - and you weren't there.
 There was an algorithm. The same one an alcoholic has: hand-glass-mouth. Only yours is hand-mouse-tab.
 One minute in front of the screen - and you become the master, not an app. Sounds small?
-It is the greatest freedom available to you for free, without a guru, without a retreat, without "success" courses. You simply stopped being auto-launched.
+It is the greatest freedom available to you for free, without a guru, without a retreat, without “success” courses. You simply stopped being auto-launched.
 A minute. Tomorrow. Before pressing the button.
 If you forget - no worries, autorun will do the job for you. As usual. Until retirement. Until the grave. With the exact same expression on your face.`,
     source: null,
@@ -16750,9 +16750,9 @@ If you forget - no worries, autorun will do the job for you. As usual. Until ret
     text: `Every notification on your phone is a tiny electric shock.
 Ding - and you're no longer here. Ding - and your attention has flown away. Ding - and you're a stranger in your own life.
 In a day - 200 dings. In a year - 73,000. In 10 years - you didn't even live. You were jerked around. Like a puppet.
-And you obediently twitched. Thinking "I'm just checking." Checking what? That you'll get jerked again? Spoiler: you will.
-Someone who is always available is truly needed by no one. They are a function. A "reply" button.
-They aren't valued - they are used. And they are the first to complain that "nobody values me."
+And you obediently twitched. Thinking “I'm just checking.” Checking what? That you'll get jerked again? Spoiler: you will.
+Someone who is always available is truly needed by no one. They are a function. A “reply” button.
+They aren't valued - they are used. And they are the first to complain that “nobody values me.”
 People value those who are hard to reach.
 Not because they play games. But because they have their own life that doesn't get broken into 73,000 times a year.
 Practice: today - one hour.
@@ -16766,11 +16766,11 @@ You have to get used to it. Like fresh air after a coal mine.`,
     number: 2419,
     text: `Sit down and write a letter to your 10-year-old self.
 
-Not "if I could go back." Just - a letter. "Hi. I'm this old now. I want to tell you...".
+Not “if I could go back.” Just - a letter. “Hi. I'm this old now. I want to tell you...”.
 Half a page. What would you tell him? What would you warn him about? How would you comfort him? What would you promise?
 
 Do you know what you'll discover? That half of what you tell him is about how he was afraid for no reason.
-Shy for no reason. Thought "I won't make it" for no reason. Believed those who said he was "not right" for no reason.
+Shy for no reason. Thought “I won't make it” for no reason. Believed those who said he was “not right” for no reason.
 
 And now - the twist. That 10-year-old is still you.
 He hasn't gone anywhere.
@@ -16797,8 +16797,8 @@ Three lines. Every evening. In a notebook, not on your phone.`,
     text: `Straighten up. Right now. You've been sitting like a shrimp for the fourth hour, and your body
 has already taken the shape of your life.
 
-By fifty, the shrimp will become permanent. Doctors will call it "osteochondrosis."
-The real name is "this is how I've been sitting since twenty-five."
+By fifty, the shrimp will become permanent. Doctors will call it “osteochondrosis.”
+The real name is “this is how I've been sitting since twenty-five.”
 
 Straighten up. Breathe in. Notice? Breathing is literally easier. Living - too.
 You only get one spine. They won't issue another.`,
@@ -16807,7 +16807,7 @@ You only get one spine. They won't issue another.`,
   },
   {
     number: 2422,
-    text: `Write a letter to yourself a year from now. Half a page. "I hope you..." -
+    text: `Write a letter to yourself a year from now. Half a page. “I hope you...” -
 what? What do you hope to accomplish?
 
 In a year it will arrive, and you'll see: either you kept your word - or you lived another year passing by.
@@ -16818,7 +16818,7 @@ Half a page. Today. In a year, one of you will turn out to be right. Let it be y
   },
   {
     number: 2423,
-    text: `Before sleep, offload your head onto paper. Everything: tasks, fears, "don't forget."
+    text: `Before sleep, offload your head onto paper. Everything: tasks, fears, “don't forget.”
 Five minutes.
 
 The brain keeps the list on a drive meant for sleep - that's why you can't sleep:
@@ -16842,7 +16842,7 @@ The door is creaking. Open it.`,
   },
   {
     number: 2425,
-    text: `Today, don't force yourself to meditate "properly." Sit down and try to meditate BADLY.
+    text: `Today, don't force yourself to meditate “properly.” Sit down and try to meditate BADLY.
 
 A bad meditation: five minutes of poking around in thoughts - and that is an honest practice.
 The goal of practice is not a result. The goal is returning.
@@ -16864,7 +16864,7 @@ hundreds of forks in the road a day, and you passed them all on autopilot.
 
 Autopilot isn't evil, it saves energy.
 The problem is that it's the one driving the car through life: work by inertia, reactions by template,
-evening by schedule. And then "where did the years go?" - to where all
+evening by schedule. And then “where did the years go?” - to where all
 the forks passed without you.
 
 Five forks today - consciously. Small ones.
@@ -16876,9 +16876,9 @@ of the path looks exactly like that.`,
   {
     number: 2428,
     text: `Check today: how much time do you spend in silence with no incoming signal?
-Not "in a break between calls" - in silence from which you expect nothing.
+Not “in a break between calls” - in silence from which you expect nothing.
 
-For you, silence is a "lull" that needs something stuffed into it:
+For you, silence is a “lull” that needs something stuffed into it:
 a podcast, music, anxiety. Empty time is perceived as a malfunction.
 You are a receiver afraid of being left without a broadcast.
 
@@ -16890,14 +16890,14 @@ It's your nervous system, allowed to be quiet for the first time in years.`,
   },
   {
     number: 2429,
-    text: `Today, one question for every task: "Why am I doing this?" -
+    text: `Today, one question for every task: “Why am I doing this?” -
 and an honest answer, not the official one.
 
-"Why" exposes the drive belts: fear, habit, "that's how it's done," chasing someone else's approval.
+“Why” exposes the drive belts: fear, habit, “that's how it's done,” chasing someone else's approval.
 Sometimes - rarely - something alive is there: interest, care, love.
 More often - an automaton inherited from someone who didn't ask either.
 
-Three "whys" in a day. Expose one belt - and you'll see what spins your life. Uncomfortable?
+Three “whys” in a day. Expose one belt - and you'll see what spins your life. Uncomfortable?
 Then what's being exposed isn't the person you tell stories about. Accuracy is worth more than compliments.`,
     source: null,
     tags: ["stillness"]
@@ -16908,8 +16908,8 @@ Then what's being exposed isn't the person you tell stories about. Accuracy is w
 Wait for it: cold, an awkward pause, a boring line. Stand inside it.
 
 Discomfort is an alarm, not a sentence.
-The mind screams "run," but measure honestly: not painful, not dangerous - just unfamiliar.
-Between "unfamiliar" and "unbearable" you have an equals sign. Placed in childhood.
+The mind screams “run,” but measure honestly: not painful, not dangerous - just unfamiliar.
+Between “unfamiliar” and “unbearable” you have an equals sign. Placed in childhood.
 Never verified by anyone.
 
 Thirty seconds in discomfort - and the alarm goes silent.
@@ -16921,7 +16921,7 @@ Keep this knowledge with you all day.`,
   {
     number: 2431,
     text: `Sit down in the evening. Question: what was real today?
-Not "what happened" - but what was truly real: a taste, a glance, a moment where you WERE there.
+Not “what happened” - but what was truly real: a taste, a glance, a moment where you WERE there.
 
 It will turn out to be about five minutes. A sixteen-hour day, and of what's real -
 five minutes stolen from autopilot. Almost everyone lives like this: years -
@@ -16941,7 +16941,7 @@ how much life was actually lived today. Start counting today.`,
   },
   {
     number: 2433,
-    text: `When you say "I am aware," what exactly does the word "I" refer to in that statement?`,
+    text: `When you say “I am aware,” what exactly does the word “I” refer to in that statement?`,
     source: null,
     tags: ["stillness"]
   },
@@ -16977,7 +16977,7 @@ how much life was actually lived today. Start counting today.`,
   },
   {
     number: 2439,
-    text: `When you say "I forgot myself," who exactly notices that forgetting?`,
+    text: `When you say “I forgot myself,” who exactly notices that forgetting?`,
     source: null,
     tags: ["stillness"]
   },
@@ -17121,19 +17121,19 @@ how much life was actually lived today. Start counting today.`,
   },
   {
     number: 2463,
-    text: `When a choice feels hard, ask not "what is easier?", but "which option will I respect myself for a year from now?".`,
+    text: `When a choice feels hard, ask not “what is easier?”, but “which option will I respect myself for a year from now?”.`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 2464,
-    text: `Ask yourself right now: "Am I really still thinking - or am I just stalling because the decision is uncomfortable?"`,
+    text: `Ask yourself right now: “Am I really still thinking - or am I just stalling because the decision is uncomfortable?”`,
     source: null,
     tags: ["stillness"]
   },
   {
     number: 2465,
-    text: `Ask yourself: "What would I advise my best friend in this exact situation?" - and do that exact thing, with no excuses for yourself.`,
+    text: `Ask yourself: “What would I advise my best friend in this exact situation?” - and do that exact thing, with no excuses for yourself.`,
     source: null,
     tags: ["stillness"]
   },
@@ -17241,7 +17241,7 @@ how much life was actually lived today. Start counting today.`,
   },
   {
     number: 2483,
-    text: `An unattended mind is like a child in a toy store: behind every shelf there is a new "I want". You don't get angry at the child. You simply hold their hand.`,
+    text: `An unattended mind is like a child in a toy store: behind every shelf there is a new “I want”. You don't get angry at the child. You simply hold their hand.`,
     source: null,
     tags: ["stillness"]
   },
@@ -18095,7 +18095,7 @@ That side from which you look doesn't go anywhere when the problem is yours. You
   },
   {
     number: 2604,
-    text: `Feels like you're doing it wrong? Check three things: did you remember the practice today, did you return when you went into thoughts, do you plan to continue tomorrow. Three "yeses" means you're doing everything right.`,
+    text: `Feels like you're doing it wrong? Check three things: did you remember the practice today, did you return when you went into thoughts, do you plan to continue tomorrow. Three “yeses” means you're doing everything right.`,
     source: null,
     tags: ["stillness"]
   },
@@ -18206,5 +18206,265 @@ That side from which you look doesn't go anywhere when the problem is yours. You
     text: `Action breeds confidence and courage. Want to defeat fear — don't sit at home and think about it.`,
     source: "Dale Carnegie",
     tags: ["stillness"]
-  }
+  },
+  {
+    number: 2623,
+    text: `Practice is the effort to remain in this steadiness.`,
+    source: "Patanjali",
+    tags: ["silence"],
+  },
+  {
+    number: 2624,
+    text: `Perception is weak; sight is strong.`,
+    source: "Miyamoto Musashi",
+    tags: ["silence"],
+  },
+  {
+    number: 2625,
+    text: `First you get lost. The moment you notice it, you are already back.
+That is awareness.`,
+    source: "Mingyur Rinpoche",
+    tags: ["silence"],
+  },
+  {
+    number: 2626,
+    text: `The state changes. What does not change?`,
+    source: null,
+    tags: ["silence"],
+  },
+  {
+    number: 2627,
+    text: `Think you found the one who is aware? Then what found it?`,
+    source: "Michael Taft",
+    tags: ["silence"],
+  },
+  {
+    number: 2628,
+    text: `You may have to bring attention back a hundred or five hundred times a day. Bring it back.`,
+    source: "Sharon Landrith",
+    tags: ["silence"],
+  },
+  {
+    number: 2629,
+    text: `Sitting with the face of an observer? Stop posing.`,
+    source: null,
+    tags: ["silence"],
+  },
+  {
+    number: 2630,
+    text: `You were not hurt. The image of you was hurt. Let it scream. Do not defend it.`,
+    source: null,
+    tags: ["silence"],
+  },
+  {
+    number: 2631,
+    text: `Want to prove you are right? Stay silent. Watch who squirms.`,
+    source: null,
+    tags: ["silence"],
+  },
+  {
+    number: 2632,
+    text: `One who wishes to become a Buddha need not study any doctrines.
+One only needs to learn to seek nothing and cling to nothing.`,
+    source: "Huangbo",
+    tags: ["silence"],
+  },
+  {
+    number: 2633,
+    text: `Take any sensation and imagine a sticker saying “Mine” is stuck to it.
+Peel it off. The sensation stayed in place. Repeat with the next one.`,
+    source: null,
+    tags: ["silence"],
+  },
+  {
+    number: 2634,
+    text: `If in an hour you did nothing but bring back a wandering heart,
+even if it wandered away each time, the hour was well spent.`,
+    source: "Francis de Sales",
+    tags: ["silence"],
+  },
+  {
+    number: 2635,
+    text: `Reward noticing rather than punishing wandering.
+Mentally say “here” and smile. That is how the mind learns to notice more often.`,
+    source: null,
+    tags: ["silence"],
+  },
+  {
+    number: 2636,
+    text: `Here is what gets in the way of practice:
+you want it to be pleasant.
+Yet practice is what makes you real, not comfortable.`,
+    source: null,
+    tags: ["silence"],
+  },
+  {
+    number: 2637,
+    text: `Your work is also practice.
+Doing the same thing for eight hours straight is attention training
+that no retreat can replace.`,
+    source: null,
+    tags: ["silence"],
+  },
+  {
+    number: 2638,
+    text: `Your practice is not how you sit.
+It is what you do with your neighbor when you think nobody is watching.`,
+    source: null,
+    tags: ["silence"],
+  },
+  {
+    number: 2639,
+    text: `Do not be afraid of losing this state.
+It is not real anyway.
+What is real is what remains when the state is gone.`,
+    source: null,
+    tags: ["silence"],
+  },
+  {
+    number: 2640,
+    text: `Tired of practice? The one who practices is tired.
+The observer does not get tired: it has nothing to maintain.
+Relax the effort and leave only looking.`,
+    source: null,
+    tags: ["silence"],
+  },
+  {
+    number: 2641,
+    text: `You can be in the very center of action and remain in silence.
+Silence is not where nothing happens.
+Silence is where you hold on to nothing.`,
+    source: null,
+    tags: ["silence"],
+  },
+  {
+    number: 2642,
+    text: `Drop the attempts to “be mindful” and simply watch
+what is happening right now.
+A gaze without a goal is the shortest path.
+Everything else is an extra detour.`,
+    source: null,
+    tags: ["silence"],
+  },
+  {
+    number: 2643,
+    text: `Every minute of non-involvement is a minute of freedom
+that no one can ever take from you.
+Collect them.
+Not for a result, but because you have no other life than this one.`,
+    source: null,
+    tags: ["silence"],
+  },
+  {
+    number: 2644,
+    text: `You are not late and not behind.
+Any moment in which you remembered is a beginning.
+Remember now: look at what is looking.`,
+    source: null,
+    tags: ["silence"],
+  },
+  {
+    number: 2645,
+    text: `Tell me, what is it you plan to do with your one
+wild and precious life?`,
+    source: "Mary Oliver",
+    tags: ["silence"],
+  },
+  {
+    number: 2646,
+    text: `Practice in the midst of activity is immeasurably superior to practice in stillness.`,
+    source: "Hakuin Ekaku",
+    tags: ["silence"],
+  },
+  {
+    number: 2647,
+    text: `Truly there is nothing other than the true purpose of the present moment.
+A person’s whole life is a succession of moments, one after another.`,
+    source: "Yamamoto Tsunetomo",
+    tags: ["silence"],
+  },
+  {
+    number: 2648,
+    text: `The mind that stops on nothing is called immovable wisdom.`,
+    source: "Takuan Soho",
+    tags: ["silence"],
+  },
+  {
+    number: 2649,
+    text: `When you do something, burn in it completely, like a good bonfire,
+leaving no trace of yourself.`,
+    source: "Shunryu Suzuki",
+    tags: ["silence"],
+  },
+  {
+    number: 2650,
+    text: `When you are dead earnest, you bend every event,
+every second of your life, to your purpose.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silence"],
+  },
+  {
+    number: 2651,
+    text: `You must be willing to spend most of your time on a plateau and keep practicing,
+even when it seems you are getting nowhere.`,
+    source: "George Leonard",
+    tags: ["silence"],
+  },
+  {
+    number: 2652,
+    text: `The urge to get up is strongest the minute the mind has nothing to do.
+That minute is why you sat down. Stay in it for ten more breaths.`,
+    source: null,
+    tags: ["silence"],
+  },
+  {
+    number: 2653,
+    text: `A year from now you will not remember any single session.
+Yet the person who will be remembering is built out of them. Add one today.`,
+    source: null,
+    tags: ["silence"],
+  },
+  {
+    number: 2654,
+    text: `The fear of stepping out will not go away, and there is no need to wait for it.
+Give it room in your belly and walk with it. Trembling knees walk no worse than steady ones.`,
+    source: null,
+    tags: ["silence"],
+  },
+  {
+    number: 2655,
+    text: `Distracted a hundred times in half an hour and returned a hundred times — that is a hundred reps.
+The strength of attention grows at the very moment of returning. You just did the hundred and first.`,
+    source: null,
+    tags: ["silence"],
+  },
+  {
+    number: 2656,
+    text: `When everything goes great, attention slips away faster than in trouble: luck lulls you to sleep.
+On the rise, check whether you can still hear your own footsteps.`,
+    source: null,
+    tags: ["silence"],
+  },
+  {
+    number: 2657,
+    text: `Do not wait for the day when it becomes easy and you can get serious.
+It becomes easy from practicing. Today’s twenty minutes are “getting serious”.`,
+    source: null,
+    tags: ["silence"],
+  },
+  {
+    number: 2658,
+    text: `Arise, awake!
+Sharp as a razor’s edge and hard to tread is this path, say the sages.`,
+    source: "Katha Upanishad, 1.3.14",
+    tags: ["silence"],
+  },
+  {
+    number: 2659,
+    text: `A pause in conversation feels scary for about three seconds.
+On the fourth, it opens up, and the other person says what they actually came to say.
+Sit through to the fourth.`,
+    source: null,
+    tags: ["silence"],
+  },
 ];

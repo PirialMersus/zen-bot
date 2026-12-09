@@ -401,7 +401,7 @@ Solo lo nuevo puede mostrarte lo que nunca has conocido y hacerte más sabio.`,
     number: 37,
     text: `Nuestro problema es que nunca escuchamos para entender.
 Escuchamos para responder.
-Quizás esta es la naturaleza del “yo”: usa todo para hacer su personalidad más sólida, más fuerte, más monumental.
+Quizás esta es la naturaleza del «yo»: usa todo para hacer su personalidad más sólida, más fuerte, más monumental.
 Usa amigos, conocidos, extraños en redes sociales, hijos, familia y seres queridos.
 Para esto, sacrifica oportunidades, su futuro, sus sueños y la calidez en la que los seres queridos podrían haber encontrado consuelo.
 Disfrazado de servicialidad, escucha solo para poder responder.`,
@@ -427,7 +427,7 @@ Sin embargo, preferimos elegir el sufrimiento que aceptar este hecho - y la resp
 Construye un ataúd.
 Acuéstate en él y cierra la tapa sobre ti.
 Descansa.
-Piensa en el día en que “todo está mal” sea realmente el caso.
+Piensa en el día en que «todo está mal» sea realmente el caso.
 Por ahora, aún puedes apartar la tapa con tus propias manos.
 Compara ambos.
 ¿No ayudó?
@@ -441,19 +441,19 @@ Compara.`,
   },
   {
     number: 41,
-    text: `Voy a describir lo que se presenta como la técnica de liberación más aterradora y, al mismo tiempo, increíblemente efectiva. Es la “autolisis espiritual” de Jed McKenna - una especie de autodigestión espiritual. También es la técnica más aterradora y dolorosa para mí. Me llevó mucho tiempo decidirme a probarla, porque entendí que detenerse a mitad de camino no era una opción en absoluto. Permítanme repetir: deben estar listos para esta técnica y pensar cien veces si están realmente decididos a ir hasta el final. Si se detienen a mitad de camino, puede destrozarlos, sumirlos en una profunda depresión y empeorar las cosas.
+    text: `Voy a describir lo que se presenta como la técnica de liberación más aterradora y, al mismo tiempo, increíblemente efectiva. Es la «autolisis espiritual» de Jed McKenna - una especie de autodigestión espiritual. También es la técnica más aterradora y dolorosa para mí. Me llevó mucho tiempo decidirme a probarla, porque entendí que detenerse a mitad de camino no era una opción en absoluto. Permítanme repetir: deben estar listos para esta técnica y pensar cien veces si están realmente decididos a ir hasta el final. Si se detienen a mitad de camino, puede destrozarlos, sumirlos en una profunda depresión y empeorar las cosas.
 
-Así es como funciona la técnica. Toma una hoja de papel y escribe la verdad sobre ti mismo. Luego lee lo que has escrito y pregunta: “¿Es esto realmente cierto? ¿Por qué mentirte a ti mismo?” Por lo general, lo tachas y escribes una versión más precisa de la verdad. Sigue escribiendo y reescribiendo hasta que lo que quede sea la verdad.
+Así es como funciona la técnica. Toma una hoja de papel y escribe la verdad sobre ti mismo. Luego lee lo que has escrito y pregunta: «¿Es esto realmente cierto? ¿Por qué mentirte a ti mismo?» Por lo general, lo tachas y escribes una versión más precisa de la verdad. Sigue escribiendo y reescribiendo hasta que lo que quede sea la verdad.
 
-¿Por dónde debes empezar? Empieza por el evento más doloroso de tu vida. Cuando alguien te engañó o traicionó, o cuando tú mismo trataste mal a alguien. Por supuesto, tenías tus razones, y esas personas también tuvieron la culpa - pero ¿todavía duele por dentro? Entonces toma ese evento y escribe sobre él. Por ejemplo: “Lo dejé porque nunca me amó”, o “Mi jefe me despidió porque es un completo bastardo que solo me estaba usando”.
+¿Por dónde debes empezar? Empieza por el evento más doloroso de tu vida. Cuando alguien te engañó o traicionó, o cuando tú mismo trataste mal a alguien. Por supuesto, tenías tus razones, y esas personas también tuvieron la culpa - pero ¿todavía duele por dentro? Entonces toma ese evento y escribe sobre él. Por ejemplo: «Lo dejé porque nunca me amó», o «Mi jefe me despidió porque es un completo bastardo que solo me estaba usando».
 
 Cualquiera que no pueda llevar la autolisis hasta el final nunca se acercará a comprenderse a sí mismo y su verdadera naturaleza.
 
 CUATRO REGLAS a tener en cuenta:
 
-Regla 1. Si te detienes en “Soy una mala persona”, sabe que esto es una mentira.
+Regla 1. Si te detienes en «Soy una mala persona», sabe que esto es una mentira.
 
-El autocastigo no funciona aquí. Pregúntate: “¿Realmente creo que soy una mierda?” Probablemente no. Esto no se trata de caer desde una gran altura. Se trata de honestidad. Ve más allá. Ve aún más allá. Hasta que te sientas liberado, sigues mintiendo. Una sensación de libertad y ligereza es el criterio para saber que has terminado. Si te sientes como la forma más baja de escoria, esa aún no es la verdad.
+El autocastigo no funciona aquí. Pregúntate: «¿Realmente creo que soy una mierda?» Probablemente no. Esto no se trata de caer desde una gran altura. Se trata de honestidad. Ve más allá. Ve aún más allá. Hasta que te sientas liberado, sigues mintiendo. Una sensación de libertad y ligereza es el criterio para saber que has terminado. Si te sientes como la forma más baja de escoria, esa aún no es la verdad.
 
 Regla 2. La técnica es aterradora, pero no debes detenerte a mitad de camino.
 
@@ -487,7 +487,7 @@ Sumergirse en las profundidades cambia cómo ves lo que está sucediendo. Volver
     number: 43,
     text: `Para ser libre, debes aprender a distinguir lo que sabes de lo que te han enseñado a pensar.
 Por ejemplo, sabes perfectamente bien que no recuerdas haber nacido y no tienes un sentido directo de tu propia mortalidad.
-Y sin embargo dices: “Nací.”
+Y sin embargo dices: «Nací.»
 Eso es una mentira.
 No tienes conocimiento de primera mano de tu nacimiento.
 Te enseñaron a pensar de esa manera.
@@ -526,11 +526,11 @@ La mayoría de la gente quiere un joven dulce y agradable, o mejor aún, un abue
 
 Se supone que el Abuelo Dulce repite que todo sucede a su debido tiempo, y si aún no estás sentado en posición de loto durante ocho horas al día, simplemente no es tu momento. Todo está bien. Así que sigue haciendo lo que haces, y todo sucederá.
 
-Con gusto repetirá la misma respuesta a la misma pregunta trescientas veces durante el satsang, respondiendo pacientemente a las preguntas primitivas de mujeres perezosas que se han embotado tanto por la ociosidad que todo lo que pueden hacer es “hablar”. No pueden escuchar, no pueden actuar; solo pueden hablar.
+Con gusto repetirá la misma respuesta a la misma pregunta trescientas veces durante el satsang, respondiendo pacientemente a las preguntas primitivas de mujeres perezosas que se han embotado tanto por la ociosidad que todo lo que pueden hacer es «hablar». No pueden escuchar, no pueden actuar; solo pueden hablar.
 
-Y mientras derraman lágrimas de alegría, él derramará palabras tranquilizadoras sobre sus corazones y luego les permitirá abrazarlo. Él, por supuesto, dirá “Namaste” por razones que nadie entiende del todo, y dará bendiciones mientras acepta flores y enjuga lágrimas de felicidad.
+Y mientras derraman lágrimas de alegría, él derramará palabras tranquilizadoras sobre sus corazones y luego les permitirá abrazarlo. Él, por supuesto, dirá «Namaste» por razones que nadie entiende del todo, y dará bendiciones mientras acepta flores y enjuga lágrimas de felicidad.
 
-Porque el Abuelo Dulce nunca dirá: “¿Qué demonios haces aquí por segunda vez, haciendo una pregunta que acabo de responderle a ese tipo del suéter naranja? ¿Estás sordo, o viniste aquí a disfrutar al son de una flauta? ¿Qué te dije que hicieras ayer? ¿Te sentaste durante tres horas ayer, o vas a contarme tus dificultades de nuevo?”
+Porque el Abuelo Dulce nunca dirá: «¿Qué demonios haces aquí por segunda vez, haciendo una pregunta que acabo de responderle a ese tipo del suéter naranja? ¿Estás sordo, o viniste aquí a disfrutar al son de una flauta? ¿Qué te dije que hicieras ayer? ¿Te sentaste durante tres horas ayer, o vas a contarme tus dificultades de nuevo?»
 
 El Abuelo Dulce nunca te dirá que te vayas a la mierda, porque tu mente no está ocupada reflexionando sobre sus respuestas. Está ocupada inventando nuevas preguntas mientras él aún está hablando.
 
@@ -555,9 +555,9 @@ Y ganará su vida no de satsangs y libros, sino porque sabe cómo hacer excelent
   },
   {
     number: 48,
-    text: `Puedes entender la frase “No hay nadie que despierte” al ver que un personaje en un sueño no vive dentro del sueño para despertar.
+    text: `Puedes entender la frase «No hay nadie que despierte» al ver que un personaje en un sueño no vive dentro del sueño para despertar.
 El personaje mismo está siendo soñado.
-Pero no está siendo soñado por otro tú, por tu “yo real”, o por ti en algún otro estado de conciencia.
+Pero no está siendo soñado por otro tú, por tu «yo real», o por ti en algún otro estado de conciencia.
 Tampoco está siendo soñado por otra versión de sí mismo.
 Simplemente está siendo soñado.
 Tú estás siendo soñado.`,
@@ -575,11 +575,11 @@ Tú estás siendo soñado.`,
     number: 50,
     text: `Vivimos como si otro año estuviera garantizado para seguir a este, luego otra década, y luego otra... Hacemos planes como si nos estuviéramos preparando para algo importante que está destinado a llegar en diez o quince años. Primero nos pondremos sanos, estaremos seguros, criaremos a nuestros hijos, leeremos los libros correctos, completaremos los cursos correctos - y entonces llegará.
 
-Pero la verdad es que no hay nada esperándonos allí. Cuando hayas hecho todo eso, no habrá nada allí. Nada en absoluto. No habrá ningún gran “entonces”. Y en los últimos cinco años, cuando tu cuerpo se haya vuelto viejo, enfermo y ya no sea capaz de creer en un dulce mañana, la verdad entrará en tu mente junto con la sensación de que has sido engañado. Cada célula de tu cuerpo gritará: “¡Espera! Acabo de empezar a vivir. Aquí es cuando se suponía que todo iba a empezar.” Pero estarás demasiado cansado y frágil para seguir engañándote. Y así tendrás que pasar tus años restantes con la sensación de una vida desperdiciada, de traición y de tu propia necedad.
+Pero la verdad es que no hay nada esperándonos allí. Cuando hayas hecho todo eso, no habrá nada allí. Nada en absoluto. No habrá ningún gran «entonces». Y en los últimos cinco años, cuando tu cuerpo se haya vuelto viejo, enfermo y ya no sea capaz de creer en un dulce mañana, la verdad entrará en tu mente junto con la sensación de que has sido engañado. Cada célula de tu cuerpo gritará: «¡Espera! Acabo de empezar a vivir. Aquí es cuando se suponía que todo iba a empezar.» Pero estarás demasiado cansado y frágil para seguir engañándote. Y así tendrás que pasar tus años restantes con la sensación de una vida desperdiciada, de traición y de tu propia necedad.
 
 Después de todo, amabas genuinamente la vida y sentías que ella te correspondía. Le diste todo. Honestamente le diste todo - y te traicionó. Eligió a otros, a los jóvenes y fuertes, y te dejó solo.
 
-Sí, tarde o temprano, te acostarás en tu cama pensando que la vida es injusta y que así no deberían ser las cosas. La acusarás, sin embargo, en el fondo sabrás que no ha hecho nada malo. La vida siempre fue honesta contigo. Te dijo que tarde o temprano todo terminaría. Te dijo que cuando llegara el momento, todo - absolutamente todo - te sería arrebatado. Te dijo que tus valores no valdrían nada, e incluso te dio una línea de tiempo aproximada. Y cuando hiciste preguntas filosóficas, respondió que la vida no tenía significado y nunca lo tuvo. Pero no lo creíste. No quisiste creerlo. Así que ahora no tienes nada que reprocharle. Solo sonrió amargamente y se alejó, dejándote con una sola palabra: “Pringado.”
+Sí, tarde o temprano, te acostarás en tu cama pensando que la vida es injusta y que así no deberían ser las cosas. La acusarás, sin embargo, en el fondo sabrás que no ha hecho nada malo. La vida siempre fue honesta contigo. Te dijo que tarde o temprano todo terminaría. Te dijo que cuando llegara el momento, todo - absolutamente todo - te sería arrebatado. Te dijo que tus valores no valdrían nada, e incluso te dio una línea de tiempo aproximada. Y cuando hiciste preguntas filosóficas, respondió que la vida no tenía significado y nunca lo tuvo. Pero no lo creíste. No quisiste creerlo. Así que ahora no tienes nada que reprocharle. Solo sonrió amargamente y se alejó, dejándote con una sola palabra: «Pringado.»
 
 Ahora yaces solo, y tienes miedo. Miedo de que ya no puedas cambiar nada. El tiempo se acabó. Y con su paso llega una comprensión de lo que realmente importa - junto con la realización de que todos esos años dedicados a la salud, los logros, el éxito profesional y los apartamentos de lujo han sido devaluados. Fuiste un pringado. Malgastaste tu vida porque nunca encontraste el tiempo, en algún punto intermedio, para detenerte y mirar a tu alrededor. Nunca te tomaste ese tiempo. Estabas demasiado absorto en el juego y en el autoengaño. Repetiste tan a menudo que debías vivir ahora mismo que terminaste perdiendo la vida misma de la que hablabas.
 
@@ -600,7 +600,7 @@ Cuando la vaca envejece, se cansa y se agota, es sacrificada...`,
     text: `Si tienes ganas de ir a una reunión, levántate y ve. Si quieres un poco más de silencio y la calidez de los sonidos familiares, pide otro café... El mundo se encargará de ti. Hay una cosa que la mente no sabe: no sabe qué será lo mejor para ti, ni cómo se desarrollarán las cosas. Quizás no necesites esa reunión. Quizás la otra persona también llegue tarde. O quizás el trato se frustrará y perderás el pedido o el trabajo, pero encontrarás exactamente lo que necesitas.
 
 Recuerda esto sobre todo: la mente es el ejecutor del mundo. Un buen y fiel ejecutor.
-El mundo es un genio que da vida a todos tus deseos y sueños. Pero el mundo no tiene deseos propios. Así que si temes un huracán y lo imaginas destruyendo tu casa, el mundo lo arreglará para ti. ¿Quieres esa imagen? Aquí la tienes. Si te imaginas en una orilla blanca junto a la persona que amas, con gusto comenzará a pintar esa escena. ¿Quieres derrotar a todos en una lucha difícil? Ciertamente. ¿Quieres rescatar gatitos? No hay problema. Aquí hay gente cruel, y aquí hay gatitos. ¿Quieres ganar el derecho a tener éxito? Allá vamos - crearemos obstáculos y te daremos la voluntad para superarlos. Solo imagina tu vida, este año, mañana - y así será. Tus deseos y miedos determinan lo que ves, y por lo tanto lo que el mundo construirá. “Lo que desees, mi querido”, dice. “La mente y yo nos encargaremos de todo. Relájate y no te interpongas.”
+El mundo es un genio que da vida a todos tus deseos y sueños. Pero el mundo no tiene deseos propios. Así que si temes un huracán y lo imaginas destruyendo tu casa, el mundo lo arreglará para ti. ¿Quieres esa imagen? Aquí la tienes. Si te imaginas en una orilla blanca junto a la persona que amas, con gusto comenzará a pintar esa escena. ¿Quieres derrotar a todos en una lucha difícil? Ciertamente. ¿Quieres rescatar gatitos? No hay problema. Aquí hay gente cruel, y aquí hay gatitos. ¿Quieres ganar el derecho a tener éxito? Allá vamos - crearemos obstáculos y te daremos la voluntad para superarlos. Solo imagina tu vida, este año, mañana - y así será. Tus deseos y miedos determinan lo que ves, y por lo tanto lo que el mundo construirá. «Lo que desees, mi querido», dice. «La mente y yo nos encargaremos de todo. Relájate y no te interpongas.»
 
 Simplemente relájate y confía completamente en el mundo. Hará realidad todas tus fantasías.`,
     source: "Quiero Claridad",
@@ -623,7 +623,7 @@ Necesitaba frases cortas que pudiera releer a menudo, volviendo a la profundidad
 Algo que me ayudara a dejar de lado la superficialidad del mundo humano y volver a mí mismo.
 Aquí están esas palabras...
 
-“Todo pasa a través de ti. No hay nadie con quien luchar, nadie de quien huir. Nadie está aquí. Solo un sueño, creando un mundo dentro de sí mismo y de sí mismo: tiempo, eventos, personas, relaciones, el futuro, dilemas, planes, pensamientos, deseos, sentimientos. Silencio por todas partes. Escucha su sonido.”`,
+«Todo pasa a través de ti. No hay nadie con quien luchar, nadie de quien huir. Nadie está aquí. Solo un sueño, creando un mundo dentro de sí mismo y de sí mismo: tiempo, eventos, personas, relaciones, el futuro, dilemas, planes, pensamientos, deseos, sentimientos. Silencio por todas partes. Escucha su sonido.»`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -637,7 +637,7 @@ Por eso la verdad es el instrumento de influencia más poderoso - y por qué pro
   },
   {
     number: 56,
-    text: `Cuando las personas se niegan a dejar que sus relaciones mueran al viejo yo, se niegan a cambiar y se niegan a pagar con piezas preciosas de su amado “yo”, la relación muere antes que ellos.`,
+    text: `Cuando las personas se niegan a dejar que sus relaciones mueran al viejo yo, se niegan a cambiar y se niegan a pagar con piezas preciosas de su amado «yo», la relación muere antes que ellos.`,
     source: "Quiero Claridad",
     tags: ["citas"]
   },
@@ -647,7 +647,7 @@ Por eso la verdad es el instrumento de influencia más poderoso - y por qué pro
 Di lo que deba decirse, luego suéltalo y regresa a la posición del testigo.
 No hay necesidad de seguir hablando una vez que el pensamiento ha sido expresado.
 De lo contrario, obtienes un flujo interminable de palabras como esta:
-“No entiendo cuándo va a terminar esto no tengo tiempo para mí siempre hay problemas y ni un solo minuto para estar solo conmigo mismo Dios cuándo terminará esto”`,
+«No entiendo cuándo va a terminar esto no tengo tiempo para mí siempre hay problemas y ni un solo minuto para estar solo conmigo mismo Dios cuándo terminará esto»`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -686,7 +686,7 @@ Encuentra esas actividades y construye tus planes diarios en torno a ellas. No e
   },
   {
     number: 62,
-    text: `Cuando alguien te “ataca”, en lugar de reaccionar a su ego, deja que ellos reaccionen al tuyo.
+    text: `Cuando alguien te «ataca», en lugar de reaccionar a su ego, deja que ellos reaccionen al tuyo.
 Para hacer esto, empieza a observar el proceso. Notarás que tu oponente también está observando tu ego, siguiendo cada movimiento como un pequeño mono observa la cabeza de una serpiente.
 Siguen cada movimiento de tu ego, retroceden, se erizan y responden.
 Después de un tiempo, te detendrás y verás la confusión en el ego de la otra persona.
@@ -706,7 +706,7 @@ El enfoque oriental presta poca atención a la maduración y se centra en el des
 
 La cultura occidental, por el contrario, está orientada hacia la maduración y utiliza conceptos como el éxito, el autodesarrollo y la responsabilidad. Tiene más personas exitosas, que a menudo son profundamente infelices porque están desconectadas de una comprensión de sí mismas. Occidente está profundamente atrapado en la ilusión de la vida, sin embargo, se ha vuelto bastante cómodo dentro de ella.
 
-Mi camino es un enfoque integrado. El camino del “autodesarrollo + autoindagación” hace posible no solo despertar dentro del sueño, reconociendo la ilusión como una ilusión, sino también usar esa claridad para crear tus propios mundos dentro de él. Estas palabras no son del todo precisas, porque en el momento del despertar la visión del mundo en primera persona desaparece, junto con los conceptos de mío, tuyo y de otra persona...
+Mi camino es un enfoque integrado. El camino del «autodesarrollo + autoindagación» hace posible no solo despertar dentro del sueño, reconociendo la ilusión como una ilusión, sino también usar esa claridad para crear tus propios mundos dentro de él. Estas palabras no son del todo precisas, porque en el momento del despertar la visión del mundo en primera persona desaparece, junto con los conceptos de mío, tuyo y de otra persona...
 
 Como dicen: felicidad, placer y paz absoluta.`,
     source: "Quiero Claridad",
@@ -715,10 +715,10 @@ Como dicen: felicidad, placer y paz absoluta.`,
   {
     number: 64,
     text: `No eliges tus pensamientos, deseos, emociones o sentimientos...
-No puedes invocar ni un solo pensamiento a voluntad - ni siquiera el pensamiento: “Quiero tener una opción.”
+No puedes invocar ni un solo pensamiento a voluntad - ni siquiera el pensamiento: «Quiero tener una opción.»
 Simplemente aparece en tu mente cuando le place.
 Te das cuenta de ello, y luego un segundo pensamiento reclama la propiedad del primero.
-Dice: “Ese es mi pensamiento.”
+Dice: «Ese es mi pensamiento.»
 No tienes ninguna elección en absoluto.
 Solo tienes la sensación de que la elección es posible.
 
@@ -735,7 +735,7 @@ Eres meramente un programa, un transmisor sin voluntad propia, sin elección pro
     text: `La conciencia es saber precisamente lo que quiero.
 Todas las contradicciones, conflictos internos y externos, y la depresión están conectados con la confusión sobre esta misma pregunta.
 La gente se desgarra por la falta de claridad aquí.
-Para compensar su confusión, inventan palabras como “debo”, “debería” y “circunstancias”, escondiéndose de su propia ignorancia.
+Para compensar su confusión, inventan palabras como «debo», «debería» y «circunstancias», escondiéndose de su propia ignorancia.
 Y todo lo que se necesita es sentarse y mirar cuidadosamente tus deseos y necesidades.`,
     source: "Quiero Claridad",
     tags: ["citas"]
@@ -743,8 +743,8 @@ Y todo lo que se necesita es sentarse y mirar cuidadosamente tus deseos y necesi
   {
     number: 66,
     text: `Las personas más exitosas poseían dos habilidades que perfeccionaban cada día: atención y conciencia.
-La atención responde a la pregunta: “¿Qué estoy haciendo?” La fuerza de la atención se determina por cuánto tiempo puedes mantenerte enfocado en una tarea. ¿Con qué profundidad puedes sumergirte en una pregunta, apartando tu atención de todo lo demás para poder examinar o resolver un problema específico? La mayoría de la gente no dirige su atención; la sigue. Sin embargo, el tiempo dedicado a una tarea determina la calidad de la solución.
-La conciencia responde a la pregunta: “¿Por qué estoy haciendo esto?” De nuevo, pocas personas examinan adónde van, por qué van allí, qué les dará y si necesitan ir allí en absoluto. Responder a estas preguntas requiere dedicar tiempo y aplicar esa misma atención.
+La atención responde a la pregunta: «¿Qué estoy haciendo?» La fuerza de la atención se determina por cuánto tiempo puedes mantenerte enfocado en una tarea. ¿Con qué profundidad puedes sumergirte en una pregunta, apartando tu atención de todo lo demás para poder examinar o resolver un problema específico? La mayoría de la gente no dirige su atención; la sigue. Sin embargo, el tiempo dedicado a una tarea determina la calidad de la solución.
+La conciencia responde a la pregunta: «¿Por qué estoy haciendo esto?» De nuevo, pocas personas examinan adónde van, por qué van allí, qué les dará y si necesitan ir allí en absoluto. Responder a estas preguntas requiere dedicar tiempo y aplicar esa misma atención.
 He visto literalmente a personas que considero fuertes y exitosas dedicar un día entero a examinar sus metas personales, miedos y deseos, y a comprender lo que realmente quieren. Tomaban un lápiz y papel y se volvían hacia adentro. Cada domingo...
 Pocas personas hacen esto. Estas son dos grandes capacidades, y no surgen por sí mismas.`,
     source: "Quiero Claridad",
@@ -753,7 +753,7 @@ Pocas personas hacen esto. Estas son dos grandes capacidades, y no surgen por s�
   {
     number: 67,
     text: `La depresión surge cuando una persona quiere algo pero no sabe cómo conseguirlo.
-Entonces se sientan, agotados, y dicen: “Si no sé cómo conseguir lo que quiero, no haré nada.”
+Entonces se sientan, agotados, y dicen: «Si no sé cómo conseguir lo que quiero, no haré nada.»
 Pero la verdadera depresión se cura solo a través de la acción, sea cual sea esa acción.
 Incluso si no sabes cómo conseguir lo que quieres, sigue adelante y haz algo.
 Actúa contra la lógica, el sentido común e incluso tu propia falta de motivación.
@@ -777,9 +777,9 @@ Sigue hasta que los vecinos de abajo suban y empiecen a llamar a tu puerta.`,
   },
   {
     number: 70,
-    text: `Si quieres que tu hijo se enamore de la lectura y, lo que es igual de importante, que experimente lo que realmente significan las acciones maduras, las decisiones difíciles, la superación del miedo, la nobleza, el apoyo mutuo y la traición, cómprales el libro de Stephen King “El Instituto”.
+    text: `Si quieres que tu hijo se enamore de la lectura y, lo que es igual de importante, que experimente lo que realmente significan las acciones maduras, las decisiones difíciles, la superación del miedo, la nobleza, el apoyo mutuo y la traición, cómprales el libro de Stephen King «El Instituto».
 Esto no es un horror tradicional diseñado simplemente para asustarte. Es una historia especulativa contada a través de los ojos de Luke, de doce años, sobre cómo se ve obligado a crecer muy rápidamente y tomar sus propias decisiones. ¿Debería luchar, como su amigo Nick, sabiendo que la lucha está condenada, o rendirse, como tantos otros hacen?
-¿Debería aceptar las reglas impuestas cuando la desesperación misma grita: “Ríndete, haz lo que te dicen y te sentirás mejor de inmediato”? ¿Debería insensibilizarse, o seguir adelante a pesar de su miedo? Y hay una pregunta aún más grande: ¿vale la pena salvar el mundo si hacerlo significa torturar y matar niños? El libro plantea muchísimas preguntas sin dar respuestas. No son preguntas infantiles, sino preguntas que cada uno debe responder por sí mismo.
+¿Debería aceptar las reglas impuestas cuando la desesperación misma grita: «Ríndete, haz lo que te dicen y te sentirás mejor de inmediato»? ¿Debería insensibilizarse, o seguir adelante a pesar de su miedo? Y hay una pregunta aún más grande: ¿vale la pena salvar el mundo si hacerlo significa torturar y matar niños? El libro plantea muchísimas preguntas sin dar respuestas. No son preguntas infantiles, sino preguntas que cada uno debe responder por sí mismo.
 Todo el que lea este libro tomará su propia decisión y encontrará sus propias respuestas. Y eso es precisamente lo que tanto importa para un niño en crecimiento: aprender a tomar sus propias decisiones. Lo recomiendo encarecidamente.`,
     source: "Quiero Claridad",
     tags: ["lectura"]
@@ -823,7 +823,7 @@ Tú eres la presencia divina con la que la mente intenta comunicarse eternamente
   },
   {
     number: 76,
-    text: `“Si nos tumbamos en el sofá durante seis meses, no podremos levantarnos.
+    text: `«Si nos tumbamos en el sofá durante seis meses, no podremos levantarnos.
 Si el cerebro lee revistas idiotas, habla con tontos, escucha música ligera y sin sentido, y ve películas estúpidas, no tiene a quién culpar sino a sí mismo.
 El cerebro necesita trabajar duro.
 Duro es la palabra clave.
@@ -832,7 +832,7 @@ Un libro que puede ser fácil para otra persona pero difícil para ti.
 Una película que no entiendes.
 Entonces tendrás que pensar y leer reseñas.
 O una obra de teatro donde no puedas decir lo que el director intentaba expresar.
-Ahí es cuando el cerebro está haciendo su trabajo.”`,
+Ahí es cuando el cerebro está haciendo su trabajo.»`,
     source: "Tatyana Chernigovskaya",
     tags: ["citas"]
   },
@@ -852,7 +852,7 @@ Luchar contra la realidad es una locura.`,
   },
   {
     number: 79,
-    text: `Di siempre “Sí” al momento presente.
+    text: `Di siempre «Sí» al momento presente.
 ¿Qué podría ser más insensato que resistir internamente lo que ya es?
 ¿Qué podría ser más insensato que oponerse a la vida misma tal como se despliega ahora mismo?`,
     source: "Eckhart Tolle",
@@ -897,13 +897,13 @@ Por fuera, actúa como desees. Pero internamente, permanece anclado en una seren
   },
   {
     number: 86,
-    text: `El pasado se ha ido; el futuro aún no ha llegado. Vive en el “ahora” indivisible, libre de las divagaciones de la mente.`,
+    text: `El pasado se ha ido; el futuro aún no ha llegado. Vive en el «ahora» indivisible, libre de las divagaciones de la mente.`,
     source: "Yoga Vasistha",
     tags: ["silencio"]
   },
   {
     number: 87,
-    text: `Deja que el cuerpo actúe y la mente piense, pero sabe esto: “Yo soy solo el testigo de todo esto -puro e intocado.”`,
+    text: `Deja que el cuerpo actúe y la mente piense, pero sabe esto: «Yo soy solo el testigo de todo esto -puro e intocado.»`,
     source: "Yoga Vasistha",
     tags: ["silencio"]
   },
@@ -1161,7 +1161,7 @@ Esto requiere un desapego inquebrantable.`,
   {
     number: 123,
     text: `Dentro de todo este río de vida, hay un punto de quietud absoluta.
-Puedes entrar en él dejando de ser parte de lo que se llama “mi vida”.
+Puedes entrar en él dejando de ser parte de lo que se llama «mi vida».
 Indefinibilidad absoluta y no-saber.
 Aquí no hay tiempo.`,
     source: "Quiero Claridad",
@@ -1228,16 +1228,16 @@ La eternidad se extiende por delante.`,
   },
   {
     number: 132,
-    text: `¿Qué “soy”? ¿Qué “Quién soy yo”?
+    text: `¿Qué «soy»? ¿Qué «Quién soy yo»?
 Te aferras a estas preguntas como si fueran un salvavidas, aunque la mera presencia de la pregunta es solo otra maldita picazón en la parte posterior de la mente.
-No hay un “yo” que necesite entender o tomar conciencia de nada.
+No hay un «yo» que necesite entender o tomar conciencia de nada.
 Simplemente existe el proceso de percibir. Sin dueño. Sin centro. Sin observador.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
   {
     number: 133,
-    text: `Deja de buscar tu “verdadero ser”.
+    text: `Deja de buscar tu «verdadero ser».
 Eres lo que queda cuando toda búsqueda ha cesado.
 Mientras te sientas a esperar alguna revelación, tu mente simplemente está jugando con otro juguete espiritual, reemplazando un concepto por otro.`,
     source: "Quiero Claridad",
@@ -1245,7 +1245,7 @@ Mientras te sientas a esperar alguna revelación, tu mente simplemente está jug
   },
   {
     number: 134,
-    text: `Toda esta charla sobre “conciencia”, “presencia” y “el aquí y ahora” son completas patrañas mientras haya alguien detrás intentando aferrarse al momento.
+    text: `Toda esta charla sobre «conciencia», «presencia» y «el aquí y ahora» son completas patrañas mientras haya alguien detrás intentando aferrarse al momento.
 Nadie se aferra a nada. Todo fluye por sí mismo.
 No eres tú quien es consciente. Eres aquello sobre lo que todo esto se despliega, sin que hagas el más mínimo esfuerzo.`,
     source: "Quiero Claridad",
@@ -1253,15 +1253,15 @@ No eres tú quien es consciente. Eres aquello sobre lo que todo esto se desplieg
   },
   {
     number: 135,
-    text: `Deja de obsesionarte con tu “práctica” como si fuera un tesoro sagrado.
+    text: `Deja de obsesionarte con tu «práctica» como si fuera un tesoro sagrado.
 Si practicas la conciencia, entonces hay alguien que practica y algo que practicar. Eso es puro sueño.
-La iluminación no es estar “en un estado de conciencia”. Es cuando ya no queda nadie para ser inconsciente.`,
+La iluminación no es estar «en un estado de conciencia». Es cuando ya no queda nadie para ser inconsciente.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
   {
     number: 136,
-    text: `Olvídate de todos tus estados, revelaciones y “prácticas profundas”.
+    text: `Olvídate de todos tus estados, revelaciones y «prácticas profundas».
 Todo lo que puede ser experimentado desaparecerá. Todo lo que puede ser sentido llegará a su fin.
 Solo permanece lo que no tiene nombre, ni forma, ni maldita historia espiritual.`,
     source: "Quiero Claridad",
@@ -1305,15 +1305,15 @@ Miras el mundo a través del cristal nublado de los conceptos y crees que estás
   },
   {
     number: 141,
-    text: `Lo que llamas “yo” es simplemente un hábito de la memoria, sostenido por un flujo ininterrumpido de parloteo interno.
-Silencia esa cháchara por solo un minuto - ¿y dónde está tu “yo”?
+    text: `Lo que llamas «yo» es simplemente un hábito de la memoria, sostenido por un flujo ininterrumpido de parloteo interno.
+Silencia esa cháchara por solo un minuto - ¿y dónde está tu «yo»?
 Nunca estuvo ahí.`,
     source: "Robert Adams",
     tags: ["silencio"]
   },
   {
     number: 142,
-    text: `Cualquier práctica espiritual que fortalezca tu “yo” solo te hace más necio.
+    text: `Cualquier práctica espiritual que fortalezca tu «yo» solo te hace más necio.
 El objetivo no es mejorar el ego, hacerlo más espiritual o más tranquilo.
 El objetivo es ver cuán completamente inútil y falso es.`,
     source: "Jed McKenna",
@@ -1346,14 +1346,14 @@ Observa la pantalla en la que se desarrolla todo.`,
     number: 146,
     text: `Toda tu conciencia se reduce a notar tus pensamientos.
 Pero notar un pensamiento no significa que hayas salido de él.
-Sal del propio “observador”. ¿Quién dijo que eras tú quien observa, de todos modos?`,
+Sal del propio «observador». ¿Quién dijo que eras tú quien observa, de todos modos?`,
     source: "Ram Tzu",
     tags: ["silencio"]
   },
   {
     number: 147,
     text: `La conciencia no es una herramienta para hacer tu vida más cómoda o productiva.
-Es una guillotina que corta todo intento de la mente de aferrarse a algún “yo” estable.`,
+Es una guillotina que corta todo intento de la mente de aferrarse a algún «yo» estable.`,
     source: "Jed McKenna",
     tags: ["silencio"]
   },
@@ -1368,7 +1368,7 @@ Eso significa que los problemas existían solo en tu cabeza.`,
   },
   {
     number: 149,
-    text: `No intentes “estar en el momento”.
+    text: `No intentes «estar en el momento».
 El propio esfuerzo por estar en el momento crea tensión y demuestra que estás de nuevo involucrado en el juego.
 Simplemente deja que el momento ocurra sin ti.
 No se supone que debas estar ahí en absoluto.`,
@@ -1377,9 +1377,9 @@ No se supone que debas estar ahí en absoluto.`,
   },
   {
     number: 150,
-    text: `Cada vez que dices: “Me siento ansioso” o “He perdido mi concentración”, estás cometiendo un acto de suplantación.
+    text: `Cada vez que dices: «Me siento ansioso» o «He perdido mi concentración», estás cometiendo un acto de suplantación.
 La ansiedad está aquí. La concentración se ha dispersado.
-¿Pero dónde estás “tú” en todo esto?
+¿Pero dónde estás «tú» en todo esto?
 Tú eres aquello en lo que todo surge y desaparece.`,
     source: "Nisargadatta Maharaj",
     tags: ["silencio"]
@@ -1410,7 +1410,7 @@ Decoras tu búsqueda con velas, meditación, los estados correctos y gurús solo
   },
   {
     number: 154,
-    text: `La mayoría de los buscadores no quieren la iluminación. Quieren “confort espiritual”.
+    text: `La mayoría de los buscadores no quieren la iluminación. Quieren «confort espiritual».
 Quieren permanecer exactamente la misma persona, solo que sin problemas, con dicha constante y el respeto de los demás.
 Pero no puedes llevar tu equipaje contigo a un lugar donde tú mismo no existes.`,
     source: "Jed McKenna",
@@ -1418,7 +1418,7 @@ Pero no puedes llevar tu equipaje contigo a un lugar donde tú mismo no existes.
   },
   {
     number: 155,
-    text: `Deja de intentar convertirte en una “mejor versión de ti mismo”.
+    text: `Deja de intentar convertirte en una «mejor versión de ti mismo».
 Esta es la trampa más insidiosa de la mente.
 Estás intentando reparar un personaje en una película, en lugar de simplemente ver que eres la luz del proyector brillando sobre una pantalla vacía.`,
     source: "Jed McKenna",
@@ -1433,7 +1433,7 @@ Y ser honesto significa quemar toda tu historia hasta los cimientos - tus quejas
   },
   {
     number: 157,
-    text: `No existe tal cosa como la “evolución espiritual”.
+    text: `No existe tal cosa como la «evolución espiritual».
 O crees en el sueño y sufres dentro de él, o ves que es un sueño y dejas de invertir cualquier emoción en él.
 No hay tercera opción.`,
     source: "Jed McKenna",
@@ -1480,7 +1480,7 @@ Pero la libertad comienza donde termina esta autocompasión.`,
   },
   {
     number: 163,
-    text: `No hay “camino” hacia la verdad.
+    text: `No hay «camino» hacia la verdad.
 Un camino existe solo para alguien que va a algún lugar.
 Pero cuando el que va desaparece, el camino también desaparece - junto con cada pregunta.`,
     source: "Jed McKenna",
@@ -1565,14 +1565,14 @@ Es ver que toda tu personalidad, con todos sus dramas, no es más que una colecc
   },
   {
     number: 174,
-    text: `No puedes volverte libre, porque tú eres la libertad misma - la misma libertad en la que intentas forzar el concepto de “tú mismo”.
+    text: `No puedes volverte libre, porque tú eres la libertad misma - la misma libertad en la que intentas forzar el concepto de «tú mismo».
 Déjate en paz. Deja de tirar de la manga de la vida.`,
     source: "Karl Renz",
     tags: ["silencio"]
   },
   {
     number: 175,
-    text: `Tu llamada “práctica espiritual” es solo masturbación mental.
+    text: `Tu llamada «práctica espiritual» es solo masturbación mental.
 Te sientas ahí acariciando tu ego, pensando que te estás volviendo más consciente.
 No te estás volviendo más consciente; simplemente te estás convirtiendo en un mentiroso más hábil.
 Suéltalo todo ahora mismo.`,
@@ -1581,8 +1581,8 @@ Suéltalo todo ahora mismo.`,
   },
   {
     number: 176,
-    text: `Tu supuesta “personalidad” es solo un disco rayado de viejas quejas y miedos.
-Lo reproduces cada día y lo llamas “tú mismo”.
+    text: `Tu supuesta «personalidad» es solo un disco rayado de viejas quejas y miedos.
+Lo reproduces cada día y lo llamas «tú mismo».
 Levanta la aguja del disco.
 ¿Qué queda cuando todo ese ruido se apaga?`,
     source: "U. G. Krishnamurti",
@@ -1590,7 +1590,7 @@ Levanta la aguja del disco.
   },
   {
     number: 177,
-    text: `Pregúntate sin rodeos: “¿Qué quedaría de todos mis problemas si muriera ahora mismo?”
+    text: `Pregúntate sin rodeos: «¿Qué quedaría de todos mis problemas si muriera ahora mismo?»
 Nada.
 Entonces, ¿por qué demonios te preocupas por ellos, como si significaran algo?
 Ya estás muerto; simplemente aún no te has dado cuenta.`,
@@ -1599,7 +1599,7 @@ Ya estás muerto; simplemente aún no te has dado cuenta.`,
   },
   {
     number: 178,
-    text: `Estás atrapado en el ciclo de “búsqueda - esperanza - decepción”.
+    text: `Estás atrapado en el ciclo de «búsqueda - esperanza - decepción».
 Esperas que el próximo libro, técnica o realización finalmente te traiga paz.
 La paz llegará solo cuando comprendas que no hay nada que esperar y a nadie a quien preguntar.`,
     source: "Ram Tzu",
@@ -1607,7 +1607,7 @@ La paz llegará solo cuando comprendas que no hay nada que esperar y a nadie a q
   },
   {
     number: 179,
-    text: `Deja de esperar la iluminación como una “salida del infierno”.
+    text: `Deja de esperar la iluminación como una «salida del infierno».
 La iluminación es darse cuenta de que tanto el infierno como el que intenta escapar de él son soñados por la misma mente vacía.
 Suéltate a ti mismo.`,
     source: "U. G. Krishnamurti",
@@ -1626,14 +1626,14 @@ Mientras busques comodidad, nunca saldrás.`,
     number: 181,
     text: `Toda tu vida es ruido sin sentido.
 Inventas metas, sufres por ellas y luego te enorgulleces de tus victorias.
-Luego tu cuerpo se pudrirá en la tierra, y todas tus “profundas realizaciones” se convertirán en nada.
+Luego tu cuerpo se pudrirá en la tierra, y todas tus «profundas realizaciones» se convertirán en nada.
 Empieza con este hecho, ahora mismo.`,
     source: "Tony Parsons",
     tags: ["silencio"]
   },
   {
     number: 182,
-    text: `Preguntar “¿Cómo puedo despertar?” es como preguntar “¿Cómo puedo dejar de ser imaginario?”
+    text: `Preguntar «¿Cómo puedo despertar?» es como preguntar «¿Cómo puedo dejar de ser imaginario?»
 No hay manera.
 Un ser imaginario no puede hacer nada. Simplemente no existe.`,
     source: "Wei Wu Wei",
@@ -1649,7 +1649,7 @@ Te rodeas de prácticas para protegerte del terror del vacío.`,
   },
   {
     number: 184,
-    text: `No hay ninguna diferencia entre tu comportamiento “egoísta” y tu “práctica espiritual”.
+    text: `No hay ninguna diferencia entre tu comportamiento «egoísta» y tu «práctica espiritual».
 Ambos son simplemente intentos de una persona imaginaria para probarse a sí misma que existe.
 No vas a ninguna parte. Solo estás dando vueltas en el mismo sitio dentro de una alucinación.`,
     source: "Tony Parsons",
@@ -1665,7 +1665,7 @@ Desaparece. Y los problemas desaparecerán contigo.`,
   },
   {
     number: 186,
-    text: `En el momento en que intentas “no involucrarte”, te involucras en el juego llamado “estoy intentando no involucrarme”.
+    text: `En el momento en que intentas «no involucrarte», te involucras en el juego llamado «estoy intentando no involucrarme».
 Abandona estos intentos.
 Simplemente observa cómo el involucramiento surge por sí mismo y se desvanece por sí mismo.`,
     source: "Tony Parsons",
@@ -1699,7 +1699,7 @@ El problema surge solo cuando lo reclamas como tuyo.`,
   },
   {
     number: 190,
-    text: `Suelta la idea de que necesitas “alcanzar” la claridad.
+    text: `Suelta la idea de que necesitas «alcanzar» la claridad.
 El mismo buscador de claridad es la única nube que crea la ilusión de que el Sol ha desaparecido.
 Elimina al buscador, y solo queda la Luz pura.`,
     source: "Robert Powell",
@@ -1708,7 +1708,7 @@ Elimina al buscador, y solo queda la Luz pura.`,
   {
     number: 191,
     text: `El involucramiento es simplemente el hábito de alimentar la historia sobre ti mismo.
-La historia dice: “Necesito resolver esto”, “Debo entender”.
+La historia dice: «Necesito resolver esto», «Debo entender».
 No lo resuelvas. No lo entiendas.
 Deja la historia suspendida en el aire sin tu atención.`,
     source: "Richard Sylvester",
@@ -1716,7 +1716,7 @@ Deja la historia suspendida en el aire sin tu atención.`,
   },
   {
     number: 192,
-    text: `Tu supuesto “problema” existe solo como texto mental.
+    text: `Tu supuesto «problema» existe solo como texto mental.
 No está en el espacio físico.
 No está en la percepción pura.
 Apaga la narración interna - ¿dónde está tu drama?`,
@@ -1735,7 +1735,7 @@ Tú eres ese Espacio, no el ruido que lo atraviesa.`,
     number: 194,
     text: `Ahora mismo, no hay ningún personaje viviendo esta vida.
 Solo hay un flujo ininterrumpido y vivo de sensaciones, sonidos e imágenes.
-La idea de “tú” dentro de este flujo es solo otro pensamiento pasajero.
+La idea de «tú» dentro de este flujo es solo otro pensamiento pasajero.
 No te aferres a ella.`,
     source: "James Breakwell",
     tags: ["silencio"]
@@ -1759,7 +1759,7 @@ Tú no eres ese mecanismo. Tú eres el Vacío intocado en el que opera.`,
   },
   {
     number: 197,
-    text: `Deja de buscar “profundidad”.
+    text: `Deja de buscar «profundidad».
 La profundidad última está aquí mismo, en la superficie de este momento.
 Aquí está la pantalla, aquí está el sonido, aquí está el hecho de la presencia.
 Nada está oculto aquí. Todo ya está completamente revelado.`,
@@ -1784,7 +1784,7 @@ No entables conversación con ellos.`,
   },
   {
     number: 200,
-    text: `Todos tus intentos de “ir más profundo” son solo ruido.
+    text: `Todos tus intentos de «ir más profundo» son solo ruido.
 No necesitas ir a ninguna parte.
 Ya estás aquí. Siempre has estado aquí.
 Simplemente deja de saltar de la realidad a tu diálogo interno.`,
@@ -1827,8 +1827,8 @@ Eres solo una abolladura en el asiento. Disfruta del viaje - o cállate la puta 
   },
   {
     number: 205,
-    text: `Tu “yo” no es ni una gran alma ni una chispa divina.
-Tu “yo” es simplemente una hemorroide hinchada por su miedo interminable a su propio valor.
+    text: `Tu «yo» no es ni una gran alma ni una chispa divina.
+Tu «yo» es simplemente una hemorroide hinchada por su miedo interminable a su propio valor.
 Deja esa hemorroide en paz.
 Deja que se encoja por sí misma.`,
     source: "Mark O'Neil",
@@ -1845,7 +1845,7 @@ Y no hay absolutamente nada que necesites hacer al respecto ahora mismo.`,
   {
     number: 207,
     text: `Cállate.
-No en el sentido de “no hables en voz alta”.
+No en el sentido de «no hables en voz alta».
 Apaga ese ventilador de estiércol interno que genera una opinión sobre todo cada segundo.
 Permanece con el hecho desnudo. Sin interpretación.`,
     source: "Nick Rosen",
@@ -1863,7 +1863,7 @@ Eso es todo lo que hay en la claridad. Eres libre.`,
   {
     number: 209,
     text: `Deja de olfatear tus reacciones y de buscar explicaciones de causa y efecto.
-“Oh, me involucré porque no fui amado de niño”.
+«Oh, me involucré porque no fui amado de niño».
 ¿A quién le importa tu infancia?
 Solo existe este milímetro de percepción. Todo lo demás es mocos.`,
     source: "Mark O'Neil",
@@ -1871,7 +1871,7 @@ Solo existe este milímetro de percepción. Todo lo demás es mocos.`,
   },
   {
     number: 210,
-    text: `Ahora mismo, deja de fingir ser un “observador consciente”.
+    text: `Ahora mismo, deja de fingir ser un «observador consciente».
 No hay observador - solo un agujero en el espacio a través del cual el mundo se precipita.
 Sé ese agujero.
 No le des un nombre ni un estatus.`,
@@ -1888,7 +1888,7 @@ Más allá yace una lucidez completa, resonante, imperturbable.`,
   },
   {
     number: 212,
-    text: `Todo tu “trabajo espiritual” es una alucinación que intenta limpiar un espejo que nunca existió.
+    text: `Todo tu «trabajo espiritual» es una alucinación que intenta limpiar un espejo que nunca existió.
 Suelta el paño.
 Muere a la mente ahora mismo.`,
     source: "Leo Hart",
@@ -1905,7 +1905,7 @@ Olvida el significado. Simplemente ve el hecho.`,
   {
     number: 214,
     text: `Deja de preocuparte por tus estados.
-“Oh, hoy estoy en el estado equivocado. Oh, he perdido la presencia.”
+«Oh, hoy estoy en el estado equivocado. Oh, he perdido la presencia.»
 ¿Quién la perdió? ¿Una alucinación fantasma perdió un sentimiento fantasma?
 Deja que siga perdiendo cosas. ¿Qué tiene que ver eso contigo?`,
     source: "Leo Hart",
@@ -1913,7 +1913,7 @@ Deja que siga perdiendo cosas. ¿Qué tiene que ver eso contigo?`,
   },
   {
     number: 215,
-    text: `Toda tu “personalidad” es solo un montón de viejos desechos mentales a los que te inclinas por costumbre cada día y llamas “tú mismo.”
+    text: `Toda tu «personalidad» es solo un montón de viejos desechos mentales a los que te inclinas por costumbre cada día y llamas «tú mismo.»
 Quítate esa corona hecha de mierda y palos.
 Ahora mismo. Levántate y sal de tu propio diagnóstico.`,
     source: "Mark O'Neil",
@@ -1938,7 +1938,7 @@ Suelta los dedos. No eres tú quien cae - es tu ilusión.`,
   },
   {
     number: 218,
-    text: `Cada pregunta que haces - “¿Cómo dejo de involucrarme?” - es un intento de un personaje por aprender a morir con gracia en un sueño sin despertar.
+    text: `Cada pregunta que haces - «¿Cómo dejo de involucrarme?» - es un intento de un personaje por aprender a morir con gracia en un sueño sin despertar.
 No hay manera. El personaje siempre está involucrado.
 Simplemente ve que el personaje no eres tú.`,
     source: "Leo Hart",
@@ -1955,7 +1955,7 @@ Cuando no queda nadie a quien defender, cada flecha vuela a través del aire vac
   },
   {
     number: 220,
-    text: `Deja de buscar una “visión especial.”
+    text: `Deja de buscar una «visión especial.»
 El ver ya está ocurriendo ahora mismo: las paredes están ahí, el sonido sucede, las letras se están leyendo.
 No hay conocimiento secreto aquí.
 Tu patético ego inventa conocimiento secreto para sentirse importante.`,
@@ -1964,7 +1964,7 @@ Tu patético ego inventa conocimiento secreto para sentirse importante.`,
   },
   {
     number: 221,
-    text: `Todo tu “sufrimiento” es puro autoengaño.
+    text: `Todo tu «sufrimiento» es puro autoengaño.
 Inventas la historia, la crees, lloras por ella y luego buscas rescate de maestros espirituales.
 Detén este teatro barato de una sola persona.`,
     source: "Nick Rosen",
@@ -1990,7 +1990,7 @@ La Realidad permanecerá tan vacía e intacta como siempre ha sido.`,
   },
   {
     number: 224,
-    text: `Olvida las palabras “consciencia,” “espiritualidad” e “iluminación.”
+    text: `Olvida las palabras «consciencia,» «espiritualidad» e «iluminación.»
 Son solo un hueso que la mente se lanza a sí misma para distraerse del hecho de su propia irrealidad.
 Escupe el hueso. Permanece con nada.`,
     source: "Alan Hope",
@@ -1998,7 +1998,7 @@ Escupe el hueso. Permanece con nada.`,
   },
   {
     number: 225,
-    text: `Abre los ojos ahora mismo y mira: todo lo que ves no es el “mundo exterior.” Es una imagen dentro de tu cabeza.
+    text: `Abre los ojos ahora mismo y mira: todo lo que ves no es el «mundo exterior.» Es una imagen dentro de tu cabeza.
 Nunca has salido.
 Estás sentado en un vacío absoluto, resonante, viendo tu propio proyector de cine.`,
     source: "Nick Rosen",
@@ -2006,7 +2006,7 @@ Estás sentado en un vacío absoluto, resonante, viendo tu propio proyector de c
   },
   {
     number: 226,
-    text: `Tienes miedo de convertirte en “nada” porque crees que “nada” significa muerte.
+    text: `Tienes miedo de convertirte en «nada» porque crees que «nada» significa muerte.
 Pero, ¿tienes el coraje de mirar la verdad a la cara?
 Ya eres nada. Un Campo transparente, sin nombre, puro.
 Simplemente reconoce este hecho simple y deja de fingir ser alguien.`,
@@ -2057,8 +2057,8 @@ Despierta de esta tontería y mira al miedo directamente a la cara - se evaporar
   {
     number: 232,
     text: `Deja de buscar garantías de seguridad en este mundo.
-La única “seguridad” disponible para ti es la destrucción completa de la ilusión de control.
-Mientras busques estabilidad para tu “yo,” seguirás siendo un esclavo del caos.`,
+La única «seguridad» disponible para ti es la destrucción completa de la ilusión de control.
+Mientras busques estabilidad para tu «yo,» seguirás siendo un esclavo del caos.`,
     source: null,
     tags: ["silencio"]
   },
@@ -2066,14 +2066,14 @@ Mientras busques estabilidad para tu “yo,” seguirás siendo un esclavo del c
     number: 233,
     text: `Quieres captar la Verdad, sin embargo, te aterra decepcionarte con tu propia importancia.
 La Verdad no te considera especial.
-No le podría importar menos tus ambiciones, talentos o “crecimiento espiritual.”
+No le podría importar menos tus ambiciones, talentos o «crecimiento espiritual.»
 Haz las paces con tu vacío absoluto.`,
     source: null,
     tags: ["silencio"]
   },
   {
     number: 234,
-    text: `Cualquier pensamiento de que “estoy progresando en mi práctica” es una trampa.
+    text: `Cualquier pensamiento de que «estoy progresando en mi práctica» es una trampa.
 No hay progreso ni practicante.
 Solo hay presencia silenciosa, despejada, que ni siquiera es consciente de tus ridículos rankings de iluminación.`,
     source: null,
@@ -2095,7 +2095,7 @@ Todo este alboroto es meramente una forma de ahogar el silencio resonante que ta
   },
   {
     number: 237,
-    text: `Toda la búsqueda de placer y comodidad es meramente un intento de proteger un “yo” inexistente de encontrarse con el vacío.`,
+    text: `Toda la búsqueda de placer y comodidad es meramente un intento de proteger un «yo» inexistente de encontrarse con el vacío.`,
     source: "Nisargadatta Maharaj",
     tags: ["silencio"]
   },
@@ -2122,7 +2122,7 @@ Suelta la correa.`,
   },
   {
     number: 241,
-    text: `Buscas consuelo y “facilidad” por una sola razón:
+    text: `Buscas consuelo y «facilidad» por una sola razón:
 tienes miedo de mirar el vacío a la cara.
 Todo deseo de placer es solo un intento de cubrir el miedo a la muerte con pintura brillante.
 Deja de esconderte.`,
@@ -2131,7 +2131,7 @@ Deja de esconderte.`,
   },
   {
     number: 242,
-    text: `En tus manos, “no hacer nada” y “relajarse” son solo otra huida hacia la hibernación.
+    text: `En tus manos, «no hacer nada» y «relajarse» son solo otra huida hacia la hibernación.
 No estás en el flujo; simplemente estás apagando el interruptor de la lucidez porque no puedes soportar mirar tus propios desechos mentales.
 Enfrenta esa repulsión directamente.`,
     source: null,
@@ -2148,7 +2148,7 @@ Quema toda esa tontería sentimental hasta los cimientos, si tienes el coraje de
   },
   {
     number: 244,
-    text: `Cada vez que eliges el “camino fácil,” entregas los controles a tu robot biológico.
+    text: `Cada vez que eliges el «camino fácil,» entregas los controles a tu robot biológico.
 Y ese robot siempre te lleva al mismo lugar: un callejón sin salida de decepción.
 Deja de seguir su guía. Rompe el patrón ahora mismo.`,
     source: null,
@@ -2178,7 +2178,7 @@ Estás buscando una indulgencia que excuse tu pereza, tu miedo a la responsabili
   },
   {
     number: 248,
-    text: `Toda esta charla sobre la “naturaleza ilusoria del mundo” y la “no-acción” es un refugio favorito para los fracasados.
+    text: `Toda esta charla sobre la «naturaleza ilusoria del mundo» y la «no-acción» es un refugio favorito para los fracasados.
 En lugar de admitir su cobardía y ponerse a trabajar en todos los frentes que la vida exige, la gente se sienta en posición de loto y juega a ser sabios a quienes nada les importa.`,
     source: "Jed McKenna",
     tags: ["silencio"]
@@ -2186,7 +2186,7 @@ En lugar de admitir su cobardía y ponerse a trabajar en todos los frentes que l
   {
     number: 249,
     text: `La verdad no tiene compasión por tus traumas psicológicos o tus intentos fallidos de afirmarte en la sociedad.
-Si no sabes cómo vivir, actuar y tener éxito en el mundo material, ninguna cantidad de “iluminación” ocultará tu vacío e impotencia internos.`,
+Si no sabes cómo vivir, actuar y tener éxito en el mundo material, ninguna cantidad de «iluminación» ocultará tu vacío e impotencia internos.`,
     source: "U. G. Krishnamurti",
     tags: ["silencio"]
   },
@@ -2269,7 +2269,7 @@ Mantienes tu distancia y ya no inviertes energía en este circo.`,
   },
   {
     number: 260,
-    text: `Cuando vairagya (distancia de toda forma de identificación) se vuelve total, incluso la idea “estoy desapegado” desaparece.
+    text: `Cuando vairagya (distancia de toda forma de identificación) se vuelve total, incluso la idea «estoy desapegado» desaparece.
 Solo queda la no-implicación pura y sin esfuerzo: el espacio transparente en el que el mundo nace, danza y se desmorona en polvo sin dejarte un solo rasguño.`,
     source: null,
     tags: ["silencio"]
@@ -2315,8 +2315,8 @@ La única paz reside más allá de ella - donde dejas de invertir tu atención e
   },
   {
     number: 266,
-    text: `La mayoría de las llamadas “personas espirituales” simplemente cambian apegos mundanos por espirituales.
-Solían aferrarse al dinero y al estatus; ahora se aferran a la “conciencia” y la “pureza”.
+    text: `La mayoría de las llamadas «personas espirituales» simplemente cambian apegos mundanos por espirituales.
+Solían aferrarse al dinero y al estatus; ahora se aferran a la «conciencia» y la «pureza».
 Pero la jaula sigue siendo la misma. El verdadero paso es renunciar a todo tipo de equipaje, incluida la propia identidad de ser un buscador.`,
     source: "Jed McKenna",
     tags: ["silencio"]
@@ -2324,7 +2324,7 @@ Pero la jaula sigue siendo la misma. El verdadero paso es renunciar a todo tipo 
   {
     number: 267,
     text: `Constantemente intentas proteger lo que en realidad no está ahí.
-Todos tus miedos, resentimientos y búsqueda de consuelo sirven a un propósito: mantener el fantasma llamado “yo”.
+Todos tus miedos, resentimientos y búsqueda de consuelo sirven a un propósito: mantener el fantasma llamado «yo».
 Deja de alimentar este fantasma con tu atención, y verás que nada necesitó protección alguna vez.`,
     source: "U. G. Krishnamurti",
     tags: ["silencio"]
@@ -2355,7 +2355,7 @@ Retira esa creencia, da un paso atrás hacia el silencio - y todo el castillo de
   },
   {
     number: 271,
-    text: `Cuando “Grisha” está presente, Dios no lo está. Cuando Dios está presente, “Grisha” no lo está.`,
+    text: `Cuando «Grisha» está presente, Dios no lo está. Cuando Dios está presente, «Grisha» no lo está.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -2397,7 +2397,7 @@ El futuro no te pertenece.`,
   },
   {
     number: 276,
-    text: `Todo tu conflicto interno se basa en una cosa: dividir lo que sucede en “deseable” e “indeseable”.
+    text: `Todo tu conflicto interno se basa en una cosa: dividir lo que sucede en «deseable» e «indeseable».
 Deja de juzgar el momento.
 Cuando aceptas lo que es sin intentar remodelarlo para que se ajuste a tus preferencias, la mente pierde instantáneamente su poder.`,
     source: "Karl Renz",
@@ -2710,7 +2710,7 @@ Mira directamente aquí: ¿qué eres antes de todas las palabras, definiciones e
   },
   {
     number: 317,
-    text: `Renuncia a elegir entre lo agradable y lo desagradable, entre “quiero” y “no quiero”.
+    text: `Renuncia a elegir entre lo agradable y lo desagradable, entre «quiero» y «no quiero».
 Cuando la elección cesa, la mente se encuentra inmediatamente en un estado de absoluta no-implicación.`,
     source: null,
     tags: ["silencio"]
@@ -2789,7 +2789,7 @@ En el momento en que le das un nombre o una etiqueta a un suceso, pierdes la cla
   },
   {
     number: 328,
-    text: `No necesitas “conciencia espiritual”.
+    text: `No necesitas «conciencia espiritual».
 Necesitas lucidez básica, para que ceses de confundir tu propia película mental con el mundo real.`,
     source: null,
     tags: ["silencio"]
@@ -2797,13 +2797,13 @@ Necesitas lucidez básica, para que ceses de confundir tu propia película menta
   {
     number: 329,
     text: `La claridad es implacable.
-No deja espacio para tus reconfortantes cuentos de hadas, esperanzas o intentos de negociar un futuro “espiritual” acogedor.`,
+No deja espacio para tus reconfortantes cuentos de hadas, esperanzas o intentos de negociar un futuro «espiritual» acogedor.`,
     source: null,
     tags: ["silencio"]
   },
   {
     number: 330,
-    text: `La mayoría de la gente llama “claridad” a una colección pulcramente organizada de sus sueños.
+    text: `La mayoría de la gente llama «claridad» a una colección pulcramente organizada de sus sueños.
 La verdadera claridad comienza donde absolutamente toda estructura y soporte colapsan.`,
     source: null,
     tags: ["silencio"]
@@ -2845,14 +2845,14 @@ Sé el espacio completamente intocado en el que todo ello aparece y desaparece p
   {
     number: 336,
     text: `La búsqueda espiritual es una forma sutil de violencia contra ti mismo.
-Es la mente declarando constantemente: “Algo anda mal conmigo ahora mismo, y necesito mejorar.”
+Es la mente declarando constantemente: «Algo anda mal conmigo ahora mismo, y necesito mejorar.»
 Abandona esa idea. Todo ya está aquí.`,
     source: null,
     tags: ["silencio"]
   },
   {
     number: 337,
-    text: `No hay una persona separada que pueda “iluminarse”.
+    text: `No hay una persona separada que pueda «iluminarse».
 La Iluminación es precisamente la desaparición total de aquel que intentaba alcanzarla.`,
     source: null,
     tags: ["silencio"]
@@ -2868,7 +2868,7 @@ Cuando no guardas nada para ti, el propio miedo a la muerte y al sufrimiento des
   {
     number: 339,
     text: `El servicio no es complacer a la gente ni caridad realizada por buen karma.
-Es la completa anulación de la frontera entre “yo” y “otro”.
+Es la completa anulación de la frontera entre «yo» y «otro».
 Cuando sirves al mundo sin un solo pensamiento de recompensa, te estás sirviendo a ti mismo.`,
     source: null,
     tags: ["silencio"]
@@ -2950,7 +2950,7 @@ Explosiones retumban en él, la lluvia cae y los pájaros vuelan a través de é
   {
     number: 350,
     text: `La confianza total no requiere razones ni garantías.
-Es entregarse completamente al flujo del ser, sin preguntar: “¿Qué obtendré a cambio?”
+Es entregarse completamente al flujo del ser, sin preguntar: «¿Qué obtendré a cambio?»
 Depón tus armas, suelta tus dedos, y deja que la vida simplemente suceda.`,
     source: null,
     tags: ["silencio"]
@@ -2958,7 +2958,7 @@ Depón tus armas, suelta tus dedos, y deja que la vida simplemente suceda.`,
   {
     number: 351,
     text: `El amor verdadero no tiene nada que ver con la dependencia emocional o la búsqueda de calidez.
-El amor es la ausencia completa de un límite entre “tú” y “el otro”.
+El amor es la ausencia completa de un límite entre «tú» y «el otro».
 No es un sentimiento; es el colapso de toda barrera.`,
     source: null,
     tags: ["silencio"]
@@ -3002,7 +3002,7 @@ En esta no-implicación con tus propios fantasmas mentales, el mismo silencio qu
   },
   {
     number: 357,
-    text: `El amor verdadero nace donde el “yo” egoísta se consume por completo.
+    text: `El amor verdadero nace donde el «yo» egoísta se consume por completo.
 Es una luz libre y pura a la que no le importa dónde cae o a quién ilumina.`,
     source: null,
     tags: ["silencio"]
@@ -3040,7 +3040,7 @@ Soy la Esencia pura e intocada.`,
   {
     number: 362,
     text: `Mientras busques signos de iluminación o estados superiores, permaneces atrapado en tus propias proyecciones mentales.
-Suelta tanto la “búsqueda” como a quien “busca” - solo entonces permanecerá el Hecho.`,
+Suelta tanto la «búsqueda» como a quien «busca» - solo entonces permanecerá el Hecho.`,
     source: null,
     tags: ["silencio"]
   },
@@ -3075,7 +3075,7 @@ Cae en el lugar donde no hay ni una sola definición.`,
   },
   {
     number: 367,
-    text: `Nunca ha habido un “tú” que necesitara despertar.
+    text: `Nunca ha habido un «tú» que necesitara despertar.
 Toda la historia de tu búsqueda espiritual es solo un sueño sobre una persona que nunca existió.`,
     source: null,
     tags: ["silencio"]
@@ -3176,7 +3176,7 @@ Esta es la realidad inamovible que has estado buscando por todas partes.`,
   },
   {
     number: 381,
-    text: `Tu así llamada “vida ordinaria” es un sueño despierto.
+    text: `Tu así llamada «vida ordinaria» es un sueño despierto.
 Cada acción sucede en piloto automático.
 Interrumpe este sueño con una conciencia aguda e intransigente de ti mismo.`,
     source: "Richard Rose",
@@ -3256,7 +3256,7 @@ El momento adecuado es ahora.`,
   },
   {
     number: 393,
-    text: `Cuando tengas prisa, examina no solo lo que hay que hacer, sino también la sensación interna de “tengo que”.`,
+    text: `Cuando tengas prisa, examina no solo lo que hay que hacer, sino también la sensación interna de «tengo que».`,
     source: null,
     tags: ["silencio"]
   },
@@ -3319,7 +3319,7 @@ No la conviertas en la respuesta final.`,
   },
   {
     number: 402,
-    text: `Incluso el pensamiento “Soy consciente” es un evento en la experiencia. ¿Qué queda cuando no lo tomas como una descripción de ti mismo?`,
+    text: `Incluso el pensamiento «Soy consciente» es un evento en la experiencia. ¿Qué queda cuando no lo tomas como una descripción de ti mismo?`,
     source: null,
     tags: ["silencio"]
   },
@@ -3356,7 +3356,7 @@ No imagines una respuesta. Búscala en la experiencia directa.`,
   },
   {
     number: 408,
-    text: `Cuando dices “Estoy presente”, ¿qué confirma directamente esta afirmación aparte del pensamiento mismo?`,
+    text: `Cuando dices «Estoy presente», ¿qué confirma directamente esta afirmación aparte del pensamiento mismo?`,
     source: null,
     tags: ["silencio"]
   },
@@ -3426,7 +3426,7 @@ Investiga qué sucede cuando sus descripciones habituales ya no son tratadas com
   },
   {
     number: 419,
-    text: `Un pensamiento dice: “He vuelto a olvidar”. Investiga quién reclama la propiedad del olvido y quién exige un recuerdo continuo.`,
+    text: `Un pensamiento dice: «He vuelto a olvidar». Investiga quién reclama la propiedad del olvido y quién exige un recuerdo continuo.`,
     source: null,
     tags: ["silencio"]
   },
@@ -3462,7 +3462,7 @@ Investiga qué sucede cuando sus descripciones habituales ya no son tratadas com
   },
   {
     number: 425,
-    text: `No esperes a que el sentido del “yo” desaparezca.
+    text: `No esperes a que el sentido del «yo» desaparezca.
 Investiga de qué se compone en el mismo momento en que aparece.`,
     source: null,
     tags: ["silencio"]
@@ -3489,7 +3489,7 @@ Observa el deseo de permanecer abierto.`,
   },
   {
     number: 429,
-    text: `Explora no solo el contenido de un pensamiento, sino también el momento en que ese contenido se vuelve “mío”.`,
+    text: `Explora no solo el contenido de un pensamiento, sino también el momento en que ese contenido se vuelve «mío».`,
     source: null,
     tags: ["silencio"]
   },
@@ -3643,7 +3643,7 @@ Nótalo surgir, siéntelo en el cuerpo y explora el espacio entre el impulso y l
   },
   {
     number: 452,
-    text: `El “aquí y ahora” no es un lugar especial al que necesites llegar. Es el despliegue inmediato de lo que ya está sucediendo, antes de cualquiera de tus pensamientos al respecto.`,
+    text: `El «aquí y ahora» no es un lugar especial al que necesites llegar. Es el despliegue inmediato de lo que ya está sucediendo, antes de cualquiera de tus pensamientos al respecto.`,
     source: null,
     tags: ["silencio"]
   },
@@ -3706,7 +3706,7 @@ Siente esta respiración, estos sonidos, este momento.`,
   },
   {
     number: 462,
-    text: `No necesitas buscar un actor a cada segundo. Pero cuando aparece el pensamiento seguro “Yo fui quien hizo eso”, investiga cómo surgió este sentido de autoría.`,
+    text: `No necesitas buscar un actor a cada segundo. Pero cuando aparece el pensamiento seguro «Yo fui quien hizo eso», investiga cómo surgió este sentido de autoría.`,
     source: null,
     tags: ["silencio"]
   },
@@ -3719,7 +3719,7 @@ Deja de tratarla automáticamente como la única realidad.`,
   },
   {
     number: 464,
-    text: `El sentido del “yo” puede aparecer una y otra vez.
+    text: `El sentido del «yo» puede aparecer una y otra vez.
 No conviertas cada aparición en un problema.
 Nota cómo se siente, cómo cambia y qué lo hace parecer tan convincente.`,
     source: null,
@@ -3739,7 +3739,7 @@ Nota cómo se siente, cómo cambia y qué lo hace parecer tan convincente.`,
   },
   {
     number: 467,
-    text: `No necesitas preguntar "¿quién soy yo?" a cada segundo. A veces es suficiente ver cómo un pensamiento, una sensación y una acción surgen sin un comentario interior previo.`,
+    text: `No necesitas preguntar «¿quién soy yo?» a cada segundo. A veces es suficiente ver cómo un pensamiento, una sensación y una acción surgen sin un comentario interior previo.`,
     source: null,
     tags: ["silencio"]
   },
@@ -3809,7 +3809,7 @@ Si la experiencia directa no confirma tu interpretación, no fuerces la experien
   },
   {
     number: 478,
-    text: `Cuando aparece el pensamiento “más tarde”, no necesitas vencerlo inmediatamente.
+    text: `Cuando aparece el pensamiento «más tarde», no necesitas vencerlo inmediatamente.
 Nota el aplazamiento en sí, su promesa y lo que esperas ganar al posponer la práctica.`,
     source: null,
     tags: ["silencio"]
@@ -3961,7 +3961,7 @@ No elijas la primera por costumbre.`,
   },
   {
     number: 501,
-    text: `Fortalece tu determinación. ¿Estás dispuesto a practicar incluso cuando estás cansado, enojado o asustado, o solo cuando estás “de buen humor”?`,
+    text: `Fortalece tu determinación. ¿Estás dispuesto a practicar incluso cuando estás cansado, enojado o asustado, o solo cuando estás «de buen humor»?`,
     source: null,
     tags: ["silencio"]
   },
@@ -4019,31 +4019,31 @@ Emerge del piloto automático.`,
   },
   {
     number: 510,
-    text: `Pasa del “yo veo” al hecho directo: simplemente hay ver. A nivel de las apariencias, no hay vidente, solo el proceso mismo.`,
+    text: `Pasa del «yo veo» al hecho directo: simplemente hay ver. A nivel de las apariencias, no hay vidente, solo el proceso mismo.`,
     source: null,
     tags: ["silencio"]
   },
   {
     number: 511,
-    text: `La sensación surge por sí misma. La etiqueta “mío” o “para mí” es simplemente un pensamiento añadido una fracción de segundo después.`,
+    text: `La sensación surge por sí misma. La etiqueta «mío» o «para mí» es simplemente un pensamiento añadido una fracción de segundo después.`,
     source: null,
     tags: ["silencio"]
   },
   {
     number: 512,
-    text: `Cuando llegue la ansiedad, pregunta: “¿A quién pertenece?” Empieza a buscar al dueño, y solo encontrarás silencio.`,
+    text: `Cuando llegue la ansiedad, pregunta: «¿A quién pertenece?» Empieza a buscar al dueño, y solo encontrarás silencio.`,
     source: null,
     tags: ["silencio"]
   },
   {
     number: 513,
-    text: `Observa el movimiento de tu mano. Sucede por sí mismo. El pensamiento “yo la estoy moviendo” llega solo después de la acción.`,
+    text: `Observa el movimiento de tu mano. Sucede por sí mismo. El pensamiento «yo la estoy moviendo» llega solo después de la acción.`,
     source: null,
     tags: ["silencio"]
   },
   {
     number: 514,
-    text: `Siente el hecho desnudo de la presencia - “hay.” Suelta la palabra “yo.” Deja solo el ser puro, sin dueño.`,
+    text: `Siente el hecho desnudo de la presencia - «hay.» Suelta la palabra «yo.» Deja solo el ser puro, sin dueño.`,
     source: null,
     tags: ["silencio"]
   },
@@ -4112,7 +4112,7 @@ No te lances a ello.`,
   },
   {
     number: 525,
-    text: `Si notas el pensamiento “lo estoy haciendo genial en la meditación”, deséchalo. La verdadera meditación es cuando no hay nadie meditando.`,
+    text: `Si notas el pensamiento «lo estoy haciendo genial en la meditación», deséchalo. La verdadera meditación es cuando no hay nadie meditando.`,
     source: null,
     tags: ["silencio"]
   },
@@ -4364,10 +4364,10 @@ No te esfuerces por obtener lo que está ausente, y no rechaces lo que llega.`,
   },
   {
     number: 565,
-    text: `Haz de la indagación, junto con los sabios, sobre estas preguntas el trabajo de toda tu vida: “¿Qué soy yo?
+    text: `Haz de la indagación, junto con los sabios, sobre estas preguntas el trabajo de toda tu vida: «¿Qué soy yo?
 ¿Qué son los objetos visibles?
 ¿Qué son la vida y el alma viviente?
-¿Cómo y de dónde surgen?”`,
+¿Cómo y de dónde surgen?»`,
     source: "Yoga Vasistha",
     tags: ["silencio"]
   },
@@ -4397,7 +4397,7 @@ No te esfuerces por obtener lo que está ausente, y no rechaces lo que llega.`,
   },
   {
     number: 570,
-    text: `Viendo las innumerables distinciones en el mundo, permanece libre de divisiones como “yo,” “tú,” y el resto; contémplate a ti mismo como el Uno Supremo.`,
+    text: `Viendo las innumerables distinciones en el mundo, permanece libre de divisiones como «yo,» «tú,» y el resto; contémplate a ti mismo como el Uno Supremo.`,
     source: "Yoga Vasistha",
     tags: ["silencio"]
   },
@@ -4470,7 +4470,7 @@ Cuando te canses de la meditación, vuelve a leer y escuchar. Siéntate tranquil
   },
   {
     number: 582,
-    text: `Examina el pensamiento “Estoy actuando.” Encuentra a quien llamas el hacedor más allá de la propia idea de esa persona.`,
+    text: `Examina el pensamiento «Estoy actuando.» Encuentra a quien llamas el hacedor más allá de la propia idea de esa persona.`,
     source: "Yoga Vasistha",
     tags: ["silencio"]
   },
@@ -4513,7 +4513,7 @@ Investiga su naturaleza y no les añadas más pensamientos.`,
   },
   {
     number: 589,
-    text: `Investiga el sentimiento de “mío”: ¿dónde surge, y qué hace que una experiencia parezca pertenecerte?`,
+    text: `Investiga el sentimiento de «mío»: ¿dónde surge, y qué hace que una experiencia parezca pertenecerte?`,
     source: "Yoga Vasistha",
     tags: ["silencio"]
   },
@@ -4857,7 +4857,7 @@ Nota cómo surgen a través de los sentidos y regresa a la serena presencia.`,
   },
   {
     number: 644,
-    text: `Observa cómo surgen y se apaciguan los pensamientos, la energía vital y la idea de tu propio “Yo”. Explora el estado en el que estos procesos se disuelven.`,
+    text: `Observa cómo surgen y se apaciguan los pensamientos, la energía vital y la idea de tu propio «Yo». Explora el estado en el que estos procesos se disuelven.`,
     source: "Vijñāna Bhairava Tantra",
     tags: ["silencio"]
   },
@@ -5320,7 +5320,7 @@ Deja de posponer el reconocimiento de tu propia naturaleza.`,
   },
   {
     number: 714,
-    text: `En el momento de la ira no hay observador. Solo un segundo después aparece aquel que dice “estoy enfadado”.`,
+    text: `En el momento de la ira no hay observador. Solo un segundo después aparece aquel que dice «estoy enfadado».`,
     source: "Jiddu Krishnamurti",
     tags: ["silencio"]
   },
@@ -5408,7 +5408,7 @@ No controles. Relájate. Descansa.`,
   },
   {
     number: 727,
-    text: `Deja de lado toda pregunta excepto una: “¿Quién soy yo?” Esfuérzate por descubrir lo que verdaderamente eres.`,
+    text: `Deja de lado toda pregunta excepto una: «¿Quién soy yo?» Esfuérzate por descubrir lo que verdaderamente eres.`,
     source: "Nisargadatta Maharaj",
     tags: ["silencio"]
   },
@@ -6232,7 +6232,7 @@ Encuentra el principal.`,
   },
   {
     number: 854,
-    text: `No digas “no tengo tiempo” hasta que hayas examinado con honestidad cuánto tiempo dedicas cada día a cosas que no necesitas en absoluto.`,
+    text: `No digas «no tengo tiempo» hasta que hayas examinado con honestidad cuánto tiempo dedicas cada día a cosas que no necesitas en absoluto.`,
     source: null,
     tags: ["silencio"]
   },
@@ -6245,7 +6245,7 @@ Reconoce el hecho.`,
   },
   {
     number: 856,
-    text: `No uses “todo sucede por sí solo” como excusa para tu propia falta de disciplina.
+    text: `No uses «todo sucede por sí solo» como excusa para tu propia falta de disciplina.
 Observa lo que realmente depende de tus decisiones.`,
     source: null,
     tags: ["silencio"]
@@ -6258,7 +6258,7 @@ Observa lo que realmente depende de tus decisiones.`,
   },
   {
     number: 858,
-    text: `Si estás evitando a una persona, una tarea o una decisión, no lo encubras con las palabras “elijo el silencio”. Primero descubre exactamente de qué estás huyendo.`,
+    text: `Si estás evitando a una persona, una tarea o una decisión, no lo encubras con las palabras «elijo el silencio». Primero descubre exactamente de qué estás huyendo.`,
     source: null,
     tags: ["silencio"]
   },
@@ -6270,7 +6270,7 @@ Observa lo que realmente depende de tus decisiones.`,
   },
   {
     number: 860,
-    text: `No conviertas a los demás en el “samsara” que se interpone en tu despertar.
+    text: `No conviertas a los demás en el «samsara» que se interpone en tu despertar.
 Indaga tus propias reacciones ante ellos.`,
     source: null,
     tags: ["silencio"]
@@ -6385,7 +6385,7 @@ Ve lo falso como falso - y la guerra habrá terminado.`,
   },
   {
     number: 878,
-    text: `No existe ningún "yo superior". Donde está la Verdad, no hay ningún "tú".`,
+    text: `No existe ningún «yo superior». Donde está la Verdad, no hay ningún «tú».`,
     source: "Jed McKenna",
     tags: ["silencio"]
   },
@@ -6765,7 +6765,7 @@ No la aceptes como pago.`,
   },
   {
     number: 940,
-    text: `La iluminación no es "otro estado que aún no he visto". Es el fin de aquel que colecciona estados.`,
+    text: `La iluminación no es «otro estado que aún no he visto». Es el fin de aquel que colecciona estados.`,
     source: null,
     tags: ["silencio"]
   },
@@ -6797,7 +6797,7 @@ No lo pases por alto una segunda vez.`,
   },
   {
     number: 945,
-    text: `Mañana serás quienquiera que seas hoy - hasta que compruebes si aquel que "era" existió alguna vez.`,
+    text: `Mañana serás quienquiera que seas hoy - hasta que compruebes si aquel que «era» existió alguna vez.`,
     source: null,
     tags: ["silencio"]
   },
@@ -6858,7 +6858,7 @@ La práctica acabará contigo.`,
   },
   {
     number: 955,
-    text: `No estás posponiendo la práctica porque "aún no has entendido". "Aún no has entendido" porque estás posponiendo la práctica.`,
+    text: `No estás posponiendo la práctica porque «aún no has entendido». «Aún no has entendido» porque estás posponiendo la práctica.`,
     source: null,
     tags: ["silencio"]
   },
@@ -6882,7 +6882,7 @@ La práctica acabará contigo.`,
   },
   {
     number: 959,
-    text: `La pregunta "¿cómo está mi estado?" ya es un estado. ¿Quién lo está preguntando?`,
+    text: `La pregunta «¿cómo está mi estado?» ya es un estado. ¿Quién lo está preguntando?`,
     source: null,
     tags: ["silencio"]
   },
@@ -6925,7 +6925,7 @@ La respuesta muestra quién está practicando.`,
   },
   {
     number: 966,
-    text: `Detrás de cada "por fin lo entendí", la mente echa cimientos y se instala.
+    text: `Detrás de cada «por fin lo entendí», la mente echa cimientos y se instala.
 No construyas. El entendimiento no es propiedad de nadie.`,
     source: null,
     tags: ["silencio"]
@@ -6956,13 +6956,13 @@ No construyas. El entendimiento no es propiedad de nadie.`,
   },
   {
     number: 971,
-    text: `Si la práctica "no está funcionando", examina con qué estabas contando. La expectativa es el rastrillo de la mente.`,
+    text: `Si la práctica «no está funcionando», examina con qué estabas contando. La expectativa es el rastrillo de la mente.`,
     source: null,
     tags: ["silencio"]
   },
   {
     number: 972,
-    text: `Tu teléfono es el entrenador más honesto: cada vez que recurres a él sin pensar, la mente confiesa: "No me puedo soportar a mí misma". Escucha esa confesión.`,
+    text: `Tu teléfono es el entrenador más honesto: cada vez que recurres a él sin pensar, la mente confiesa: «No me puedo soportar a mí misma». Escucha esa confesión.`,
     source: null,
     tags: ["silencio"]
   },
@@ -7489,7 +7489,7 @@ La matriz adora a los ancianos sumisos.`,
   },
   {
     number: 1055,
-    text: `Temes perder tu "singularidad", a pesar de que tu individualidad es solo un disco desgastado que reproduce los traumas y miedos de otros.`,
+    text: `Temes perder tu «singularidad», a pesar de que tu individualidad es solo un disco desgastado que reproduce los traumas y miedos de otros.`,
     source: null,
     tags: ["silencio"]
   },
@@ -7507,7 +7507,7 @@ La matriz adora a los ancianos sumisos.`,
   },
   {
     number: 1058,
-    text: `La mente susurra: "Analicemos por qué me siento tan apático hoy". El buscador responde: "No hay nadie apático", - y hace lo que debe hacerse.`,
+    text: `La mente susurra: «Analicemos por qué me siento tan apático hoy». El buscador responde: «No hay nadie apático», - y hace lo que debe hacerse.`,
     source: null,
     tags: ["silencio"]
   },
@@ -7668,7 +7668,7 @@ Continuemos el juego».`,
   },
   {
     number: 1083,
-    text: `Si te encuentras con el concepto de "iluminación" en el camino, mátalo. Cualquier imagen mental de una meta se convierte en tu mayor obstáculo.`,
+    text: `Si te encuentras con el concepto de «iluminación» en el camino, mátalo. Cualquier imagen mental de una meta se convierte en tu mayor obstáculo.`,
     source: "Huangbo",
     tags: ["silencio"]
   },
@@ -7729,14 +7729,14 @@ Alguien podría decir: el personaje. Pero tampoco hay ningún personaje. Solo ha
   },
   {
     number: 1091,
-    text: `Existe la percepción, y existe la percepción desde la perspectiva del "yo". Esta última es una limitación de la percepción hacia el "yo".
-Para permanecer como la percepción, hay que percibir la percepción desde la perspectiva del "yo".`,
+    text: `Existe la percepción, y existe la percepción desde la perspectiva del «yo». Esta última es una limitación de la percepción hacia el «yo».
+Para permanecer como la percepción, hay que percibir la percepción desde la perspectiva del «yo».`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
   {
     number: 1092,
-    text: `Tan pronto como aparezca el pensamiento "más tarde", no discutas con él. Da un paso hacia tu práctica antes de que surja el siguiente pensamiento.
+    text: `Tan pronto como aparezca el pensamiento «más tarde», no discutas con él. Da un paso hacia tu práctica antes de que surja el siguiente pensamiento.
 La procrastinación se alimenta de la discusión.`,
     source: null,
     tags: ["silencio"]
@@ -7760,7 +7760,7 @@ No conviertas otro impulso en otro minuto perdido.`,
   },
   {
     number: 1095,
-    text: `Antes de distraerte o entretenerte, pregúntate: "¿Qué estoy buscando exactamente ahora?" No te conformes con la respuesta "descanso". Identifica la necesidad real. ¿De qué estás intentando escapar?`,
+    text: `Antes de distraerte o entretenerte, pregúntate: «¿Qué estoy buscando exactamente ahora?» No te conformes con la respuesta «descanso». Identifica la necesidad real. ¿De qué estás intentando escapar?`,
     source: null,
     tags: ["silencio"]
   },
@@ -7938,7 +7938,7 @@ Pregúntate: si este fuera tu último día, ¿estarías sentado aquí exactament
   },
   {
     number: 1121,
-    text: `Gurdjieff lo llamó el único milagro disponible para los seres humanos: una persona es capaz de cualquier cosa. Cada vez que dices "no puedo", cambias ese milagro por la comodidad de una excusa.`,
+    text: `Gurdjieff lo llamó el único milagro disponible para los seres humanos: una persona es capaz de cualquier cosa. Cada vez que dices «no puedo», cambias ese milagro por la comodidad de una excusa.`,
     source: "Gurdjieff",
     tags: ["silencio"]
   },
@@ -7952,7 +7952,7 @@ Bien. La irritación es un tentáculo que te saca del comportamiento automático
   {
     number: 1123,
     text: `¿Quieres motivación?
-Aquí la tienes: ya has pasado muchísimos días en todo excepto en lo que más importa. Cada nuevo día que comienza con el mismo "más tarde" no es una repetición; es una entrega más profunda.`,
+Aquí la tienes: ya has pasado muchísimos días en todo excepto en lo que más importa. Cada nuevo día que comienza con el mismo «más tarde» no es una repetición; es una entrega más profunda.`,
     source: null,
     tags: ["silencio"]
   },
@@ -7980,7 +7980,7 @@ Recupera al menos tu mañana. Haz que la primera hora del día sea tuya, y el re
   {
     number: 1127,
     text: `Steve Jobs se preguntaba cada mañana: si hoy fuera el último día de mi vida, ¿querría hacer lo que estoy a punto de hacer hoy?
-Cuando la respuesta es "no" durante demasiados días seguidos, es hora de cambiar algo.`,
+Cuando la respuesta es «no» durante demasiados días seguidos, es hora de cambiar algo.`,
     source: "Steve Jobs",
     tags: ["silencio"]
   },
@@ -8042,7 +8042,7 @@ Un día honesto. Eso puede ser suficiente para ver lo que era tu vida antes de e
   },
   {
     number: 1136,
-    text: `Te preguntas: "¿Para qué me sirve esto?" Porque dentro de un año o te agradecerás por este día, o volverás a preguntar "¿por qué?" una vez más. Solo que la pregunta pesará más.`,
+    text: `Te preguntas: «¿Para qué me sirve esto?» Porque dentro de un año o te agradecerás por este día, o volverás a preguntar «¿por qué?» una vez más. Solo que la pregunta pesará más.`,
     source: null,
     tags: ["silencio"]
   },
@@ -8076,7 +8076,7 @@ Recupera tu mañana.`,
   },
   {
     number: 1141,
-    text: `Primero la práctica, luego el correo. Primero la práctica, luego las noticias. Primero la práctica, luego todo lo demás. Nunca al revés, de lo contrario "todo lo demás" lo consumirá todo.`,
+    text: `Primero la práctica, luego el correo. Primero la práctica, luego las noticias. Primero la práctica, luego todo lo demás. Nunca al revés, de lo contrario «todo lo demás» lo consumirá todo.`,
     source: null,
     tags: ["silencio"]
   },
@@ -8126,7 +8126,7 @@ Una respiración. Comienza con una sola respiración.`,
   },
   {
     number: 1149,
-    text: `No "olvidaste" la práctica. Elegiste tu teléfono, la conversación, la comida, el sueño, el drama. Llámalo elección, y se vuelve tuya. Y lo que es tuyo, puedes cambiarlo.`,
+    text: `No «olvidaste» la práctica. Elegiste tu teléfono, la conversación, la comida, el sueño, el drama. Llámalo elección, y se vuelve tuya. Y lo que es tuyo, puedes cambiarlo.`,
     source: null,
     tags: ["silencio"]
   },
@@ -8165,7 +8165,7 @@ No te compensates ni te arrepientas. La regla: nunca te saltes más de uno. Dos 
   },
   {
     number: 1155,
-    text: `Prohíbete decir "ahora no es el momento". Reemplázalo con: "¿qué solo minuto de práctica puede ofrecer este exacto momento?" Siempre hay una respuesta.`,
+    text: `Prohíbete decir «ahora no es el momento». Reemplázalo con: «¿qué solo minuto de práctica puede ofrecer este exacto momento?» Siempre hay una respuesta.`,
     source: null,
     tags: ["silencio"]
   },
@@ -8209,7 +8209,7 @@ No estás atrapado entre ellas.`,
   },
   {
     number: 1162,
-    text: `Convierte la fatiga en una señal, no en una excusa. La fatiga es cuando el "yo" familiar comienza a fracturarse. El momento perfecto para mirar y ver quién está cansado.`,
+    text: `Convierte la fatiga en una señal, no en una excusa. La fatiga es cuando el «yo» familiar comienza a fracturarse. El momento perfecto para mirar y ver quién está cansado.`,
     source: null,
     tags: ["silencio"]
   },
@@ -8228,7 +8228,7 @@ Paga inmediatamente: acuéstate, levántate, siéntate.`,
   },
   {
     number: 1165,
-    text: `Siéntate y di en voz alta: "Hoy, la práctica importa más que mi estado de ánimo, mis tareas y mis relaciones". Si eso se siente vergonzoso, estás viviendo al revés.`,
+    text: `Siéntate y di en voz alta: «Hoy, la práctica importa más que mi estado de ánimo, mis tareas y mis relaciones». Si eso se siente vergonzoso, estás viviendo al revés.`,
     source: null,
     tags: ["silencio"]
   },
@@ -8248,7 +8248,7 @@ La tarde no tiene derecho a voto.`,
   },
   {
     number: 1168,
-    text: `Haz una lista de diez cosas que "interfieren con la práctica". Ahora reescríbela: "diez cosas que elijo en lugar de la práctica". Se lee diferente, ¿verdad?`,
+    text: `Haz una lista de diez cosas que «interfieren con la práctica». Ahora reescríbela: «diez cosas que elijo en lugar de la práctica». Se lee diferente, ¿verdad?`,
     source: null,
     tags: ["silencio"]
   },
@@ -8300,7 +8300,7 @@ Un rechazo consciente es mejor que cien inconscientes.`,
   },
   {
     number: 1176,
-    text: `Cada vez que te descubras pensando "no hay tiempo", detente y da una respiración más lenta de lo habitual.
+    text: `Cada vez que te descubras pensando «no hay tiempo», detente y da una respiración más lenta de lo habitual.
 Tan solo una. Ahora hubo tiempo. Recuerda esa sensación.`,
     source: null,
     tags: ["silencio"]
@@ -8362,7 +8362,7 @@ Lo demás es ensayar una imagen.`,
   },
   {
     number: 1185,
-    text: `Di "no" a una tarea hoy, y entrégale ese minuto liberado a la práctica. Así es como se ve la prioridad, no en tu mente, sino en la acción.`,
+    text: `Di «no» a una tarea hoy, y entrégale ese minuto liberado a la práctica. Así es como se ve la prioridad, no en tu mente, sino en la acción.`,
     source: null,
     tags: ["silencio"]
   },
@@ -8409,14 +8409,14 @@ Las horas pasadas dormido en piloto automático jamás podrán ser reclamadas po
   {
     number: 1192,
     text: `La práctica no es un suplemento para tu día como las vitaminas. La práctica es la tela con la que está tejido el día.
-Si es un "suplemento", teje al menos una hora con ella.
+Si es un «suplemento», teje al menos una hora con ella.
 Observa qué es lo que queda.`,
     source: null,
     tags: ["silencio"]
   },
   {
     number: 1193,
-    text: `Durante una semana, no registres tu práctica, registra a sus asesinos: el momento exacto en que el "ahora" se convirtió en "más tarde". Atrapa ese momento una vez, y verás al asesino cara a cara.`,
+    text: `Durante una semana, no registres tu práctica, registra a sus asesinos: el momento exacto en que el «ahora» se convirtió en «más tarde». Atrapa ese momento una vez, y verás al asesino cara a cara.`,
     source: null,
     tags: ["silencio"]
   },
@@ -8583,7 +8583,7 @@ de tu propia importancia y del ajetreo de la vida.`,
   },
   {
     number: 1219,
-    text: `Aun si "pasaste dormido" todo el día - en el momento en que lo notas, ya estás despierto.`,
+    text: `Aun si «pasaste dormido» todo el día - en el momento en que lo notas, ya estás despierto.`,
     source: null,
     tags: ["silencio"]
   },
@@ -9729,7 +9729,7 @@ En un minuto resultará ser solo una sensación, y no era para nada la que tomab
   },
   {
     number: 1407,
-    text: `"Hoy no va a funcionar" es la mentira matutina más común. Jamás ha sido probada ni una sola vez. Pruébala hoy.`,
+    text: `«Hoy no va a funcionar» es la mentira matutina más común. Jamás ha sido probada ni una sola vez. Pruébala hoy.`,
     source: null,
     tags: ["silencio"]
   },
@@ -9741,9 +9741,9 @@ En un minuto resultará ser solo una sensación, y no era para nada la que tomab
   },
   {
     number: 1409,
-    text: `No prometas "siempre". Promete "hoy".
-El "siempre" aterroriza a la mente y le da una excusa para huir.
-El "hoy" es demasiado pequeño para discutir con él.`,
+    text: `No prometas «siempre». Promete «hoy».
+El «siempre» aterroriza a la mente y le da una excusa para huir.
+El «hoy» es demasiado pequeño para discutir con él.`,
     source: null,
     tags: ["silencio"]
   },
@@ -9779,7 +9779,7 @@ Ha soportado mucho.`,
   },
   {
     number: 1414,
-    text: `Aquel que está "demasiado ocupado para practicar" suele estar ocupado evitando encontrarse consigo mismo.
+    text: `Aquel que está «demasiado ocupado para practicar» suele estar ocupado evitando encontrarse consigo mismo.
 La ocupación es la mejor armadura.
 Quítatela ahora mismo.`,
     source: null,
@@ -9801,7 +9801,7 @@ Por eso no puedes saltarte ni una sola: cualquiera de ellas podría ser la puert
   },
   {
     number: 1417,
-    text: `No hay sesiones "malas".
+    text: `No hay sesiones «malas».
 Solo hay aquellas que te mostraron cómo son las cosas verdaderamente.
 Una buena sesión alimenta el orgullo, una mala alimenta la comprensión.`,
     source: null,
@@ -9809,7 +9809,7 @@ Una buena sesión alimenta el orgullo, una mala alimenta la comprensión.`,
   },
   {
     number: 1418,
-    text: `No guardes tu práctica para las vacaciones, para un retiro, o para "cuando las cosas se calmen".
+    text: `No guardes tu práctica para las vacaciones, para un retiro, o para «cuando las cosas se calmen».
 Un retiro es simplemente el mismo día repetido muchas veces.
 Empieza con el día de hoy.`,
     source: null,
@@ -9818,7 +9818,7 @@ Empieza con el día de hoy.`,
   {
     number: 1419,
     text: `Deja que tu práctica sea desinteresada.
-No un "para qué", sino un "porque sí".
+No un «para qué», sino un «porque sí».
 Las cosas más preciosas de la vida suelen ser porque sí: una respiración, una mirada, una puesta de sol.`,
     source: null,
     tags: ["silencio"]
@@ -9856,7 +9856,7 @@ Consiste en dejar de ser alguien.
   },
   {
     number: 1424,
-    text: `Si no practicas hoy, mañana será exactamente el mismo "hoy no".
+    text: `Si no practicas hoy, mañana será exactamente el mismo «hoy no».
 El hábito de posponer las cosas también se entrena, y con mucho éxito.
 Elige qué entrenar.`,
     source: null,
@@ -10926,7 +10926,7 @@ renace con renovada fuerza.`,
   },
   {
     number: 1593,
-    text: `Si un altavoz en la calle transmitiera los pensamientos de tu cabeza, hace tiempo que te habrían llevado los enfermeros. Pero tú consideras este murmullo interno "tú mismo". Sonríele.`,
+    text: `Si un altavoz en la calle transmitiera los pensamientos de tu cabeza, hace tiempo que te habrían llevado los enfermeros. Pero tú consideras este murmullo interno «tú mismo». Sonríele.`,
     source: null,
     tags: ["silencio"]
   },
@@ -10950,7 +10950,7 @@ renace con renovada fuerza.`,
   },
   {
     number: 1597,
-    text: `Toda tu práctica consiste en que un pensamiento ("debo ser consciente") golpea con un palo a otro ("quiero un pastel"). Mientras tanto, la pura presencia se sienta con palomitas a ver este circo.`,
+    text: `Toda tu práctica consiste en que un pensamiento («debo ser consciente») golpea con un palo a otro («quiero un pastel»). Mientras tanto, la pura presencia se sienta con palomitas a ver este circo.`,
     source: null,
     tags: ["silencio"]
   },
@@ -10962,7 +10962,7 @@ renace con renovada fuerza.`,
   },
   {
     number: 1599,
-    text: `Tienes miedo de perderte el momento "aquí y ahora". ¿Adónde te lo vas a perder? ¿A un universo paralelo? Estás condenado al "aquí y ahora" de por vida.`,
+    text: `Tienes miedo de perderte el momento «aquí y ahora». ¿Adónde te lo vas a perder? ¿A un universo paralelo? Estás condenado al «aquí y ahora» de por vida.`,
     source: null,
     tags: ["silencio"]
   },
@@ -12150,7 +12150,7 @@ Abandona todo llegar a ser.`,
   },
   {
     number: 1773,
-    text: `Elimina la palabra "mío"
+    text: `Elimina la palabra «mío»
 de cada experiencia.
 No te apropies de la respiración, el pensamiento,
 el sentimiento o la acción.
@@ -12230,7 +12230,7 @@ sin añadirle nada.`,
   },
   {
     number: 1781,
-    text: `Deja de decir internamente "yo".
+    text: `Deja de decir internamente «yo».
 No reprimas esta palabra;
 simplemente no la repitas detrás
 de cada pensamiento
@@ -12269,7 +12269,7 @@ en aquello que no necesita quietud.`,
   },
   {
     number: 1785,
-    text: `No te aferres a la sensación de "yo soy".
+    text: `No te aferres a la sensación de «yo soy».
 Nótala también.
 No conviertas ni el más sutil
 sentimiento de presencia en ti mismo.`,
@@ -12282,7 +12282,7 @@ sentimiento de presencia en ti mismo.`,
 Deja que los acontecimientos sucedan,
 que la gente hable, que el cuerpo actúe,
 sin necesidad de atarlo todo
-a un "yo" separado.`,
+a un «yo» separado.`,
     source: null,
     tags: ["silencio"]
   },
@@ -12300,7 +12300,7 @@ un dueño separado de la acción.`,
     number: 1788,
     text: `Observa cómo primero surge un pensamiento,
 y luego se le añade
-"yo lo pensé".
+«yo lo pensé».
 No te pierdas este instante de apropiación.`,
     source: null,
     tags: ["silencio"]
@@ -12327,7 +12327,7 @@ y pasar.`,
   {
     number: 1791,
     text: `No te conviertas ni siquiera en aquel
-que "no hace nada".
+que «no hace nada».
 Deja que desaparezca también
 este último papel.`,
     source: null,
@@ -12358,7 +12358,7 @@ debes desaparecer.`,
   },
   {
     number: 1795,
-    text: `Examinándolo de cerca, verás que no hay ningún "yo"
+    text: `Examinándolo de cerca, verás que no hay ningún «yo»
 y que este universo desaparece, disolviéndose en el vacío.
 Nunca ha surgido nada en la conciencia: esta es la verdad última.`,
     source: "Papaji",
@@ -12467,8 +12467,8 @@ quienes están en la oscuridad y quienes ya están en la luz no la necesitan.`,
   {
     number: 1807,
     text: `Vivimos en este mundo porque no hemos completado nuestro trabajo: conocernos a nosotros mismos.
-Conoce tu "yo" y conocerás el universo entero. Las personas son infelices porque
-no saben quiénes son; si conoces tu "yo",
+Conoce tu «yo» y conocerás el universo entero. Las personas son infelices porque
+no saben quiénes son; si conoces tu «yo»,
 no tendrás necesidad de aspirar a Dios.`,
     source: "Papaji",
     tags: ["silencio"]
@@ -14105,7 +14105,7 @@ Entrar depende exclusivamente de ti.`,
   },
   {
     number: 2038,
-    text: `Estás leyendo esto porque en algún lugar de tu interior todavía arde un anhelo: "quiero vivir de otra manera".
+    text: `Estás leyendo esto porque en algún lugar de tu interior todavía arde un anhelo: «quiero vivir de otra manera».
 No lo apagues. Es el fuego más valioso que tienes.
 Dale un poco de aire: al menos cinco minutos de silencio hoy.`,
     source: null,
@@ -14147,7 +14147,7 @@ Tu verdadero objetivo es aprender a soltar el control.`,
   },
   {
     number: 2042,
-    text: `Si quieres romper el programa llamado "destino", recuerda:
+    text: `Si quieres romper el programa llamado «destino», recuerda:
 mañana habrá menos tiempo libre, y cuanto más cerca del final,
 más difícil será encontrarlo.`,
     source: "Quiero Claridad",
@@ -14193,8 +14193,8 @@ y sirve para reforzar la historia del Yo. Por lo tanto, lo importante no es tu c
 sino lo que sucede después.
 
 Los destellos durante la meditación sentada son importantes, pero lo más importante
-es si eres capaz de vivir en el estado de "no hay nadie, los pensamientos por sí mismos,
-el cuerpo por sí mismo" después de la meditación.`,
+es si eres capaz de vivir en el estado de «no hay nadie, los pensamientos por sí mismos,
+el cuerpo por sí mismo» después de la meditación.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -14327,7 +14327,7 @@ La clave es el silencio.`,
   },
   {
     number: 2057,
-    text: `Lo que yo llamo "la idea del yo", Lakshmi lo llamaba "Fantasma mental".
+    text: `Lo que yo llamo «la idea del yo», Lakshmi lo llamaba «Fantasma mental».
 No tiene sentido aferrarse a él. Pues es precisamente él la fuente
 de todos los miedos, problemas, inquietudes y angustias.
 
@@ -14355,15 +14355,15 @@ Siente el silencio. La paz.`,
     number: 2059,
     text: `No mires al objeto, sino hazte consciente del proceso de ver (atención a la atención),
 y en el proceso percibe no solo el objeto, sino también cómo se genera la idea
-"Soy Yo quien mira".
+«Soy Yo quien mira».
 
 Tomar conciencia del proceso de mirar (observar, percibir) permite ver
 ambos extremos de la flecha. En uno, lo que veo. En el otro, la idea
 de que la visión ocurre en mi nombre (la ilusión del observador).
 
-Pero si no se hace esto, creer que "Yo miro" impide ver esta idea.
+Pero si no se hace esto, creer que «Yo miro» impide ver esta idea.
 Se mira como si fuera en su nombre (algo así como el propio).
-Te has quedado atrapado en este "Yo miro", pero lo que hace falta es verlo.`,
+Te has quedado atrapado en este «Yo miro», pero lo que hace falta es verlo.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -14407,7 +14407,7 @@ En la búsqueda no hay lugar para lamentos ni paños de lágrimas.
 
 Si quieres calidez, empatía y apoyo reconfortante, ten el valor
 de despojarte del estatus de buscador espiritual y confesar:
-"Necesito Amor más que claridad".
+«Necesito Amor más que claridad».
 
 Después de eso, sal del bot y busca a alguien que te dé todo eso.`,
     source: "Quiero Claridad",
@@ -14431,7 +14431,7 @@ Y entonces la atma-vichara se convierte en el sadgurú que guía.`,
     number: 2065,
     text: `La iluminación es darse cuenta de que eres una transparencia intacta.
 En ella ocurre todo. Todos los pensamientos, sensaciones, el sentido de presencia,
-situaciones, deseos y la sensación de "Yo soy".
+situaciones, deseos y la sensación de «Yo soy».
 
 Todo esto se crea a partir de esta inmovilidad y nada la afecta.
 Siente que esto no es una alegoría. Y esto se puede sentir ahora mismo.
@@ -14523,15 +14523,15 @@ fluyan por sí mismos, sin tu intervención.`,
   },
       {
     number: 2073,
-    text: `La sensación constante de "yo", "a mí" y "mío" requiere una enorme cantidad de energía vital.
-La mayor parte de tu energía se destina a mantener la ilusión de un "yo" humano separado a través del trabajo continuo de la mente.`,
+    text: `La sensación constante de «yo», «a mí» y «mío» requiere una enorme cantidad de energía vital.
+La mayor parte de tu energía se destina a mantener la ilusión de un «yo» humano separado a través del trabajo continuo de la mente.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
   {
     number: 2074,
     text: `El desapego de los resultados de la actividad es superior a la meditación. No se trata de renunciar a la acción o a las emociones, sino de sumergirse en el proceso por el proceso mismo.
-Cuando actúas sin apego a los frutos, privas al "hacedor" de la base de su existencia -un objetivo en el futuro- y regresas al presente.`,
+Cuando actúas sin apego a los frutos, privas al «hacedor» de la base de su existencia -un objetivo en el futuro- y regresas al presente.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -14579,22 +14579,22 @@ Este es un método potente para no perderte. El organismo quiere reaccionar por 
   },
   {
     number: 2081,
-    text: `Nos involucramos en las emociones positivas y nos perdemos porque así es "más sabroso". Es como ver una película en el cine: disolverse en la trama es mucho más placentero que recordar que simplemente estás sentado en una butaca viendo una película.
+    text: `Nos involucramos en las emociones positivas y nos perdemos porque así es «más sabroso». Es como ver una película en el cine: disolverse en la trama es mucho más placentero que recordar que simplemente estás sentado en una butaca viendo una película.
 Es una reacción natural querer sentir más el sabor y sumergirse por completo en él. Pero si trabajas con la práctica de la no-identificación, necesitas saber cómo mantener el estado de observación y guardar distancia, sin disolverte por completo en las sensaciones.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
   {
     number: 2082,
-    text: `El camino de la consciencia requiere una especie de sacrificio de los placeres habituales. Hasta que no hayas desarrollado un hábito estable de presencia, necesitas mantener distancia con las cosas que te dan un "subidón", ya sean series, fiestas o libros.
+    text: `El camino de la consciencia requiere una especie de sacrificio de los placeres habituales. Hasta que no hayas desarrollado un hábito estable de presencia, necesitas mantener distancia con las cosas que te dan un «subidón», ya sean series, fiestas o libros.
 Tienes que elegir entre lo que parece más importante: disolverte en Samsara o recordar que esto es Samsara. Es una cuestión de disciplina en la observación, hasta que la distancia se vuelva natural.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
   {
     number: 2083,
-    text: `La habilidad de permanecer en contemplación continua sin involucrarse es lo que te eleva radicalmente a otro nivel en comparación con la mayoría de los buscadores. Cuando se despliega la llamada "corriente de contemplación", cuando permaneces en la observación de lo que sucede independientemente de las emociones y reacciones, en ese momento las ruedas de tu karma dejan de girar.
-Cada reacción ordinaria alimenta el rol del personaje: reaccionaste, confirmaste "soy Pedro", y así en un ciclo. La contemplación rompe este sistema auto-sostenido.`,
+    text: `La habilidad de permanecer en contemplación continua sin involucrarse es lo que te eleva radicalmente a otro nivel en comparación con la mayoría de los buscadores. Cuando se despliega la llamada «corriente de contemplación», cuando permaneces en la observación de lo que sucede independientemente de las emociones y reacciones, en ese momento las ruedas de tu karma dejan de girar.
+Cada reacción ordinaria alimenta el rol del personaje: reaccionaste, confirmaste «soy Pedro», y así en un ciclo. La contemplación rompe este sistema auto-sostenido.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -14628,14 +14628,14 @@ La visión de esta imperturbabilidad y la distancia entre tú como fondo y los e
   },
   {
     number: 2088,
-    text: `El criterio de la implicación es la sensación de que "yo elijo", de que yo tomo la decisión. Es el sentimiento de hacedor: cuando parece que "yo soy quien elige ahora", o "yo debo hacer algo, pensar en esto".
-Si sientes que "tú tienes el control", entonces ya estás dentro de la situación e identificado con ella.`,
+    text: `El criterio de la implicación es la sensación de que «yo elijo», de que yo tomo la decisión. Es el sentimiento de hacedor: cuando parece que «yo soy quien elige ahora», o «yo debo hacer algo, pensar en esto».
+Si sientes que «tú tienes el control», entonces ya estás dentro de la situación e identificado con ella.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
   {
     number: 2089,
-    text: `El estado de desapego y no-implicación es cuando comprendes que la elección se hace, pero no "yo" la hago ahora. La elección simplemente ocurre a través de algo: a través de la situación o a través del cuerpo.
+    text: `El estado de desapego y no-implicación es cuando comprendes que la elección se hace, pero no «yo» la hago ahora. La elección simplemente ocurre a través de algo: a través de la situación o a través del cuerpo.
 En este estado no hay sensación de que tú personalmente debas hacer algo, simplemente ves el proceso de la elección desde fuera.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
@@ -14852,13 +14852,13 @@ Esto no es una falta de resultado, sino un proceso constante de elección que re
   {
     number: 2120,
     text: `Sé honesto contigo mismo: no eres víctima de las circunstancias, eres quien elige la tentación del mundo externo en lugar de permanecer en tu verdadera naturaleza.
-Reconoce que incluso cuando eres consciente de la naturaleza de que todo vive por sí mismo y no hay un "yo" separado, la mente sigue desviando la atención. La elección ocurre a cada minuto.`,
+Reconoce que incluso cuando eres consciente de la naturaleza de que todo vive por sí mismo y no hay un «yo» separado, la mente sigue desviando la atención. La elección ocurre a cada minuto.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
   {
     number: 2121,
-    text: `El sufrimiento comienza cuando uno se identifica con la reacción y empieza a construir una historia alrededor de ella, creando un "yo" falso al que aferrarse. En un animal, la reacción desaparece instantáneamente después de que la amenaza se va.
+    text: `El sufrimiento comienza cuando uno se identifica con la reacción y empieza a construir una historia alrededor de ella, creando un «yo» falso al que aferrarse. En un animal, la reacción desaparece instantáneamente después de que la amenaza se va.
 El ser humano, en cambio, convierte un evento fugaz en un diálogo interno interminable, olvidando que no es él quien reacciona, sino solo el automatismo del cuerpo y la mente.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
@@ -14887,14 +14887,14 @@ Sin comprender la esencia del proceso, la actividad se convierte en charla vací
   {
     number: 2125,
     text: `Si planeas un encuentro o una conversación con amigos, siempre define de antemano un objetivo y un enfoque claros.
-No te reúnas solo para "charlar y matar el tiempo"; la mente lo convertirá instantáneamente en ruido vacío y una ilusión de cercanía. Si quieres un beneficio real, comunícate conscientemente y comprende para qué estás aquí.`,
+No te reúnas solo para «charlar y matar el tiempo»; la mente lo convertirá instantáneamente en ruido vacío y una ilusión de cercanía. Si quieres un beneficio real, comunícate conscientemente y comprende para qué estás aquí.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
   {
     number: 2126,
-    text: `Distanciarse de una situación significa permitir que cualquier sentimiento surja y simplemente observarlo. La pregunta "¿cómo no involucrarse?" suele surgir de la creencia de que existen eventos en los que el no-involucramiento es inaceptable. La importancia de una u otra experiencia es solo una construcción mental.
-Tan pronto como decides que algo "es importante para mí", te encuentras instantáneamente dentro de la situación, y aparece un "yo" que sufre. El no-involucramiento se hace posible cuando te das cuenta de que cualquier grado de importancia es una decisión tuya, aunque sea inconsciente.`,
+    text: `Distanciarse de una situación significa permitir que cualquier sentimiento surja y simplemente observarlo. La pregunta «¿cómo no involucrarse?» suele surgir de la creencia de que existen eventos en los que el no-involucramiento es inaceptable. La importancia de una u otra experiencia es solo una construcción mental.
+Tan pronto como decides que algo «es importante para mí», te encuentras instantáneamente dentro de la situación, y aparece un «yo» que sufre. El no-involucramiento se hace posible cuando te das cuenta de que cualquier grado de importancia es una decisión tuya, aunque sea inconsciente.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -14906,7 +14906,7 @@ Tan pronto como decides que algo "es importante para mí", te encuentras instant
   },
   {
     number: 2128,
-    text: `Crear importancia o intentar devaluar son juegos de la mente. Cuando aparece un personaje que afirma que una situación "es increíblemente importante", siempre implica "es importante para mí".
+    text: `Crear importancia o intentar devaluar son juegos de la mente. Cuando aparece un personaje que afirma que una situación «es increíblemente importante», siempre implica «es importante para mí».
 El sabio ve la realidad y comprende que no es necesario dividir los sentimientos en buenos y malos, en amor y odio. Si crees que el odio es más importante que el amor o viceversa, eso es solo un concepto. Ve lo que sucede en realidad, sin crear superestructuras mentales.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
@@ -14914,7 +14914,7 @@ El sabio ve la realidad y comprende que no es necesario dividir los sentimientos
   {
     number: 2129,
     text: `¡Ni se te ocurra luchar contra el sentimiento mismo! Si consideras que un sentimiento es destructivo, simplemente mira de dónde proviene y cuál es su origen.
-A menudo surge de la perspectiva de que hay algo más importante y algo menos importante, o de la creencia de que existe un comportamiento "correcto" y "incorrecto". Cuando ves la raíz de esta importancia, el sentimiento mismo deja de atraparte. No luches contra la manifestación, investiga a quien evalúa.`,
+A menudo surge de la perspectiva de que hay algo más importante y algo menos importante, o de la creencia de que existe un comportamiento «correcto» y «incorrecto». Cuando ves la raíz de esta importancia, el sentimiento mismo deja de atraparte. No luches contra la manifestación, investiga a quien evalúa.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -15733,25 +15733,25 @@ No conviertas el olvido en una razón para abandonar la práctica.`,
   },
   {
     number: 2258,
-    text: `La mayoría busca la iluminación no por el bien de la verdad, sino para escapar de su realidad actual. Si el objetivo no está claramente formulado, se trata de un escape ordinario a "lo hermoso y lejano". La búsqueda espiritual no debe ocultar la incapacidad de organizar la vida aquí y ahora: no puedes huir de ti mismo.`,
+    text: `La mayoría busca la iluminación no por el bien de la verdad, sino para escapar de su realidad actual. Si el objetivo no está claramente formulado, se trata de un escape ordinario a «lo hermoso y lejano». La búsqueda espiritual no debe ocultar la incapacidad de organizar la vida aquí y ahora: no puedes huir de ti mismo.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
   {
     number: 2259,
-    text: `Lo que a menudo se llama comprensión es que un pensamiento le dice a otro: "Me he dado cuenta". La verdadera comprensión ocurre en el nivel de la experiencia directa y cambia la percepción instantáneamente. Antes de esto, el “desarrollo espiritual” era la conversación de un pensamiento con otro.`,
+    text: `Lo que a menudo se llama comprensión es que un pensamiento le dice a otro: «Me he dado cuenta». La verdadera comprensión ocurre en el nivel de la experiencia directa y cambia la percepción instantáneamente. Antes de esto, el «desarrollo espiritual» era la conversación de un pensamiento con otro.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
   {
     number: 2260,
-    text: `Lo más difícil para una persona es no hacer nada. Cuando la conciencia deja de percibirse a sí misma como un "yo" limitado, la energía fluye libremente en ella. Simplemente relájate y deja que la energía fluya.`,
+    text: `Lo más difícil para una persona es no hacer nada. Cuando la conciencia deja de percibirse a sí misma como un «yo» limitado, la energía fluye libremente en ella. Simplemente relájate y deja que la energía fluya.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
   {
     number: 2261,
-    text: `Tres cosas deben mantenerse al mínimo a lo largo del camino: hablar, charlar mentalmente y enviar mensajes de texto. Tres reglas: negarte el primer impulso de placer rápido; mantén tu palabra para ti mismo; cree 30 minutos "para nadie", cuando no esté ocupado con nada y simplemente mire la pared o la ventana.`,
+    text: `Tres cosas deben mantenerse al mínimo a lo largo del camino: hablar, charlar mentalmente y enviar mensajes de texto. Tres reglas: negarte el primer impulso de placer rápido; mantén tu palabra para ti mismo; cree 30 minutos «para nadie», cuando no esté ocupado con nada y simplemente mire la pared o la ventana.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -15763,7 +15763,7 @@ No conviertas el olvido en una razón para abandonar la práctica.`,
   },
   {
     number: 2263,
-    text: `Puedes sentir el ser muchas veces durante el día; es un sentimiento puro de vida sin descripción. Di "Yo soy" y suelta "Yo". Deje sólo “hay... hay... hay...”. Después de un segundo, la mente se apropiará de la presencia y regresará.`,
+    text: `Puedes sentir el ser muchas veces durante el día; es un sentimiento puro de vida sin descripción. Di «Yo soy» y suelta «Yo». Deje sólo «hay... hay... hay...». Después de un segundo, la mente se apropiará de la presencia y regresará.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -15781,7 +15781,7 @@ No conviertas el olvido en una razón para abandonar la práctica.`,
   },
   {
     number: 2266,
-    text: `La meditación no debe ser un trabajo por el bien de una meta. Si te resulta difícil, significa que el ego está involucrado en el proceso. Contempla las sensaciones del mismo modo que miras un fuego o las estrellas: sin objetivo y sin gastar energías en mantener la imagen del “yo”. Transforma la meditación en disfrutar de la percepción pura.`,
+    text: `La meditación no debe ser un trabajo por el bien de una meta. Si te resulta difícil, significa que el ego está involucrado en el proceso. Contempla las sensaciones del mismo modo que miras un fuego o las estrellas: sin objetivo y sin gastar energías en mantener la imagen del «yo». Transforma la meditación en disfrutar de la percepción pura.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -15805,7 +15805,7 @@ No conviertas el olvido en una razón para abandonar la práctica.`,
   },
   {
     number: 2270,
-    text: `La mente genera tres tipos de preguntas: sobre la vida en el mundo manifestado (“¿Cómo llegar al aeropuerto?”), preguntas que hierven en sí mismas (“¿Cuál es el significado de la vida?”) y preguntas que resuelven las contradicciones entre las palabras del Maestro y la experiencia de la práctica. Las preguntas muestran dónde está el buscador: las preguntas del segundo tipo son la mente practicante, y éste es un callejón sin salida.`,
+    text: `La mente genera tres tipos de preguntas: sobre la vida en el mundo manifestado («¿Cómo llegar al aeropuerto?»), preguntas que hierven en sí mismas («¿Cuál es el significado de la vida?») y preguntas que resuelven las contradicciones entre las palabras del Maestro y la experiencia de la práctica. Las preguntas muestran dónde está el buscador: las preguntas del segundo tipo son la mente practicante, y éste es un callejón sin salida.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -15823,7 +15823,7 @@ No conviertas el olvido en una razón para abandonar la práctica.`,
   },
   {
     number: 2273,
-    text: `Cuando quiera decir que “yo” vivo en nombre del individuo, hágase una pregunta: “¿Quién vive en nombre del individuo?” Y una vez más, con una sonrisa maliciosa: ¿quién?`,
+    text: `Cuando quiera decir que «yo» vivo en nombre del individuo, hágase una pregunta: «¿Quién vive en nombre del individuo?» Y una vez más, con una sonrisa maliciosa: ¿quién?`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -15853,7 +15853,7 @@ No conviertas el olvido en una razón para abandonar la práctica.`,
   },
   {
     number: 2278,
-    text: `Para despertar, no es necesario meditar durante mucho tiempo; es necesario abandonar la idea del Yo, sin crearla de nuevo en el momento de desecharla. Se necesitan todos los años de meditación para llegar al punto simple: "¿Fue realmente así de simple?"`,
+    text: `Para despertar, no es necesario meditar durante mucho tiempo; es necesario abandonar la idea del Yo, sin crearla de nuevo en el momento de desecharla. Se necesitan todos los años de meditación para llegar al punto simple: «¿Fue realmente así de simple?»`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -15877,7 +15877,7 @@ No conviertas el olvido en una razón para abandonar la práctica.`,
   },
   {
     number: 2282,
-    text: `No es que no exista, sino el concepto de que no existo. Vivir en un estado de ausencia de los conceptos de “mío”, “mí” y “yo”. Imaginemos ahora mismo un mundo en el que estos conceptos estén completamente ausentes.`,
+    text: `No es que no exista, sino el concepto de que no existo. Vivir en un estado de ausencia de los conceptos de «mío», «mí» y «yo». Imaginemos ahora mismo un mundo en el que estos conceptos estén completamente ausentes.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -15925,7 +15925,7 @@ No conviertas el olvido en una razón para abandonar la práctica.`,
   },
   {
     number: 2290,
-    text: `La iluminación es una cuestión de prioridades. Si lo más importante en la práctica diaria es no perder el estado natural de “todo simplemente sucede”, la realización llegará. El problema es que cada momento vienen primero otras cosas: el entretenimiento, la indignación, la preocupación por el mañana. Todo tu viaje es llevar la práctica al primer lugar.`,
+    text: `La iluminación es una cuestión de prioridades. Si lo más importante en la práctica diaria es no perder el estado natural de «todo simplemente sucede», la realización llegará. El problema es que cada momento vienen primero otras cosas: el entretenimiento, la indignación, la preocupación por el mañana. Todo tu viaje es llevar la práctica al primer lugar.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -15943,7 +15943,7 @@ No conviertas el olvido en una razón para abandonar la práctica.`,
   },
   {
     number: 2293,
-    text: `Aprenda a ver la percepción sin mirarla. Tan pronto como te interesas en LO que se percibe, dejas de notar la percepción misma y lo “mío” se vuelve importante. Para practicar, elimina lo “mío” a través del desapego: el cuerpo mismo, la relación misma, la vida misma. Sólo hay percepción.`,
+    text: `Aprenda a ver la percepción sin mirarla. Tan pronto como te interesas en LO que se percibe, dejas de notar la percepción misma y lo «mío» se vuelve importante. Para practicar, elimina lo «mío» a través del desapego: el cuerpo mismo, la relación misma, la vida misma. Sólo hay percepción.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -15961,13 +15961,13 @@ No conviertas el olvido en una razón para abandonar la práctica.`,
   },
   {
     number: 2296,
-    text: `Necesitas el hábito de reaccionar al primer pensamiento con la frase "No necesito esto" y cortarlo inmediatamente. Crea un sensor en tu cabeza que note el primer pensamiento, señale e interrumpa la atención.`,
+    text: `Necesitas el hábito de reaccionar al primer pensamiento con la frase «No necesito esto» y cortarlo inmediatamente. Crea un sensor en tu cabeza que note el primer pensamiento, señale e interrumpa la atención.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
   {
     number: 2297,
-    text: `La observación de la conciencia y el desapego son una etapa necesaria, pero no un fin en sí mismo: si permaneces en ella, la mente creará un nuevo centro, el “yo” impersonal. Vaya más allá, del “soy un observador ajeno” al “todo es Dios, no hay nadie”. Esto requiere total confianza, acuerdo y dejarse llevar.`,
+    text: `La observación de la conciencia y el desapego son una etapa necesaria, pero no un fin en sí mismo: si permaneces en ella, la mente creará un nuevo centro, el «yo» impersonal. Vaya más allá, del «soy un observador ajeno» al «todo es Dios, no hay nadie». Esto requiere total confianza, acuerdo y dejarse llevar.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -16021,19 +16021,19 @@ No conviertas el olvido en una razón para abandonar la práctica.`,
   },
   {
     number: 2306,
-    text: `La esencia de la meditación sentado es reconocer todo lo percibido como "no yo" y seguir siendo pura percepción. Permanece quieto: tan pronto como te mueves o te involucras en la picazón, la idea burda “tengo picazón” surge de la simple sensación, y el proceso sutil se reinicia.`,
+    text: `La esencia de la meditación sentado es reconocer todo lo percibido como «no yo» y seguir siendo pura percepción. Permanece quieto: tan pronto como te mueves o te involucras en la picazón, la idea burda «tengo picazón» surge de la simple sensación, y el proceso sutil se reinicia.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
   {
     number: 2307,
-    text: `La esencia de la meditación se puede transmitir a lo largo de la vida: flotar en el flujo de la percepción, sin oponerse a lo que está sucediendo. Cuando estás relajado y alerta, la vida misma te lleva en la dirección correcta. Cuanto menos “yo” y control, más clara se desarrolla la vida.`,
+    text: `La esencia de la meditación se puede transmitir a lo largo de la vida: flotar en el flujo de la percepción, sin oponerse a lo que está sucediendo. Cuando estás relajado y alerta, la vida misma te lleva en la dirección correcta. Cuanto menos «yo» y control, más clara se desarrolla la vida.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
   {
     number: 2308,
-    text: `El propósito de la meditación sentada es saborear cómo es ser la totalidad de la existencia. Es importante no captar el pensamiento “esto es lo que soy”, de lo contrario el ego también se apropiará de esta experiencia. Una vez conocido el sabor, la práctica diaria se convierte en mero recuerdo.`,
+    text: `El propósito de la meditación sentada es saborear cómo es ser la totalidad de la existencia. Es importante no captar el pensamiento «esto es lo que soy», de lo contrario el ego también se apropiará de esta experiencia. Una vez conocido el sabor, la práctica diaria se convierte en mero recuerdo.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -16099,7 +16099,7 @@ No conviertas el olvido en una razón para abandonar la práctica.`,
   },
   {
     number: 2319,
-    text: `No hacer es ver que el cuerpo actúa y los pensamientos vienen por sí solos, sin un hacedor interior. La principal razón por la que no hay claridad es el desacuerdo interno. Desarrolle una actitud simple ante cualquier evento: "sucedió y es normal".`,
+    text: `No hacer es ver que el cuerpo actúa y los pensamientos vienen por sí solos, sin un hacedor interior. La principal razón por la que no hay claridad es el desacuerdo interno. Desarrolle una actitud simple ante cualquier evento: «sucedió y es normal».`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -16111,7 +16111,7 @@ No conviertas el olvido en una razón para abandonar la práctica.`,
   },
   {
     number: 2321,
-    text: `Cuando la decisión de avanzar hacia la claridad se toma totalmente, sin opciones de respaldo, queda el último paso: soltar todas las palancas y confiar en la vida. No intelectualmente (“confío” mientras la mente continúa gobernando), sino como un profundo abandono interior y una voluntad de dejar que la vida dirija.`,
+    text: `Cuando la decisión de avanzar hacia la claridad se toma totalmente, sin opciones de respaldo, queda el último paso: soltar todas las palancas y confiar en la vida. No intelectualmente («confío» mientras la mente continúa gobernando), sino como un profundo abandono interior y una voluntad de dejar que la vida dirija.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -16135,7 +16135,7 @@ No conviertas el olvido en una razón para abandonar la práctica.`,
   },
   {
     number: 2325,
-    text: `Todo el proceso del despertar se lleva a cabo en dos pasos. Primero: analiza tu experiencia y ve que no hay “alguien” separado en tu interior que esté viviendo esta vida. Segundo: observe que el sentimiento de vida y presencia no desaparece en ninguna parte: permanece sin dueño.`,
+    text: `Todo el proceso del despertar se lleva a cabo en dos pasos. Primero: analiza tu experiencia y ve que no hay «alguien» separado en tu interior que esté viviendo esta vida. Segundo: observe que el sentimiento de vida y presencia no desaparece en ninguna parte: permanece sin dueño.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -16159,13 +16159,13 @@ No conviertas el olvido en una razón para abandonar la práctica.`,
   },
   {
     number: 2329,
-    text: `Las tareas del día causan tensión sólo mientras existe el sentimiento de “tengo que hacer esto”. Retíralo y deja las acciones al cuerpo y a la personalidad. No te inmiscuyas en los asuntos del cuerpo-mente: él decidirá y lo hará por sí mismo. Sea un observador imparcial.`,
+    text: `Las tareas del día causan tensión sólo mientras existe el sentimiento de «tengo que hacer esto». Retíralo y deja las acciones al cuerpo y a la personalidad. No te inmiscuyas en los asuntos del cuerpo-mente: él decidirá y lo hará por sí mismo. Sea un observador imparcial.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
   {
     number: 2330,
-    text: `Cualquier práctica conducirá a la meta más rápido que correr en busca de un atajo. Dividir el camino en dos etapas: primero, una búsqueda pausada de un método hasta que aparezca la claridad del “por qué y cómo”, y luego la dedicación total a un método sin dudas hasta el resultado.`,
+    text: `Cualquier práctica conducirá a la meta más rápido que correr en busca de un atajo. Dividir el camino en dos etapas: primero, una búsqueda pausada de un método hasta que aparezca la claridad del «por qué y cómo», y luego la dedicación total a un método sin dudas hasta el resultado.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -16189,7 +16189,7 @@ No conviertas el olvido en una razón para abandonar la práctica.`,
   },
   {
     number: 2334,
-    text: `Vigila durante un par de días las horas en las que más sueles caer en el automatismo, e identifica situaciones relacionadas. Asígnales desencadenantes de activación; por ejemplo, si fallas al despertar, desarrolla un sankalpa de "despertar consciente". Deje que la situación de la vida misma se convierta en un recordatorio.`,
+    text: `Vigila durante un par de días las horas en las que más sueles caer en el automatismo, e identifica situaciones relacionadas. Asígnales desencadenantes de activación; por ejemplo, si fallas al despertar, desarrolla un sankalpa de «despertar consciente». Deje que la situación de la vida misma se convierta en un recordatorio.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -16243,7 +16243,7 @@ No conviertas el olvido en una razón para abandonar la práctica.`,
   },
   {
     number: 2343,
-    text: `Si tienes éxito o no, no juega un papel importante. Lo único que importa es si recuerdas la práctica. No tienes poder sobre cómo “funcionan” las cosas; sólo influyes en el momento de recordar.`,
+    text: `Si tienes éxito o no, no juega un papel importante. Lo único que importa es si recuerdas la práctica. No tienes poder sobre cómo «funcionan» las cosas; sólo influyes en el momento de recordar.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -16261,7 +16261,7 @@ No conviertas el olvido en una razón para abandonar la práctica.`,
   },
   {
     number: 2346,
-    text: `En la práctica de caminar conscientemente, se camina lentamente y simplemente se registran los hechos: un paso, un pensamiento, un sentimiento. Resulta obvio que nadie tiene el control de esto. Camine lentamente entendiendo que tanto los pensamientos como los pasos surgen por sí solos; después de 10 a 20 minutos, el "pensador" se disuelve.`,
+    text: `En la práctica de caminar conscientemente, se camina lentamente y simplemente se registran los hechos: un paso, un pensamiento, un sentimiento. Resulta obvio que nadie tiene el control de esto. Camine lentamente entendiendo que tanto los pensamientos como los pasos surgen por sí solos; después de 10 a 20 minutos, el «pensador» se disuelve.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -16345,7 +16345,7 @@ No conviertas el olvido en una razón para abandonar la práctica.`,
   },
   {
     number: 2360,
-    text: `La esencia de la práctica diaria no es mantener un estado, sino desarrollar el hábito de la mente de no involucrarse en el flujo de pensamientos. Cuando reconoces incluso los pensamientos “soy capaz de observar” como pensamientos ordinarios, dejas de crear un observador.`,
+    text: `La esencia de la práctica diaria no es mantener un estado, sino desarrollar el hábito de la mente de no involucrarse en el flujo de pensamientos. Cuando reconoces incluso los pensamientos «soy capaz de observar» como pensamientos ordinarios, dejas de crear un observador.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -16357,7 +16357,7 @@ No conviertas el olvido en una razón para abandonar la práctica.`,
   },
   {
     number: 2362,
-    text: `Comprueba si tu “máquina” ha tomado la decisión fundamental de ir hacia la iluminación. No se trata de sensaciones, sino de un hecho tras el cual la vida da un vuelco. Una vez tomada una decisión, es fácil descartar lo que no es importante. De lo contrario, una admisión honesta de esto elimina el conflicto interno y la autoflagelación por una práctica “insuficiente”.`,
+    text: `Comprueba si tu «máquina» ha tomado la decisión fundamental de ir hacia la iluminación. No se trata de sensaciones, sino de un hecho tras el cual la vida da un vuelco. Una vez tomada una decisión, es fácil descartar lo que no es importante. De lo contrario, una admisión honesta de esto elimina el conflicto interno y la autoflagelación por una práctica «insuficiente».`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -16405,13 +16405,13 @@ No conviertas el olvido en una razón para abandonar la práctica.`,
   },
   {
     number: 2370,
-    text: `La meditación es pura percepción de lo que está sucediendo. Cuando surge un nuevo estado o una experiencia inusual, no te involucres: cualquier intento de evaluarlo o preguntar “qué hacer al respecto” te quita la percepción de alerta. Todo lo que viene debe percibirse simplemente.`,
+    text: `La meditación es pura percepción de lo que está sucediendo. Cuando surge un nuevo estado o una experiencia inusual, no te involucres: cualquier intento de evaluarlo o preguntar «qué hacer al respecto» te quita la percepción de alerta. Todo lo que viene debe percibirse simplemente.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
   {
     number: 2371,
-    text: `Tan pronto como surge la pregunta "qué hacer con esta condición", ya se pierde la percepción pura. No necesitas hacer nada con la condición: si aparece, déjala; si desaparece, tampoco está mal. Simplemente percibe lo que está sucediendo, sin convertir la meditación en una espera de efectos especiales.`,
+    text: `Tan pronto como surge la pregunta «qué hacer con esta condición», ya se pierde la percepción pura. No necesitas hacer nada con la condición: si aparece, déjala; si desaparece, tampoco está mal. Simplemente percibe lo que está sucediendo, sin convertir la meditación en una espera de efectos especiales.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
   },
@@ -17118,19 +17118,19 @@ cuánta vida se vivió hoy. Empieza a contar hoy.`,
   },
   {
     number: 2463,
-    text: `Cuando una elección se siente difícil, no preguntes "¿qué es más fácil?", sino "¿por qué opción me respetaré dentro de un año?".`,
+    text: `Cuando una elección se siente difícil, no preguntes «¿qué es más fácil?», sino «¿por qué opción me respetaré dentro de un año?».`,
     source: null,
     tags: ["silencio"]
   },
   {
     number: 2464,
-    text: `Pregúntate ahora mismo: "¿De verdad sigo pensando, o simplemente estoy ganando tiempo porque la decisión es incómoda?"`,
+    text: `Pregúntate ahora mismo: «¿De verdad sigo pensando, o simplemente estoy ganando tiempo porque la decisión es incómoda?»`,
     source: null,
     tags: ["silencio"]
   },
   {
     number: 2465,
-    text: `Hazte esta pregunta: "¿Qué le aconsejaría a mi mejor amigo en esta misma situación?" - y haz exactamente eso, sin concesiones contigo mismo.`,
+    text: `Hazte esta pregunta: «¿Qué le aconsejaría a mi mejor amigo en esta misma situación?» - y haz exactamente eso, sin concesiones contigo mismo.`,
     source: null,
     tags: ["silencio"]
   },
@@ -18092,7 +18092,7 @@ Ese lado desde el que miras no se va a ninguna parte cuando el problema es tuyo.
   },
   {
     number: 2604,
-    text: `¿Te parece que lo haces mal? Revisa tres cosas: ¿recordaste la práctica hoy, ¿regresaste cuando te fuiste a los pensamientos, ¿planeas continuar mañana? Tres "sí" significa que lo haces bien.`,
+    text: `¿Te parece que lo haces mal? Revisa tres cosas: ¿recordaste la práctica hoy, ¿regresaste cuando te fuiste a los pensamientos, ¿planeas continuar mañana? Tres «sí» significa que lo haces bien.`,
     source: null,
     tags: ["silencio"]
   },
@@ -18203,5 +18203,265 @@ Ese lado desde el que miras no se va a ninguna parte cuando el problema es tuyo.
     text: `La acción engendra confianza y coraje. ¿Quieres vencer el miedo? No te sientes en casa y no pienses en ello.`,
     source: "Dale Carnegie",
     tags: ["silencio"]
-  }
+  },
+  {
+    number: 2623,
+    text: `La práctica es el esfuerzo por permanecer en esa estabilidad.`,
+    source: "Patanjali",
+    tags: ["silencio"],
+  },
+  {
+    number: 2624,
+    text: `La percepción es débil; la visión es fuerte.`,
+    source: "Miyamoto Musashi",
+    tags: ["silencio"],
+  },
+  {
+    number: 2625,
+    text: `Primero te pierdes. En el momento en que lo notas, ya has vuelto.
+Eso es la consciencia.`,
+    source: "Mingyur Rinpoche",
+    tags: ["silencio"],
+  },
+  {
+    number: 2626,
+    text: `El estado cambia. ¿Qué es lo que no cambia?`,
+    source: null,
+    tags: ["silencio"],
+  },
+  {
+    number: 2627,
+    text: `¿Crees haber encontrado al que es consciente? Entonces, ¿qué lo encontró a él?`,
+    source: "Michael Taft",
+    tags: ["silencio"],
+  },
+  {
+    number: 2628,
+    text: `Tal vez tengas que traer la atención de vuelta cien o quinientas veces al día. Tráela de vuelta.`,
+    source: "Sharon Landrith",
+    tags: ["silencio"],
+  },
+  {
+    number: 2629,
+    text: `¿Sentado con cara de observador? Deja de posar.`,
+    source: null,
+    tags: ["silencio"],
+  },
+  {
+    number: 2630,
+    text: `No te hirieron a ti. Hirieron la imagen de ti. Déjala gritar. No la defiendas.`,
+    source: null,
+    tags: ["silencio"],
+  },
+  {
+    number: 2631,
+    text: `¿Quieres demostrar que tienes razón? Calla. Mira quién se retuerce.`,
+    source: null,
+    tags: ["silencio"],
+  },
+  {
+    number: 2632,
+    text: `Quien quiera convertirse en Buda no necesita estudiar ninguna doctrina.
+Solo necesita aprender a no buscar nada y no aferrarse a nada.`,
+    source: "Huangbo",
+    tags: ["silencio"],
+  },
+  {
+    number: 2633,
+    text: `Toma cualquier sensación e imagina que tiene pegada una etiqueta que dice «Mío».
+Despégala. La sensación siguió en su sitio. Repite con la siguiente.`,
+    source: null,
+    tags: ["silencio"],
+  },
+  {
+    number: 2634,
+    text: `Si en una hora no hiciste más que traer de vuelta a un corazón errante,
+aunque se fuera cada vez, la hora estuvo bien aprovechada.`,
+    source: "Francisco de Sales",
+    tags: ["silencio"],
+  },
+  {
+    number: 2635,
+    text: `Premia el darte cuenta en lugar de castigarte por distraerte.
+Dite mentalmente «aquí» y sonríe. Así la mente aprende a notar más a menudo.`,
+    source: null,
+    tags: ["silencio"],
+  },
+  {
+    number: 2636,
+    text: `Esto es lo que estorba a la práctica:
+quieres que sea agradable.
+Pero la práctica es lo que te hace real, no cómodo.`,
+    source: null,
+    tags: ["silencio"],
+  },
+  {
+    number: 2637,
+    text: `Tu trabajo también es práctica.
+Hacer lo mismo ocho horas seguidas es un entrenamiento de la atención
+que ningún retiro puede reemplazar.`,
+    source: null,
+    tags: ["silencio"],
+  },
+  {
+    number: 2638,
+    text: `Tu práctica no es cómo te sientas.
+Es lo que haces con tu prójimo cuando crees que nadie te ve.`,
+    source: null,
+    tags: ["silencio"],
+  },
+  {
+    number: 2639,
+    text: `No temas perder este estado.
+De todos modos no es real.
+Lo real es lo que queda cuando el estado desaparece.`,
+    source: null,
+    tags: ["silencio"],
+  },
+  {
+    number: 2640,
+    text: `¿Cansado de practicar? Está cansado el que practica.
+El observador no se cansa: no tiene nada que sostener.
+Relaja el esfuerzo y deja solo el mirar.`,
+    source: null,
+    tags: ["silencio"],
+  },
+  {
+    number: 2641,
+    text: `Puedes estar en el centro mismo de la acción y permanecer en silencio.
+El silencio no está donde no pasa nada.
+El silencio está donde no te agarras a nada.`,
+    source: null,
+    tags: ["silencio"],
+  },
+  {
+    number: 2642,
+    text: `Abandona los intentos de «ser consciente» y simplemente mira
+lo que está pasando ahora mismo.
+Una mirada sin objetivo es el camino más corto.
+Todo lo demás son rodeos adicionales.`,
+    source: null,
+    tags: ["silencio"],
+  },
+  {
+    number: 2643,
+    text: `Cada minuto de no involucramiento es un minuto de libertad
+que ya nadie te podrá quitar.
+Acumúlalos.
+No por un resultado, sino porque no tienes otra vida que esta.`,
+    source: null,
+    tags: ["silencio"],
+  },
+  {
+    number: 2644,
+    text: `No llegaste tarde ni te quedaste atrás.
+Cualquier momento en que recordaste es un comienzo.
+Recuerda ahora: mira a lo que está mirando.`,
+    source: null,
+    tags: ["silencio"],
+  },
+  {
+    number: 2645,
+    text: `Dime, ¿qué piensas hacer con tu única,
+salvaje y preciosa vida?`,
+    source: "Mary Oliver",
+    tags: ["silencio"],
+  },
+  {
+    number: 2646,
+    text: `La práctica en medio de la actividad es incomparablemente superior a la práctica en quietud.`,
+    source: "Hakuin Ekaku",
+    tags: ["silencio"],
+  },
+  {
+    number: 2647,
+    text: `En verdad no hay nada más que el propósito genuino del momento presente.
+Toda la vida del ser humano es una sucesión de momentos, uno tras otro.`,
+    source: "Yamamoto Tsunetomo",
+    tags: ["silencio"],
+  },
+  {
+    number: 2648,
+    text: `La mente que no se detiene en nada se llama sabiduría inamovible.`,
+    source: "Takuan Soho",
+    tags: ["silencio"],
+  },
+  {
+    number: 2649,
+    text: `Cuando hagas algo, arde en ello por completo, como una buena hoguera,
+sin dejar rastro de ti mismo.`,
+    source: "Shunryu Suzuki",
+    tags: ["silencio"],
+  },
+  {
+    number: 2650,
+    text: `Cuando eres absolutamente serio, sometes a tu propósito cada acontecimiento,
+cada segundo de la vida.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"],
+  },
+  {
+    number: 2651,
+    text: `Hay que estar dispuesto a pasar la mayor parte del tiempo en la meseta y seguir practicando,
+incluso cuando parece que no avanzas hacia ningún lado.`,
+    source: "George Leonard",
+    tags: ["silencio"],
+  },
+  {
+    number: 2652,
+    text: `Las ganas de levantarse son más fuertes justo en el minuto en que la mente se queda sin nada que hacer.
+Por ese minuto te sentaste. Quédate en él diez respiraciones más.`,
+    source: null,
+    tags: ["silencio"],
+  },
+  {
+    number: 2653,
+    text: `Dentro de un año no recordarás ni una sola sesión aislada.
+Pero la persona que recordará está hecha de ellas. Añade una hoy.`,
+    source: null,
+    tags: ["silencio"],
+  },
+  {
+    number: 2654,
+    text: `El miedo a salir no se irá, y no hace falta esperarlo.
+Dale espacio en el vientre y camina con él. Las rodillas temblorosas caminan tan bien como las firmes.`,
+    source: null,
+    tags: ["silencio"],
+  },
+  {
+    number: 2655,
+    text: `Te distrajiste cien veces en media hora y volviste cien veces: son cien repeticiones.
+La fuerza de la atención crece justo en el momento de volver. Acabas de hacer la ciento una.`,
+    source: null,
+    tags: ["silencio"],
+  },
+  {
+    number: 2656,
+    text: `Cuando todo va muy bien, la atención se escapa más rápido que en la dificultad: la suerte adormece.
+En la subida, comprueba si aún oyes tus propios pasos.`,
+    source: null,
+    tags: ["silencio"],
+  },
+  {
+    number: 2657,
+    text: `No esperes el día en que sea fácil y puedas tomártelo en serio.
+Se vuelve fácil al practicar. Los veinte minutos de hoy ya son «en serio».`,
+    source: null,
+    tags: ["silencio"],
+  },
+  {
+    number: 2658,
+    text: `¡Levantaos, despertad!
+Afilado como el filo de una navaja y difícil de recorrer es este camino, dicen los sabios.`,
+    source: "Katha Upanishad, 1.3.14",
+    tags: ["silencio"],
+  },
+  {
+    number: 2659,
+    text: `Una pausa en la conversación asusta unos tres segundos.
+En el cuarto se vuelve espaciosa, y el interlocutor dice aquello para lo que vino.
+Aguanta hasta el cuarto.`,
+    source: null,
+    tags: ["silencio"],
+  },
 ];
