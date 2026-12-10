@@ -18467,4 +18467,292 @@ Sit through to the fourth.`,
     source: null,
     tags: ["silence"],
   },
+  {
+    number: 2660,
+    text: `If you said too much - do not start explaining what you said.
+The word has already been spoken and released by the world.
+Justifying it is the next step of the one who spoke.
+Stop at what was said.`,
+    source: null,
+    tags: ["silence"],
+  },
+  {
+    number: 2661,
+    text: `The return of awareness to itself -
+being aware of awareness itself -
+is the essence of meditation and prayer.`,
+    source: "Rupert Spira",
+    tags: ["silence"],
+  },
+  {
+    number: 2662,
+    text: `Rest as the awareness that is aware
+without using thought.`,
+    source: "Loch Kelly",
+    tags: ["silence"],
+  },
+  {
+    number: 2663,
+    text: `The main shift is to move from looking at thoughts
+to looking at the awareness that is looking at itself.`,
+    source: "Loch Kelly",
+    tags: ["silence"],
+  },
+  {
+    number: 2664,
+    text: `Allow what happens to happen.
+As soon as you notice the intention to control attention -
+let go of that intention.`,
+    source: "Shinzen Young",
+    tags: ["silence"],
+  },
+  {
+    number: 2665,
+    text: `Who you are, you already are -
+so there is nothing to do and no effort to make
+in order to become someone.`,
+    source: "Isaac Shapiro",
+    tags: ["silence"],
+  },
+  {
+    number: 2666,
+    text: `Enlightenment is simply being awake
+to this moment, whatever it may be.`,
+    source: "Joan Tollifson",
+    tags: ["silence"],
+  },
+  {
+    number: 2667,
+    text: `Take a moment right now and simply notice the voice in your head.
+Do this throughout the day,
+resting in awareness each time you notice the voice.`,
+    source: "Scott Kiloby",
+    tags: ["silence"],
+  },
+  {
+    number: 2668,
+    text: `Keep your eyes clean, your ears quiet, and your mind serene.
+Breathe the air of God. Work, if you can, under His sky.`,
+    source: "Thomas Merton",
+    tags: ["silence"],
+  },
+  {
+    number: 2669,
+    text: `I lay aside all that I think I am,
+all that I hope for, all that I believe I possess.
+I let go of the past, I withdraw my grasping hand from the future -
+and in the great silence of this moment my soul rests watchfully.`,
+    source: "Howard Thurman",
+    tags: ["silence"],
+  },
+  {
+    number: 2670,
+    text: `Instead of trying to say or think
+what the trouble is and what the answer is, one must be quiet and listen.
+Then the bodily, felt sense of what the trouble is
+will emerge clearly enough.`,
+    source: "Eugene Gendlin",
+    tags: ["silence"],
+  },
+  {
+    number: 2671,
+    text: `We move according to our perceived self-image.`,
+    source: "Moshe Feldenkrais",
+    tags: ["silence"],
+  },
+  {
+    number: 2672,
+    text: `One cannot attain pure prayer
+while entangled in material things
+and agitated by constant cares.
+For prayer means the casting off of thoughts.`,
+    source: "Evagrius Ponticus",
+    tags: ["silence"],
+  },
+  {
+    number: 2673,
+    text: `The first door into noetic silence -
+that is, into watchfulness of the intellect -
+is the deliberate silence of your tongue,
+even if the intellect itself is not yet silent.`,
+    source: "Philotheos of Sinai",
+    tags: ["silence"],
+  },
+  {
+    number: 2674,
+    text: `To live, we must daily break the body
+and shed the blood of Creation.
+When we do this knowingly, lovingly,
+skillfully, reverently - it is a sacrament.`,
+    source: "Wendell Berry",
+    tags: ["silence"],
+  },
+  {
+    number: 2675,
+    text: `The mind gravitates toward complexity and struggle.
+That is the domain of the mind.`,
+    source: "Suzanne Segal",
+    tags: ["silence"],
+  },
+  {
+    number: 2676,
+    text: `Stillness is worshiping God and waiting upon Him.
+Let the remembrance of Jesus be present with every breath -
+and you will come to know the value of stillness.`,
+    source: "John Climacus",
+    tags: ["silence"],
+  },
+  {
+    number: 2677,
+    text: `Watchfulness is a way
+that embraces every virtue and every commandment.
+It is stillness of heart and, when free from images, the guarding of the mind.`,
+    source: "Hesychios of Sinai",
+    tags: ["silence"],
+  },
+  {
+    number: 2678,
+    text: `In every action I will observe my mind,
+and the moment destructive emotions arise,
+I will confront them firmly and turn them away,
+for they will bring harm both to me and to others.`,
+    source: "Langri Tangpa",
+    tags: ["silence"],
+  },
+  {
+    number: 2679,
+    text: `If you seek prayer attentively, you will find it;
+for nothing is more important for prayer than attentiveness.
+Therefore do all you can to acquire it.`,
+    source: "Evagrius Ponticus",
+    tags: ["silence"],
+  },
+  {
+    number: 2680,
+    text: `Where attention goes,
+neural firing flows,
+and neural connection grows.`,
+    source: "Daniel Siegel",
+    tags: ["silence"],
+  },
+  {
+    number: 2681,
+    text: `We are what we practice. We are always practicing something.
+Is what you are practicing aligned with your vision?`,
+    source: "Richard Strozzi-Heckler",
+    tags: ["silence"],
+  },
+  {
+    number: 2682,
+    text: `Meditation begins with a call
+that awakens us from the coma of self-absorption.`,
+    source: "John Main",
+    tags: ["silence"],
+  },
+  {
+    number: 2683,
+    text: `We, aware presence, have never become
+sad, angry, anxious, depressed,
+needy, excited, jealous, and so on.
+At the same time, we are intimately one with all these feelings
+when they are present.`,
+    source: "Rupert Spira",
+    tags: ["silence"],
+  },
+  {
+    number: 2684,
+    text: `In true meditation nothing is rejected,
+nothing is resisted, and nothing is sought.`,
+    source: "Joan Tollifson",
+    tags: ["silence"],
+  },
+  {
+    number: 2685,
+    text: `Meditation is a way of slowing down
+to sink into the depths of oneself in the present moment,
+where God is waiting to grant you
+a deep experience of eternal union with Him.`,
+    source: "James Finley",
+    tags: ["silence"],
+  },
+  {
+    number: 2686,
+    text: `Who exactly was this "I"
+that was trying to get rid of "me"?`,
+    source: "Joan Tollifson",
+    tags: ["silence"],
+  },
+  {
+    number: 2687,
+    text: `One of the things that kills Buddhist spiritual life -
+is excessive seriousness.`,
+    source: "Gil Fronsdal",
+    tags: ["silence"],
+  },
+  {
+    number: 2688,
+    text: `Give yourself a moment of stillness - and you will see how foolishly you rushed.
+Learn to be silent - and you will notice how much too much you spoke.`,
+    source: "Ancient Chinese proverb",
+    tags: ["silence"],
+  },
+  {
+    number: 2689,
+    text: `Doubt the reports of your mind.
+Be willing to doubt the words coming out of this mouth.
+They are not even your words.`,
+    source: "Fred Davis",
+    tags: ["silence"],
+  },
+  {
+    number: 2690,
+    text: `Meditation is the space between awareness and itself.
+It is simply awareness being itself,
+resting in itself, knowing only itself:
+being aware of awareness itself.`,
+    source: "Rupert Spira",
+    tags: ["silence"],
+  },
+  {
+    number: 2691,
+    text: `By reading books we seek God; by meditating we find Him.`,
+    source: "Padre Pio",
+    tags: ["silence"],
+  },
+  {
+    number: 2692,
+    text: `Like a man who sows in the sea and expects a harvest,
+so is the one who remembers offenses and prays.`,
+    source: "Isaac the Syrian",
+    tags: ["silence"],
+  },
+  {
+    number: 2693,
+    text: `Prayer is the flower of gentleness and freedom from anger.`,
+    source: "Evagrius Ponticus",
+    tags: ["silence"],
+  },
+  {
+    number: 2694,
+    text: `Meditation increases awareness and sensitivity;
+as such, it can be an antidote
+to numbness and distraction.`,
+    source: "Stephan Bodian",
+    tags: ["silence"],
+  },
+  {
+    number: 2695,
+    text: `Peace is this moment without judgment.
+That is all. This moment in the heart-space
+where everything that is, is welcome.`,
+    source: "Dorothy Hunt",
+    tags: ["silence"],
+  },
+  {
+    number: 2696,
+    text: `Have the mentality of a stranger wherever you live,
+so as not to push your own opinion - and you will experience peace.`,
+    source: "Abba Poemen",
+    tags: ["silence"],
+  },
 ];

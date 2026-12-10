@@ -18464,4 +18464,292 @@ Aguanta hasta el cuarto.`,
     source: null,
     tags: ["silencio"],
   },
+  {
+    number: 2660,
+    text: `Si dijiste de más - no empieces a explicar lo dicho.
+La palabra ya sonó y fue soltada por el mundo.
+Justificarse es el siguiente paso de quien habló.
+Detente en lo dicho.`,
+    source: null,
+    tags: ["silencio"],
+  },
+  {
+    number: 2661,
+    text: `El retorno de la consciencia a sí misma -
+ser consciente de la consciencia misma -
+es la esencia de la meditación y la oración.`,
+    source: "Rupert Spira",
+    tags: ["silencio"],
+  },
+  {
+    number: 2662,
+    text: `Descansa como la consciencia que es consciente
+sin usar el pensamiento.`,
+    source: "Loch Kelly",
+    tags: ["silencio"],
+  },
+  {
+    number: 2663,
+    text: `El cambio principal es pasar de mirar los pensamientos
+a mirar la consciencia que se mira a sí misma.`,
+    source: "Loch Kelly",
+    tags: ["silencio"],
+  },
+  {
+    number: 2664,
+    text: `Permite que ocurra lo que ocurre.
+En cuanto notas la intención de controlar la atención -
+suelta esa intención.`,
+    source: "Shinzen Young",
+    tags: ["silencio"],
+  },
+  {
+    number: 2665,
+    text: `Quien eres, ya lo eres -
+por eso no hace falta hacer nada ni esforzarse
+para llegar a ser alguien.`,
+    source: "Isaac Shapiro",
+    tags: ["silencio"],
+  },
+  {
+    number: 2666,
+    text: `La iluminación es simplemente estar despierto
+en este momento, sea como sea.`,
+    source: "Joan Tollifson",
+    tags: ["silencio"],
+  },
+  {
+    number: 2667,
+    text: `Tómate un momento ahora y simplemente percibe la voz en tu cabeza.
+Hazlo a lo largo del día,
+descansando en la consciencia cada vez que notes la voz.`,
+    source: "Scott Kiloby",
+    tags: ["silencio"],
+  },
+  {
+    number: 2668,
+    text: `Mantén los ojos limpios, los oídos quietos y la mente serena.
+Respira el aire de Dios. Trabaja, si puedes, bajo Su cielo.`,
+    source: "Thomas Merton",
+    tags: ["silencio"],
+  },
+  {
+    number: 2669,
+    text: `Dejo a un lado todo lo que creo que soy,
+todo lo que espero, todo lo que creo poseer.
+Suelto el pasado, retiro mi mano aferrada del futuro -
+y en el gran silencio de este momento descansa vigilante mi alma.`,
+    source: "Howard Thurman",
+    tags: ["silencio"],
+  },
+  {
+    number: 2670,
+    text: `En lugar de intentar decir o pensar
+cuál es el problema y cuál es la respuesta, hay que callar y escuchar.
+Entonces la versión corporal y sentida de cuál es el problema
+se manifestará con suficiente claridad.`,
+    source: "Eugene Gendlin",
+    tags: ["silencio"],
+  },
+  {
+    number: 2671,
+    text: `Nos movemos según nuestra imagen percibida de nosotros mismos.`,
+    source: "Moshe Feldenkrais",
+    tags: ["silencio"],
+  },
+  {
+    number: 2672,
+    text: `No se puede alcanzar la oración pura
+estando enredado en cosas materiales
+y agitado por preocupaciones constantes.
+Pues la oración significa desechar los pensamientos.`,
+    source: "Evagrio Póntico",
+    tags: ["silencio"],
+  },
+  {
+    number: 2673,
+    text: `La primera puerta de entrada al silencio noético -
+es decir, a la atención del intelecto -
+es el silencio consciente de tu lengua,
+incluso si el intelecto mismo aún no está en silencio.`,
+    source: "Filoteo Sinaíta",
+    tags: ["silencio"],
+  },
+  {
+    number: 2674,
+    text: `Para vivir, debemos romper cada día el cuerpo
+y derramar la sangre de la Creación.
+Cuando lo hacemos conscientemente, con amor,
+con destreza y reverencia - es un sacramento.`,
+    source: "Wendell Berry",
+    tags: ["silencio"],
+  },
+  {
+    number: 2675,
+    text: `La mente tiende hacia la complejidad y la lucha.
+Ese es el ámbito de la mente.`,
+    source: "Suzanne Segal",
+    tags: ["silencio"],
+  },
+  {
+    number: 2676,
+    text: `El silencio es adorar a Dios y esperarlo.
+Que el recuerdo de Jesús esté presente en cada inhalación -
+y conocerás el valor del silencio.`,
+    source: "Juan Clímaco",
+    tags: ["silencio"],
+  },
+  {
+    number: 2677,
+    text: `La vigilancia es un camino
+que abarca toda virtud y todo mandamiento.
+Es silencio del corazón y, cuando está libre de imágenes, guarda de la mente.`,
+    source: "Hesiquio de Sinaí",
+    tags: ["silencio"],
+  },
+  {
+    number: 2678,
+    text: `En cada acción mía observaré mi mente,
+y en el momento en que surjan emociones destructivas,
+las enfrentaré con firmeza y las apartaré,
+pues causarán daño tanto a mí como a los demás.`,
+    source: "Langri Tangpa",
+    tags: ["silencio"],
+  },
+  {
+    number: 2679,
+    text: `Si buscas la oración con atención, la encontrarás;
+pues nada es más importante para la oración que la atención.
+Por eso haz todo lo que puedas por adquirirla.`,
+    source: "Evagrio Póntico",
+    tags: ["silencio"],
+  },
+  {
+    number: 2680,
+    text: `Adonde va la atención,
+fluyen los impulsos neuronales,
+y allí crecen las conexiones neuronales.`,
+    source: "Daniel Siegel",
+    tags: ["silencio"],
+  },
+  {
+    number: 2681,
+    text: `Somos lo que practicamos. Siempre estamos practicando algo.
+¿Lo que practicas está alineado con tu visión?`,
+    source: "Richard Strozzi-Heckler",
+    tags: ["silencio"],
+  },
+  {
+    number: 2682,
+    text: `La meditación comienza con una llamada
+que nos despierta del coma de la autoabsorción.`,
+    source: "John Main",
+    tags: ["silencio"],
+  },
+  {
+    number: 2683,
+    text: `Nosotros, la presencia consciente, nunca nos volvimos
+tristes, enojados, ansiosos, deprimidos,
+necesitados, excitados, celosos, etcétera.
+Al mismo tiempo, estamos íntimamente unidos a todos estos sentimientos
+cuando están presentes.`,
+    source: "Rupert Spira",
+    tags: ["silencio"],
+  },
+  {
+    number: 2684,
+    text: `En la verdadera meditación nada se rechaza,
+nada encuentra resistencia y nada se busca.`,
+    source: "Joan Tollifson",
+    tags: ["silencio"],
+  },
+  {
+    number: 2685,
+    text: `La meditación es una forma de desacelerar
+para descender a las profundidades de uno mismo en el momento presente,
+donde Dios espera para concederte
+una profunda experiencia de unión eterna con Él.`,
+    source: "James Finley",
+    tags: ["silencio"],
+  },
+  {
+    number: 2686,
+    text: `¿Quién exactamente era ese «yo»
+que intentaba deshacerse de «mí»?`,
+    source: "Joan Tollifson",
+    tags: ["silencio"],
+  },
+  {
+    number: 2687,
+    text: `Una de las cosas que matan la vida espiritual budista -
+es la seriedad excesiva.`,
+    source: "Gil Fronsdal",
+    tags: ["silencio"],
+  },
+  {
+    number: 2688,
+    text: `Date un momento de quietud - y verás cuán neciamente te apresurabas.
+Aprende a callar - y notarás que hablabas demasiado.`,
+    source: "Antiguo proverbio chino",
+    tags: ["silencio"],
+  },
+  {
+    number: 2689,
+    text: `Duda de los informes de tu mente.
+Estate dispuesto a dudar de las palabras que salen de esta boca.
+Ni siquiera son tus palabras.`,
+    source: "Fred Davis",
+    tags: ["silencio"],
+  },
+  {
+    number: 2690,
+    text: `La meditación es el espacio entre la consciencia y ella misma.
+Es simplemente la consciencia siendo ella misma,
+descansando en sí misma, conociéndose solo a sí misma:
+ser consciente de la consciencia misma.`,
+    source: "Rupert Spira",
+    tags: ["silencio"],
+  },
+  {
+    number: 2691,
+    text: `Leyendo libros buscamos a Dios; meditando lo encontramos.`,
+    source: "Padre Pío",
+    tags: ["silencio"],
+  },
+  {
+    number: 2692,
+    text: `Como el hombre que siembra en el mar y espera cosecha,
+así es quien guarda rencores y ora.`,
+    source: "Isaac el Sirio",
+    tags: ["silencio"],
+  },
+  {
+    number: 2693,
+    text: `La oración es la flor de la mansedumbre y de la libertad de la ira.`,
+    source: "Evagrio Póntico",
+    tags: ["silencio"],
+  },
+  {
+    number: 2694,
+    text: `La meditación aumenta la consciencia y la sensibilidad;
+como tal, puede ser un antídoto
+contra el entumecimiento y la distracción.`,
+    source: "Stephan Bodian",
+    tags: ["silencio"],
+  },
+  {
+    number: 2695,
+    text: `La paz es este momento sin juicio.
+Eso es todo. Este momento en el espacio del corazón,
+donde todo lo que es, es bienvenido.`,
+    source: "Dorothy Hunt",
+    tags: ["silencio"],
+  },
+  {
+    number: 2696,
+    text: `Ten la mentalidad de un extranjero donde vives,
+para no imponer tu opinión - y experimentarás paz.`,
+    source: "Abba Poemen",
+    tags: ["silencio"],
+  },
 ];
