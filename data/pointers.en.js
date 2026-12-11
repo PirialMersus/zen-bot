@@ -19270,5 +19270,42 @@ but living among them with mental preoccupation switched off;
 living among objects, yet apart, without enslavement.`,
     source: 'Commentary on the Yoga Sutras',
     tags: ['silence']
+  },
+  {
+    number: 2765,
+    text: `In Zen, we do not emphasize teaching until we begin to practice…
+For us, the order is not 'teaching — practice — enlightenment',
+but 'enlightenment — practice — studying the teachings'.
+Therefore, practice comes first.`,
+    source: 'Shunryu Suzuki',
+    tags: ['silence']
+  },
+  {
+    number: 2766,
+    text: `Practice is not what you do after the talk.
+It is the reason you agree to talk at all.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2767,
+    text: `First, learn to be silent in practice.
+Then silence will become your answer to all questions.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2768,
+    text: `First, practice.
+Then, if anyone remains who can speak, speak.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2769,
+    text: `One who truly practices speaks little and to the point.
+Because words take away the energy needed for practice.`,
+    source: null,
+    tags: ['silence']
   }
 ];

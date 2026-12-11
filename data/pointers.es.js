@@ -19273,5 +19273,42 @@ sino vivir entre ellos con la preocupación mental desconectada;
 vivir entre los objetos, pero aparte, sin esclavitud.`,
     source: 'Comentario a los Yoga Sutras',
     tags: ['silencio']
+  },
+  {
+    number: 2765,
+    text: `En el zen, no ponemos énfasis en la enseñanza hasta que comenzamos a practicar…
+Para nosotros, el orden no es «enseñanza — práctica — iluminación»,
+sino «iluminación — práctica — estudio de las enseñanzas».
+Por lo tanto, la práctica es lo primero.`,
+    source: 'Shunryu Suzuki',
+    tags: ['silencio']
+  },
+  {
+    number: 2766,
+    text: `La práctica no es lo que haces después de hablar.
+Es la razón por la que aceptas hablar en primer lugar.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2767,
+    text: `Primero, aprende a guardar silencio en la práctica.
+Luego el silencio se convertirá en tu respuesta a todas las preguntas.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2768,
+    text: `Primero, practica.
+Después, si queda alguien que pueda hablar, habla.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2769,
+    text: `Quien verdaderamente practica habla poco y va al grano.
+Porque las palabras quitan la energía necesaria para la práctica.`,
+    source: null,
+    tags: ['silencio']
   }
 ];
