@@ -19290,5 +19290,42 @@ Then silence will become your answer to all questions.`,
 Because words take away the energy needed for practice.`,
     source: null,
     tags: ['silence']
+  },
+  {
+    number: 2770,
+    text: `Strive untiringly.`,
+    source: 'Buddha, last words',
+    tags: ['silence']
+  },
+  {
+    number: 2771,
+    text: `If the mind is freed from fixation on objects — that is mahamudra.
+Nothing else is needed.`,
+    source: 'Saraha',
+    tags: ['silence']
+  },
+  {
+    number: 2772,
+    text: `The mind wants to complicate the practice,
+because in simplicity it has nothing to spin.
+Do not let it complicate.`,
+    source: 'Annamalai Swami',
+    tags: ['silence']
+  },
+  {
+    number: 2773,
+    text: `Drop the belief in 'I'.
+Ask yourself: what remains?
+Do not answer — look.`,
+    source: 'Ramakant Maharaj',
+    tags: ['silence']
+  },
+  {
+    number: 2774,
+    text: `While you seek knowledge, you are a student.
+When you have become knowledge, you are a teacher.
+Yet when you have ceased to be either — you have arrived.`,
+    source: 'Abu Hamza Baghdadi',
+    tags: ['silence']
   }
 ];

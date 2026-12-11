@@ -19293,5 +19293,42 @@ Luego el silencio se convertirá en tu respuesta a todas las preguntas.`,
 Porque las palabras quitan la energía necesaria para la práctica.`,
     source: null,
     tags: ['silencio']
+  },
+  {
+    number: 2770,
+    text: `Esfuérzate sin descanso.`,
+    source: 'Buda, últimas palabras',
+    tags: ['silencio']
+  },
+  {
+    number: 2771,
+    text: `Si la mente se libera de la fijación en los objetos, eso es mahamudra.
+No hace falta nada más.`,
+    source: 'Saraha',
+    tags: ['silencio']
+  },
+  {
+    number: 2772,
+    text: `La mente quiere complicar la práctica,
+porque en la simplicidad no tiene nada que hacer girar.
+No dejes que la complique.`,
+    source: 'Annamalai Swami',
+    tags: ['silencio']
+  },
+  {
+    number: 2773,
+    text: `Abandona la creencia en el «yo».
+Pregúntate: ¿qué queda?
+No respondas: mira.`,
+    source: 'Ramakant Maharaj',
+    tags: ['silencio']
+  },
+  {
+    number: 2774,
+    text: `Mientras buscas conocimiento, eres un discípulo.
+Cuando te has convertido en conocimiento, eres un maestro.
+Pero cuando dejas de ser lo uno y lo otro, has llegado.`,
+    source: 'Abu Hamza Baghdadi',
+    tags: ['silencio']
   }
 ];
