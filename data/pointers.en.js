@@ -18763,8 +18763,7 @@ so as not to push your own opinion - and you will experience peace.`,
   },
   {
     number: 2698,
-    text: `There is no story that is you or leads to you.
-Every story leads you away from you.`,
+    text: `There is no story that is you or leads to you. Every story leads you away from you.`,
     source: 'Byron Katie',
     tags: ['silence']
   },
@@ -18778,8 +18777,7 @@ Stop trying to push something away. Just be still.`,
   {
     number: 2700,
     text: `People ask what they need to become in order to be loving. The answer is nothing.
-It is a process of letting go of what you thought you became and allowing your
-true nature to surface naturally.`,
+It is a process of letting go of what you thought you became and allowing your true nature to surface naturally.`,
     source: 'Stephen Levine',
     tags: ['silence']
   },
@@ -18793,8 +18791,8 @@ not in sight, nor sound, nor smell, nor taste, nor touch, nor thought.`,
   {
     number: 2702,
     text: `We are training to be nobody special.
-And in that nobody-specialness we can be anybody. Fatigue, neurosis, anxiety,
-fear — all of this comes from identifying with someone special.`,
+And in that nobody-specialness we can be anybody. Fatigue, neurosis, anxiety, fear —
+all of this comes from identifying with someone special.`,
     source: 'Ram Dass',
     tags: ['silence']
   },
@@ -18814,15 +18812,13 @@ Yet it is tamed by practice and vairagya (detachment).`,
   },
   {
     number: 2705,
-    text: `The cessation of the fluctuations of the mind is achieved through practice and
-vairagya (detachment).`,
+    text: `The cessation of the fluctuations of the mind is achieved through practice and vairagya (detachment).`,
     source: 'Patanjali, Yoga Sutras',
     tags: ['silence']
   },
   {
     number: 2706,
-    text: `Vairagya (detachment) is complete mastery over oneself in one who has ceased to
-crave both what is seen and what is heard.`,
+    text: `Vairagya (detachment) is complete mastery over oneself in one who has ceased to crave both what is seen and what is heard.`,
     source: 'Patanjali, Yoga Sutras',
     tags: ['silence']
   },
@@ -18852,8 +18848,7 @@ Like fire fed with clarified butter, it only blazes brighter.`,
   {
     number: 2710,
     text: `Not even a shower of gold can satisfy desires. The wise one,
-knowing that pleasures are brief and painful,
-takes no delight even in heavenly ones.`,
+knowing that pleasures are brief and painful, takes no delight even in heavenly ones.`,
     source: 'Dhammapada',
     tags: ['silence']
   },
@@ -18874,8 +18869,8 @@ with a liberated mind you will not return to birth and old age.`,
   },
   {
     number: 2713,
-    text: `For one who has broken the chain of births,
-even the body is an unnecessary burden. What then to say of other attachments.`,
+    text: `For one who has broken the chain of births, even the body is an unnecessary burden.
+What then to say of other attachments.`,
     source: 'Thiruvalluvar',
     tags: ['silence']
   },
@@ -18888,32 +18883,29 @@ is untouched by evil, just as a lotus leaf is untouched by water.`,
   },
   {
     number: 2715,
-    text: `One who has abandoned all desires and lives without craving,
-without 'mine' and 'I', attains peace.`,
+    text: `One who has abandoned all desires and lives without craving, without 'mine' and 'I',
+attains peace.`,
     source: 'Bhagavad Gita',
     tags: ['silence']
   },
   {
     number: 2716,
-    text: `Do not try to become anyone. Do not make yourself into anyone.
-Do not be a meditator, do not be enlightened. Sitting — let it be. Walking —
-let it be.`,
+    text: `Do not try to become anyone. Do not make yourself into anyone. Do not be a meditator,
+do not be enlightened. Sitting — let it be. Walking — let it be.`,
     source: 'Ajahn Chah',
     tags: ['silence']
   },
   {
     number: 2717,
     text: `Do not war with pleasure and do not chase after it.
-Detachment is not a rejection of the world,
-but freedom from what it can take away.`,
+Detachment is not a rejection of the world, but freedom from what it can take away.`,
     source: 'Ibn Ata Allah',
     tags: ['silence']
   },
   {
     number: 2718,
     text: `If you can refrain from claiming every thought as yours,
-you will discover that you are the consciousness in which thoughts appear and
-disappear.`,
+you will discover that you are the consciousness in which thoughts appear and disappear.`,
     source: 'Annamalai Swami',
     tags: ['silence']
   },
@@ -18972,8 +18964,8 @@ Take off the armor — and it turns out there is no one to attack.`,
   {
     number: 2726,
     text: `You are not someone. You are not something.
-You are that in which 'someone' and 'something' appear and disappear.
-Stop becoming — and remain as this.`,
+You are that in which 'someone' and 'something' appear and disappear. Stop becoming —
+and remain as this.`,
     source: 'Franklin Merrell-Wolff',
     tags: ['silence']
   },
@@ -19030,43 +19022,39 @@ All becoming is a dream. Wake up — and there was no one sleeping.`,
   },
   {
     number: 2734,
-    text: `We are so accustomed to disguising ourselves to others that in the end we become
-disguised to ourselves.`,
+    text: `We are so accustomed to disguising ourselves to others that in the end we become disguised to ourselves.`,
     source: 'Francois de La Rochefoucauld',
     tags: ['silence']
   },
   {
     number: 2735,
     text: `We are in training to become nobody special.
-And in that nobody-specialness we can be anybody. Fatigue, neuroses,
-preoccupation, and fear come from identifying with somebody.
-Now you can work on becoming nobody, which is actually somebody.
-For to be nobody means there is no one you are not.`,
+And in that nobody-specialness we can be anybody. Fatigue, neuroses, preoccupation,
+and fear come from identifying with somebody. Now you can work on becoming nobody,
+which is actually somebody. For to be nobody means there is no one you are not.`,
     source: 'Mitakuye Oyasin',
     tags: ['silence']
   },
   {
     number: 2736,
     text: `You spent half your life trying to become somebody.
-Now you can work on becoming nobody. For when you become nobody,
-there is no tension, no one trying to be someone or something.`,
+Now you can work on becoming nobody. For when you become nobody, there is no tension,
+no one trying to be someone or something.`,
     source: 'Mitakuye Oyasin',
     tags: ['silence']
   },
   {
     number: 2737,
-    text: `You have identified yourself with this fictional 'I' and look at the world from
-that point of view. But the person is an object like any other.
-You are not the person.`,
+    text: `You have identified yourself with this fictional 'I' and look at the world from that point of view.
+But the person is an object like any other. You are not the person.`,
     source: 'Jean Klein',
     tags: ['silence']
   },
   {
     number: 2738,
-    text: `All the roles we play — parent, child, lover, friend, husband, wife, worker,
-winner, loser, sick, healthy, living, dying — we learned very early,
-like other primates, through imitation.
-Yet we mistakenly define who we are through these roles.
+    text: `All the roles we play — parent, child, lover, friend, husband, wife, worker, winner,
+loser, sick, healthy, living, dying — we learned very early, like other primates,
+through imitation. Yet we mistakenly define who we are through these roles.
 To see our true face behind them is to stop believing in the role as reality.`,
     source: 'Gangaji',
     tags: ['silence']
@@ -19091,8 +19079,7 @@ Being nobody is the expression of the reality we simply are. We are consciousnes
   {
     number: 2741,
     text: `Do not think you have to be someone else. Do not wish to be anything.
-You should not want to become anything,
-because there is nothing for you to become.
+You should not want to become anything, because there is nothing for you to become.
 There is no future in which you will become something. You are That right now,
 and have never been anything else.`,
     source: 'Robert Adams',
@@ -19168,8 +19155,8 @@ Not for me is what breeds egoism. I am the nectar of knowledge.`,
   {
     number: 2751,
     text: `It is attachment that brings suffering;
-the only true happiness lies in non-attachment. This is called liberation,
-or mukti. Non-attachment gives birth to happiness.`,
+the only true happiness lies in non-attachment. This is called liberation, or mukti.
+Non-attachment gives birth to happiness.`,
     source: 'Dattatreya',
     tags: ['silence']
   },
@@ -19214,8 +19201,7 @@ Seeing things from a higher vantage point puts them in the right scale.`,
   },
   {
     number: 2757,
-    text: `Let go of what you are attached to. Give up prejudices.
-Reduce the number of things.`,
+    text: `Let go of what you are attached to. Give up prejudices. Reduce the number of things.`,
     source: 'Shunmyo Masuno',
     tags: ['silence']
   },
@@ -19258,25 +19244,23 @@ Let this remain a reminder until you no longer need a reminder.`,
   },
   {
     number: 2763,
-    text: `Vairagya (non-attachment) and abhyasa (constant awareness) are like two wings of a
-bird capable of flying from the mortal plane to the heights of the immortals.`,
+    text: `Vairagya (non-attachment) and abhyasa (constant awareness) are like two wings of a bird capable of flying from the mortal plane to the heights of the immortals.`,
     source: 'Swami Rama',
     tags: ['silence']
   },
   {
     number: 2764,
     text: `Vairagya does not mean fleeing from the objects of the world,
-but living among them with mental preoccupation switched off;
-living among objects, yet apart, without enslavement.`,
+but living among them with mental preoccupation switched off; living among objects,
+yet apart, without enslavement.`,
     source: 'Commentary on the Yoga Sutras',
     tags: ['silence']
   },
   {
     number: 2765,
-    text: `In Zen, we do not emphasize teaching until we begin to practice…
-For us, the order is not 'teaching — practice — enlightenment',
-but 'enlightenment — practice — studying the teachings'.
-Therefore, practice comes first.`,
+    text: `In Zen, we do not emphasize teaching until we begin to practice… For us,
+the order is not 'teaching — practice — enlightenment', but 'enlightenment —
+practice — studying the teachings'. Therefore, practice comes first.`,
     source: 'Shunryu Suzuki',
     tags: ['silence']
   },
@@ -19296,8 +19280,7 @@ Then silence will become your answer to all questions.`,
   },
   {
     number: 2768,
-    text: `First, practice.
-Then, if anyone remains who can speak, speak.`,
+    text: `First, practice. Then, if anyone remains who can speak, speak.`,
     source: null,
     tags: ['silence']
   },

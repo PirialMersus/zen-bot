@@ -18761,16 +18761,14 @@ queda cautiva de ella.`,
   },
   {
     number: 2698,
-    text: `No hay ninguna historia que sea tú o que conduzca a ti.
-Cada historia te aleja de ti.`,
+    text: `No hay ninguna historia que sea tú o que conduzca a ti. Cada historia te aleja de ti.`,
     source: 'Byron Katie',
     tags: ['silencio']
   },
   {
     number: 2699,
-    text: `Deja de intentar huir. Deja de intentar ser alguien.
-Deja de intentar conseguir algo. Deja de intentar apartar algo de ti.
-Simplemente quédate quieto.`,
+    text: `Deja de intentar huir. Deja de intentar ser alguien. Deja de intentar conseguir algo.
+Deja de intentar apartar algo de ti. Simplemente quédate quieto.`,
     source: 'Gangaji',
     tags: ['silencio']
   },
@@ -18778,8 +18776,7 @@ Simplemente quédate quieto.`,
     number: 2700,
     text: `La gente pregunta en qué necesita convertirse para ser amorosa.
 La respuesta es en nada.
-Es un proceso de soltar lo que pensabas que habías llegado a ser y permitir que tu
-verdadera naturaleza salga a la superficie de forma natural.`,
+Es un proceso de soltar lo que pensabas que habías llegado a ser y permitir que tu verdadera naturaleza salga a la superficie de forma natural.`,
     source: 'Stephen Levine',
     tags: ['silencio']
   },
@@ -18816,15 +18813,13 @@ Pero se doma mediante la práctica y la vairagya (desapego).`,
   },
   {
     number: 2705,
-    text: `El cese de las fluctuaciones de la mente se logra mediante la práctica y la
-vairagya (desapego).`,
+    text: `El cese de las fluctuaciones de la mente se logra mediante la práctica y la vairagya (desapego).`,
     source: 'Patanjali, Yoga Sutras',
     tags: ['silencio']
   },
   {
     number: 2706,
-    text: `Vairagya (desapego) es el dominio completo de sí mismo en aquel que ha dejado de
-desear tanto lo visto como lo oído.`,
+    text: `Vairagya (desapego) es el dominio completo de sí mismo en aquel que ha dejado de desear tanto lo visto como lo oído.`,
     source: 'Patanjali, Yoga Sutras',
     tags: ['silencio']
   },
@@ -18882,8 +18877,8 @@ incluso el cuerpo es una carga innecesaria. Qué decir entonces de otros apegos.
   },
   {
     number: 2714,
-    text: `Quien actúa sin apego, entregando los frutos de la acción,
-no es manchado por el mal, como la hoja de loto no es mojada por el agua.`,
+    text: `Quien actúa sin apego, entregando los frutos de la acción, no es manchado por el mal,
+como la hoja de loto no es mojada por el agua.`,
     source: 'Bhagavad Gita',
     tags: ['silencio']
   },
@@ -18911,8 +18906,7 @@ sino ser libre de lo que este puede quitarte.`,
   {
     number: 2718,
     text: `Si puedes abstenerte de declarar tuyo cada pensamiento,
-descubrirás que eres la conciencia en la que los pensamientos aparecen y
-desaparecen.`,
+descubrirás que eres la conciencia en la que los pensamientos aparecen y desaparecen.`,
     source: 'Annamalai Swami',
     tags: ['silencio']
   },
@@ -18984,17 +18978,15 @@ No construyas muros y el espacio resultará ilimitado.`,
   },
   {
     number: 2728,
-    text: `Mientras te estás convirtiendo en alguien, eres alguien.
-Cuando dejas de convertirte, descubres que nunca fuiste nadie.
-Eso es la liberación.`,
+    text: `Mientras te estás convirtiendo en alguien, eres alguien. Cuando dejas de convertirte,
+descubres que nunca fuiste nadie. Eso es la liberación.`,
     source: 'Karl Renz',
     tags: ['silencio']
   },
   {
     number: 2729,
     text: `No te pongas el papel del buscador. No te pongas el papel del que encontró.
-No te pongas el papel del que no busca.
-Quítate todos los papeles y quédate desnudo.`,
+No te pongas el papel del que no busca. Quítate todos los papeles y quédate desnudo.`,
     source: 'Tony Parsons',
     tags: ['silencio']
   },
@@ -19030,8 +19022,7 @@ Despierta, y no había nadie durmiendo.`,
   },
   {
     number: 2734,
-    text: `Estamos tan acostumbrados a fingir ante los demás que al final terminamos
-fingiendo ante nosotros mismos.`,
+    text: `Estamos tan acostumbrados a fingir ante los demás que al final terminamos fingiendo ante nosotros mismos.`,
     source: 'Francois de La Rochefoucauld',
     tags: ['silencio']
   },
@@ -19048,16 +19039,15 @@ Porque ser nadie significa que no hay nadie que no seas.`,
   {
     number: 2736,
     text: `Has pasado media vida intentando convertirte en alguien.
-Ahora puedes trabajar en convertirte en nadie.
-Porque cuando te conviertes en nadie, no hay tensión,
-ni nadie intentando ser alguien o algo.`,
+Ahora puedes trabajar en convertirte en nadie. Porque cuando te conviertes en nadie,
+no hay tensión, ni nadie intentando ser alguien o algo.`,
     source: 'Mitakuye Oyasin',
     tags: ['silencio']
   },
   {
     number: 2737,
-    text: `Te has identificado con este «yo» ficticio y miras el mundo desde ese punto de
-vista. Pero la persona es un objeto como cualquier otro. Tú no eres la persona.`,
+    text: `Te has identificado con este «yo» ficticio y miras el mundo desde ese punto de vista.
+Pero la persona es un objeto como cualquier otro. Tú no eres la persona.`,
     source: 'Jean Klein',
     tags: ['silencio']
   },
@@ -19067,8 +19057,7 @@ vista. Pero la persona es un objeto como cualquier otro. Tú no eres la persona.
 trabajador, ganador, perdedor, enfermo, sano, vivo, moribundo—
 los aprendimos muy pronto, como otros primates, por imitación.
 Pero definimos erróneamente quiénes somos a través de estos papeles.
-Ver nuestro verdadero rostro detrás de ellos significa dejar de creer en el papel
-como realidad.`,
+Ver nuestro verdadero rostro detrás de ellos significa dejar de creer en el papel como realidad.`,
     source: 'Gangaji',
     tags: ['silencio']
   },
@@ -19085,16 +19074,14 @@ mientras que comprender «no soy el cuerpo» te hace Dios (Shiva).`,
     number: 2740,
     text: `Fuera, sé cualquiera. Dentro, no seas nadie. Permanece como nada.
 Todas las experiencias son solo movimientos en el tiempo.
-No ser nadie es la expresión de la realidad que simplemente somos.
-Somos conciencia.`,
+No ser nadie es la expresión de la realidad que simplemente somos. Somos conciencia.`,
     source: 'Mooji',
     tags: ['silencio']
   },
   {
     number: 2741,
     text: `No pienses que tienes que ser otro. No desees ser nada.
-No debes querer convertirte en nada,
-porque no hay nada en lo que debas convertirte.
+No debes querer convertirte en nada, porque no hay nada en lo que debas convertirte.
 No hay ningún futuro en el que te conviertas en algo. Tú eres Eso ahora mismo,
 y nunca has sido otra cosa.`,
     source: 'Robert Adams',
@@ -19110,9 +19097,8 @@ se vuelve espontánea.`,
   },
   {
     number: 2743,
-    text: `No controles. Suelta y descansa naturalmente.
-Deja que aquello que te ata se suelte, y la liberación está fuera de duda.
-Suelta el control y descansa ahí mismo.`,
+    text: `No controles. Suelta y descansa naturalmente. Deja que aquello que te ata se suelte,
+y la liberación está fuera de duda. Suelta el control y descansa ahí mismo.`,
     source: 'Tilopa (Mahamudra)',
     tags: ['silencio']
   },
@@ -19230,10 +19216,9 @@ Suelta los apegos. Al hacerlo, servirás a la felicidad de los demás.`,
   },
   {
     number: 2759,
-    text: `No condenes, no admires. Solo sé un testigo, un observador desapegado.
-No rechaces. No digas: «Esto no está bien»,
-porque eso es rechazo y has empezado a reprimir. Sé desapegado.
-Simplemente observa y mira.`,
+    text: `No condenes, no admires. Solo sé un testigo, un observador desapegado. No rechaces.
+No digas: «Esto no está bien», porque eso es rechazo y has empezado a reprimir.
+Sé desapegado. Simplemente observa y mira.`,
     source: 'Osho (Bhagwan Shree Rajneesh)',
     tags: ['silencio']
   },
@@ -19261,8 +19246,7 @@ Que esto siga siendo un recordatorio hasta que ya no necesites recordatorio.`,
   },
   {
     number: 2763,
-    text: `Vairagya (desapego) y abhyasa (conciencia constante) son como las dos alas de un
-pájaro capaz de volar desde el plano mortal hasta las alturas de los inmortales.`,
+    text: `Vairagya (desapego) y abhyasa (conciencia constante) son como las dos alas de un pájaro capaz de volar desde el plano mortal hasta las alturas de los inmortales.`,
     source: 'Swami Rama',
     tags: ['silencio']
   },
@@ -19278,8 +19262,8 @@ vivir entre los objetos, pero aparte, sin esclavitud.`,
     number: 2765,
     text: `En el zen, no ponemos énfasis en la enseñanza hasta que comenzamos a practicar…
 Para nosotros, el orden no es «enseñanza — práctica — iluminación»,
-sino «iluminación — práctica — estudio de las enseñanzas».
-Por lo tanto, la práctica es lo primero.`,
+sino «iluminación — práctica — estudio de las enseñanzas». Por lo tanto,
+la práctica es lo primero.`,
     source: 'Shunryu Suzuki',
     tags: ['silencio']
   },
@@ -19299,8 +19283,7 @@ Luego el silencio se convertirá en tu respuesta a todas las preguntas.`,
   },
   {
     number: 2768,
-    text: `Primero, practica.
-Después, si queda alguien que pueda hablar, habla.`,
+    text: `Primero, practica. Después, si queda alguien que pueda hablar, habla.`,
     source: null,
     tags: ['silencio']
   },
