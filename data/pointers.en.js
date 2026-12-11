@@ -18755,4 +18755,508 @@ so as not to push your own opinion - and you will experience peace.`,
     source: "Abba Poemen",
     tags: ["silence"],
   },
+  {
+    number: 2697,
+    text: `The mind must not stop anywhere. If it stops on one thing, it is captured by it.`,
+    source: 'Takuan Soho',
+    tags: ['silence']
+  },
+  {
+    number: 2698,
+    text: `There is no story that is you or leads to you. Every story leads you away from
+you.`,
+    source: 'Byron Katie',
+    tags: ['silence']
+  },
+  {
+    number: 2699,
+    text: `Stop trying to run away. Stop trying to be someone. Stop trying to get
+something. Stop trying to push something away. Just be still.`,
+    source: 'Gangaji',
+    tags: ['silence']
+  },
+  {
+    number: 2700,
+    text: `People ask what they need to become in order to be loving. The answer is
+nothing. It is a process of letting go of what you thought you became and
+allowing your true nature to surface naturally.`,
+    source: 'Stephen Levine',
+    tags: ['silence']
+  },
+  {
+    number: 2701,
+    text: `To sit and let go of everything, not allowing the mind to abide anywhere — not
+in sight, nor sound, nor smell, nor taste, nor touch, nor thought.`,
+    source: 'Sheng Yen',
+    tags: ['silence']
+  },
+  {
+    number: 2702,
+    text: `We are training to be nobody special. And in that nobody-specialness we can be
+anybody. Fatigue, neurosis, anxiety, fear — all of this comes from identifying
+with someone special.`,
+    source: 'Ram Dass',
+    tags: ['silence']
+  },
+  {
+    number: 2703,
+    text: `Perfect detachment: the spirit stands immovable before everything that happens,
+before joy and sorrow, honor and disgrace, like a mountain before a gentle
+breeze.`,
+    source: 'Meister Eckhart',
+    tags: ['silence']
+  },
+  {
+    number: 2704,
+    text: `The mind is restless and unsteady, that is true. Yet it is tamed by practice and
+vairagya (detachment).`,
+    source: 'Bhagavad Gita',
+    tags: ['silence']
+  },
+  {
+    number: 2705,
+    text: `The cessation of the fluctuations of the mind is achieved through practice and
+vairagya (detachment).`,
+    source: 'Patanjali, Yoga Sutras',
+    tags: ['silence']
+  },
+  {
+    number: 2706,
+    text: `Vairagya (detachment) is complete mastery over oneself in one who has ceased to
+crave both what is seen and what is heard.`,
+    source: 'Patanjali, Yoga Sutras',
+    tags: ['silence']
+  },
+  {
+    number: 2707,
+    text: `Only detachment is fearless. Everything else in the world is bound up with fear:
+in pleasure, fear of illness; in wealth, fear of authority; in beauty, fear of
+old age; in the body, fear of death.`,
+    source: 'Bhartrihari',
+    tags: ['silence']
+  },
+  {
+    number: 2708,
+    text: `Thinking of sense objects, a person becomes attached to them. From attachment
+arises desire, from desire anger, from anger delusion, from delusion loss of
+memory, and from that the ruin of reason.`,
+    source: 'Bhagavad Gita',
+    tags: ['silence']
+  },
+  {
+    number: 2709,
+    text: `Desire is never extinguished by enjoying what is desired. Like fire fed with
+clarified butter, it only blazes brighter.`,
+    source: 'Mahabharata',
+    tags: ['silence']
+  },
+  {
+    number: 2710,
+    text: `Not even a shower of gold can satisfy desires. The wise one, knowing that
+pleasures are brief and painful, takes no delight even in heavenly ones.`,
+    source: 'Dhammapada',
+    tags: ['silence']
+  },
+  {
+    number: 2711,
+    text: `Desire is a river whose waters are craving. Those whose minds are firm in
+detachment cross over to the other shore.`,
+    source: 'Bhartrihari',
+    tags: ['silence']
+  },
+  {
+    number: 2712,
+    text: `Let go of the past, let go of the future, let go of the middle. Having crossed
+to the other shore, with a liberated mind you will not return to birth and old
+age.`,
+    source: 'Dhammapada',
+    tags: ['silence']
+  },
+  {
+    number: 2713,
+    text: `For one who has broken the chain of births, even the body is an unnecessary
+burden. What then to say of other attachments.`,
+    source: 'Thiruvalluvar',
+    tags: ['silence']
+  },
+  {
+    number: 2714,
+    text: `One who acts without attachment, surrendering the fruits of action, is untouched
+by evil, just as a lotus leaf is untouched by water.`,
+    source: 'Bhagavad Gita',
+    tags: ['silence']
+  },
+  {
+    number: 2715,
+    text: `One who has abandoned all desires and lives without craving, without 'mine' and
+'I', attains peace.`,
+    source: 'Bhagavad Gita',
+    tags: ['silence']
+  },
+  {
+    number: 2716,
+    text: `Do not try to become anyone. Do not make yourself into anyone. Do not be a
+meditator, do not be enlightened. Sitting — let it be. Walking — let it be.`,
+    source: 'Ajahn Chah',
+    tags: ['silence']
+  },
+  {
+    number: 2717,
+    text: `Do not war with pleasure and do not chase after it. Detachment is not a
+rejection of the world, but freedom from what it can take away.`,
+    source: 'Ibn Ata Allah',
+    tags: ['silence']
+  },
+  {
+    number: 2718,
+    text: `If you can refrain from claiming every thought as yours, you will discover that
+you are the consciousness in which thoughts appear and disappear.`,
+    source: 'Annamalai Swami',
+    tags: ['silence']
+  },
+  {
+    number: 2719,
+    text: `Do not put on the mask that was given to you. Do not put on the mask you made
+for yourself either. Remain without a mask — and that is who you are.`,
+    source: 'Siddharameshwar Maharaj',
+    tags: ['silence']
+  },
+  {
+    number: 2720,
+    text: `You are not the role. You are not the actor. You are not the spectator. When all
+roles fall away, a stage without a play remains. That is peace.`,
+    source: 'Namkhai Norbu',
+    tags: ['silence']
+  },
+  {
+    number: 2721,
+    text: `Do not become a saint. Do not become a sinner. Do not even become one who does
+not become. Simply notice — all becoming happens by itself, without you.`,
+    source: 'Sailor Bob Adamson',
+    tags: ['silence']
+  },
+  {
+    number: 2722,
+    text: `Every morning you get up and put yourself on. Like clothes. Take them off — and
+what remains is that which has never put anything on.`,
+    source: 'Douglas Harding',
+    tags: ['silence']
+  },
+  {
+    number: 2723,
+    text: `A role is a contract you signed with the nonexistent. Tear it up. You do not
+need to be someone in order to be.`,
+    source: 'Toni Packer',
+    tags: ['silence']
+  },
+  {
+    number: 2724,
+    text: `You have been pretending to be yourself since early morning. Enough. You were
+never who you pretend to be. Stop pretending — and you will discover the
+authentic.`,
+    source: 'Richard Sylvester',
+    tags: ['silence']
+  },
+  {
+    number: 2725,
+    text: `Do not wear personality as armor. It does not protect — it closes you off. Take
+off the armor — and it turns out there is no one to attack.`,
+    source: 'Jean Klein',
+    tags: ['silence']
+  },
+  {
+    number: 2726,
+    text: `You are not someone. You are not something. You are that in which 'someone' and
+'something' appear and disappear. Stop becoming — and remain as this.`,
+    source: 'Franklin Merrell-Wolff',
+    tags: ['silence']
+  },
+  {
+    number: 2727,
+    text: `Every role is a wall you build around yourself. Build no walls — and space turns
+out to be boundless.`,
+    source: 'Nathan Gill',
+    tags: ['silence']
+  },
+  {
+    number: 2728,
+    text: `As long as you are becoming someone, you are someone. When you stop becoming —
+you discover you were never anyone. That is liberation.`,
+    source: 'Karl Renz',
+    tags: ['silence']
+  },
+  {
+    number: 2729,
+    text: `Do not put on the role of the seeker. Do not put on the role of the finder. Do
+not put on the role of the one who does not seek. Take off all roles — and
+remain naked.`,
+    source: 'Tony Parsons',
+    tags: ['silence']
+  },
+  {
+    number: 2730,
+    text: `Do not pretend to be humble. Do not pretend to be wise. Do not even pretend to
+be one who pretends nothing. Pretending is the mind. You are not the mind.`,
+    source: 'Wei Wu Wei',
+    tags: ['silence']
+  },
+  {
+    number: 2731,
+    text: `You have been playing yourself your whole life. Stop playing. Put down the mask
+— and you will discover there was no one underneath. And that is wonderful.`,
+    source: 'Paramahansa Yogananda',
+    tags: ['silence']
+  },
+  {
+    number: 2732,
+    text: `As long as you are becoming someone, you are limited by someone. Stop becoming —
+and the limitation disappears. The boundless remains.`,
+    source: 'Khenpo Gangshar',
+    tags: ['silence']
+  },
+  {
+    number: 2733,
+    text: `Do not become anyone, nor no one. Do not even become one who does not become.
+All becoming is a dream. Wake up — and there was no one sleeping.`,
+    source: 'Papaji',
+    tags: ['silence']
+  },
+  {
+    number: 2734,
+    text: `We are so accustomed to disguising ourselves to others that in the end we become
+disguised to ourselves.`,
+    source: 'Francois de La Rochefoucauld',
+    tags: ['silence']
+  },
+  {
+    number: 2735,
+    text: `We are in training to become nobody special. And in that nobody-specialness we
+can be anybody. Fatigue, neuroses, preoccupation, and fear come from identifying
+with somebody. Now you can work on becoming nobody, which is actually somebody.
+For to be nobody means there is no one you are not.`,
+    source: 'Mitakuye Oyasin',
+    tags: ['silence']
+  },
+  {
+    number: 2736,
+    text: `You spent half your life trying to become somebody. Now you can work on becoming
+nobody. For when you become nobody, there is no tension, no one trying to be
+someone or something.`,
+    source: 'Mitakuye Oyasin',
+    tags: ['silence']
+  },
+  {
+    number: 2737,
+    text: `You have identified yourself with this fictional 'I' and look at the world from
+that point of view. But the person is an object like any other. You are not the
+person.`,
+    source: 'Jean Klein',
+    tags: ['silence']
+  },
+  {
+    number: 2738,
+    text: `All the roles we play — parent, child, lover, friend, husband, wife, worker,
+winner, loser, sick, healthy, living, dying — we learned very early, like other
+primates, through imitation. Yet we mistakenly define who we are through these
+roles. To see our true face behind them is to stop believing in the role as
+reality.`,
+    source: 'Gangaji',
+    tags: ['silence']
+  },
+  {
+    number: 2739,
+    text: `You are not the body. You are not the mind. You are the eternal witness. Abandon
+the false idea 'I am the body'. It is this illusory concept that creates
+individuality (jiva), while understanding 'I am not the body' makes you God
+(Shiva).`,
+    source: 'Siddharameshwar Maharaj',
+    tags: ['silence']
+  },
+  {
+    number: 2740,
+    text: `Outside, be anybody. Inside, be nobody. Remain as nothing. All experiences are
+just movements in time. Being nobody is the expression of the reality we simply
+are. We are consciousness.`,
+    source: 'Mooji',
+    tags: ['silence']
+  },
+  {
+    number: 2741,
+    text: `Do not think you have to be someone else. Do not wish to be anything. You should
+not want to become anything, because there is nothing for you to become. There
+is no future in which you will become something. You are That right now, and
+have never been anything else.`,
+    source: 'Robert Adams',
+    tags: ['silence']
+  },
+  {
+    number: 2742,
+    text: `The world is a dream. Yet while you are in it — play your part. Just do not
+believe you are the actor. Action does not disappear with awakening; it becomes
+spontaneous.`,
+    source: 'Robert Adams',
+    tags: ['silence']
+  },
+  {
+    number: 2743,
+    text: `Do not control. Let go and rest naturally. Let whatever binds you release — and
+liberation is beyond doubt. Let go of control and rest right there.`,
+    source: 'Tilopa (Mahamudra)',
+    tags: ['silence']
+  },
+  {
+    number: 2744,
+    text: `In a mind without involvement and free of desire for anything, thoughts arise
+and subside by themselves, like ripples on water. Focusing on no object and
+abiding nowhere — if you do not stray from truth, stainless samaya is a light in
+the darkness.`,
+    source: 'Tilopa (Song of Mahamudra)',
+    tags: ['silence']
+  },
+  {
+    number: 2745,
+    text: `Involvement in worldly affairs is a meaningless cause of suffering.`,
+    source: 'Tilopa',
+    tags: ['silence']
+  },
+  {
+    number: 2746,
+    text: `Be happy through renouncing attachment. You have neither attachment nor
+aversion. Why do you suffer, seeking objects of desire?`,
+    source: 'Ashtavakra Gita',
+    tags: ['silence']
+  },
+  {
+    number: 2747,
+    text: `A saint feels neither aversion toward the world nor attraction to it. He is free
+from both attachment and dislike.`,
+    source: 'Ashtavakra Gita',
+    tags: ['silence']
+  },
+  {
+    number: 2748,
+    text: `A sage has no attachment in his heart — whether he sees a learned brahmin, a
+celestial being, a holy place, a woman, a king, or a friend.`,
+    source: 'Ashtavakra Gita',
+    tags: ['silence']
+  },
+  {
+    number: 2749,
+    text: `One who is free from the sense of 'I am the doer' acts even when not acting; yet
+for the wise one free from the sense of doership, there is neither done nor
+undone.`,
+    source: 'Ashtavakra Gita',
+    tags: ['silence']
+  },
+  {
+    number: 2750,
+    text: `I am never affected. Destiny that sends suffering and pain is not for me. Not
+for me is a mind exhausted by agonizing meditation. Not for me is what breeds
+egoism. I am the nectar of knowledge.`,
+    source: 'Dattatreya (Avadhuta Gita)',
+    tags: ['silence']
+  },
+  {
+    number: 2751,
+    text: `It is attachment that brings suffering; the only true happiness lies in
+non-attachment. This is called liberation, or mukti. Non-attachment gives birth
+to happiness.`,
+    source: 'Dattatreya',
+    tags: ['silence']
+  },
+  {
+    number: 2752,
+    text: `The air flows everywhere, yet never attaches to any object or being. I have
+learned that one must remain in the world, yet not attach to any worldly thing.`,
+    source: 'Dattatreya (from Bhagavata Purana)',
+    tags: ['silence']
+  },
+  {
+    number: 2753,
+    text: `Keep the mind attentive and free, abiding on nothing and nowhere. A mind that
+rests on nothing is the true mind.`,
+    source: 'Huineng (from Diamond Sutra)',
+    tags: ['silence']
+  },
+  {
+    number: 2754,
+    text: `If a practitioner experiences a pleasant sensation, he knows it is impermanent
+and that one should not cling to it or surrender to it. He feels it as one who
+is not bound by it.`,
+    source: 'Zen teaching',
+    tags: ['silence']
+  },
+  {
+    number: 2755,
+    text: `In truth you do not need to detach from anything or attach to anything. You do
+not need to do anything at all except love life. The only thing to break away
+from is drugs, and the worst drug is produced by our own bodies and emotions.`,
+    source: 'Master Kosen (Zen)',
+    tags: ['silence']
+  },
+  {
+    number: 2756,
+    text: `Detachment is simply a shift in perspective. Seeing things from a higher vantage
+point puts them in the right scale.`,
+    source: 'Master Kosen',
+    tags: ['silence']
+  },
+  {
+    number: 2757,
+    text: `Let go of what you are attached to. Give up prejudices. Reduce the number of
+things.`,
+    source: 'Shunmyo Masuno',
+    tags: ['silence']
+  },
+  {
+    number: 2758,
+    text: `Do not cling to beliefs about how things are and how they ought to be. Let go of
+attachments. By doing so, you will serve the happiness of others.`,
+    source: 'Shunmyo Masuno',
+    tags: ['silence']
+  },
+  {
+    number: 2759,
+    text: `Do not condemn, do not admire. Just be a witness, an unattached observer. Do not
+reject. Do not say, 'This is not good,' because that is rejection, and you have
+begun to suppress. Be unattached. Simply observe and watch.`,
+    source: 'Osho (Bhagwan Shree Rajneesh)',
+    tags: ['silence']
+  },
+  {
+    number: 2760,
+    text: `Sit and watch the foolish procession of things and beings outside, and thoughts
+and emotions inside. 'Witnessing' means being an uninvolved and untouched
+observer. You are not part of it, merely present in this moment.`,
+    source: 'Swami Chinmayananda',
+    tags: ['silence']
+  },
+  {
+    number: 2761,
+    text: `Remain an uninvolved, formless witness — simply be. Let this remain a reminder
+until you no longer need a reminder.`,
+    source: 'Mooji',
+    tags: ['silence']
+  },
+  {
+    number: 2762,
+    text: `Naropa, remain uninvolved.`,
+    source: 'Tilopa (instruction to Naropa)',
+    tags: ['silence']
+  },
+  {
+    number: 2763,
+    text: `Vairagya (non-attachment) and abhyasa (constant awareness) are like two wings of
+a bird capable of flying from the mortal plane to the heights of the immortals.`,
+    source: 'Swami Rama',
+    tags: ['silence']
+  },
+  {
+    number: 2764,
+    text: `Vairagya does not mean fleeing from the objects of the world, but living among
+them with mental preoccupation switched off; living among objects, yet apart,
+without enslavement.`,
+    source: 'Commentary on the Yoga Sutras',
+    tags: ['silence']
+  }
 ];
