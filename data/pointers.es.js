@@ -18754,61 +18754,63 @@ para no imponer tu opinión - y experimentarás paz.`,
   },
   {
     number: 2697,
-    text: `La mente no debe detenerse en nada. Si se detiene en una sola cosa, queda
-cautiva de ella.`,
+    text: `La mente no debe detenerse en nada. Si se detiene en una sola cosa,
+queda cautiva de ella.`,
     source: 'Takuan Soho',
     tags: ['silencio']
   },
   {
     number: 2698,
-    text: `No hay ninguna historia que sea tú o que conduzca a ti. Cada historia te aleja
-de ti.`,
+    text: `No hay ninguna historia que sea tú o que conduzca a ti.
+Cada historia te aleja de ti.`,
     source: 'Byron Katie',
     tags: ['silencio']
   },
   {
     number: 2699,
-    text: `Deja de intentar huir. Deja de intentar ser alguien. Deja de intentar conseguir
-algo. Deja de intentar apartar algo de ti. Simplemente quédate quieto.`,
+    text: `Deja de intentar huir. Deja de intentar ser alguien.
+Deja de intentar conseguir algo. Deja de intentar apartar algo de ti.
+Simplemente quédate quieto.`,
     source: 'Gangaji',
     tags: ['silencio']
   },
   {
     number: 2700,
-    text: `La gente pregunta en qué necesita convertirse para ser amorosa. La respuesta es
-en nada. Es un proceso de soltar lo que pensabas que habías llegado a ser y
-permitir que tu verdadera naturaleza salga a la superficie de forma natural.`,
+    text: `La gente pregunta en qué necesita convertirse para ser amorosa.
+La respuesta es en nada.
+Es un proceso de soltar lo que pensabas que habías llegado a ser y permitir que tu
+verdadera naturaleza salga a la superficie de forma natural.`,
     source: 'Stephen Levine',
     tags: ['silencio']
   },
   {
     number: 2701,
-    text: `Sentarse y soltarlo todo, sin permitir que la mente resida en ninguna parte: ni
-en la vista, ni en el sonido, ni en el olfato, ni en el gusto, ni en el tacto,
+    text: `Sentarse y soltarlo todo, sin permitir que la mente resida en ninguna parte:
+ni en la vista, ni en el sonido, ni en el olfato, ni en el gusto, ni en el tacto,
 ni en el pensamiento.`,
     source: 'Sheng Yen',
     tags: ['silencio']
   },
   {
     number: 2702,
-    text: `Nos entrenamos para no ser nadie especial. Y en ese no-ser-nadie-especial
-podemos ser cualquiera. El cansancio, la neurosis, la ansiedad, el miedo, todo
-proviene de identificarse con alguien especial.`,
+    text: `Nos entrenamos para no ser nadie especial.
+Y en ese no-ser-nadie-especial podemos ser cualquiera. El cansancio, la neurosis,
+la ansiedad, el miedo, todo proviene de identificarse con alguien especial.`,
     source: 'Ram Dass',
     tags: ['silencio']
   },
   {
     number: 2703,
-    text: `Desapego perfecto: el espíritu permanece inmóvil ante todo lo que ocurre, ante
-la alegría y el dolor, el honor y la deshonra, como una montaña ante una suave
-brisa.`,
+    text: `Desapego perfecto: el espíritu permanece inmóvil ante todo lo que ocurre,
+ante la alegría y el dolor, el honor y la deshonra,
+como una montaña ante una suave brisa.`,
     source: 'Meister Eckhart',
     tags: ['silencio']
   },
   {
     number: 2704,
-    text: `La mente es indomable e inconstante, es cierto. Pero se doma mediante la
-práctica y la vairagya (desapego).`,
+    text: `La mente es indomable e inconstante, es cierto.
+Pero se doma mediante la práctica y la vairagya (desapego).`,
     source: 'Bhagavad Gita',
     tags: ['silencio']
   },
@@ -18829,58 +18831,59 @@ desear tanto lo visto como lo oído.`,
   {
     number: 2707,
     text: `Solo el desapego es intrépido. Todo lo demás en el mundo está ligado al miedo:
-en el placer, miedo a la enfermedad; en la riqueza, miedo al poder; en la
-belleza, miedo a la vejez; en el cuerpo, miedo a la muerte.`,
+en el placer, miedo a la enfermedad; en la riqueza, miedo al poder; en la belleza,
+miedo a la vejez; en el cuerpo, miedo a la muerte.`,
     source: 'Bhartrihari',
     tags: ['silencio']
   },
   {
     number: 2708,
-    text: `Al pensar en los objetos de los sentidos, el hombre se apega a ellos. Del apego
-nace el deseo, del deseo la ira, de la ira el engaño, del engaño la pérdida de
-la memoria, y de ella la ruina de la razón.`,
+    text: `Al pensar en los objetos de los sentidos, el hombre se apega a ellos.
+Del apego nace el deseo, del deseo la ira, de la ira el engaño,
+del engaño la pérdida de la memoria, y de ella la ruina de la razón.`,
     source: 'Bhagavad Gita',
     tags: ['silencio']
   },
   {
     number: 2709,
-    text: `El deseo nunca se apaga disfrutando de lo deseado. Como el fuego alimentado con
-mantequilla clarificada, solo arde con más fuerza.`,
+    text: `El deseo nunca se apaga disfrutando de lo deseado.
+Como el fuego alimentado con mantequilla clarificada, solo arde con más fuerza.`,
     source: 'Mahabharata',
     tags: ['silencio']
   },
   {
     number: 2710,
-    text: `Ni siquiera una lluvia de oro saciará los deseos. El sabio, sabiendo que los
-placeres son breves y dolorosos, no se deleita ni siquiera en los celestiales.`,
+    text: `Ni siquiera una lluvia de oro saciará los deseos. El sabio,
+sabiendo que los placeres son breves y dolorosos,
+no se deleita ni siquiera en los celestiales.`,
     source: 'Dhammapada',
     tags: ['silencio']
   },
   {
     number: 2711,
-    text: `El deseo es un río cuyas aguas son la sed. Aquellos cuya mente es firme en el
-desapego cruzan a la otra orilla.`,
+    text: `El deseo es un río cuyas aguas son la sed.
+Aquellos cuya mente es firme en el desapego cruzan a la otra orilla.`,
     source: 'Bhartrihari',
     tags: ['silencio']
   },
   {
     number: 2712,
-    text: `Deja el pasado, deja el futuro, deja el medio. Habiendo cruzado a la otra
-orilla, con la mente liberada no volverás al nacimiento ni a la vejez.`,
+    text: `Deja el pasado, deja el futuro, deja el medio. Habiendo cruzado a la otra orilla,
+con la mente liberada no volverás al nacimiento ni a la vejez.`,
     source: 'Dhammapada',
     tags: ['silencio']
   },
   {
     number: 2713,
-    text: `Para quien ha roto la cadena de los nacimientos, incluso el cuerpo es una carga
-innecesaria. Qué decir entonces de otros apegos.`,
+    text: `Para quien ha roto la cadena de los nacimientos,
+incluso el cuerpo es una carga innecesaria. Qué decir entonces de otros apegos.`,
     source: 'Thiruvalluvar',
     tags: ['silencio']
   },
   {
     number: 2714,
-    text: `Quien actúa sin apego, entregando los frutos de la acción, no es manchado por el
-mal, como la hoja de loto no es mojada por el agua.`,
+    text: `Quien actúa sin apego, entregando los frutos de la acción,
+no es manchado por el mal, como la hoja de loto no es mojada por el agua.`,
     source: 'Bhagavad Gita',
     tags: ['silencio']
   },
@@ -18893,8 +18896,8 @@ alcanza la paz.`,
   },
   {
     number: 2716,
-    text: `No intentes convertirte en nadie. No te hagas nadie. No seas un meditador, no
-seas un iluminado. Si te sientas, déjalo estar. Si caminas, déjalo estar.`,
+    text: `No intentes convertirte en nadie. No te hagas nadie. No seas un meditador,
+no seas un iluminado. Si te sientas, déjalo estar. Si caminas, déjalo estar.`,
     source: 'Ajahn Chah',
     tags: ['silencio']
   },
@@ -18907,115 +18910,121 @@ sino ser libre de lo que este puede quitarte.`,
   },
   {
     number: 2718,
-    text: `Si puedes abstenerte de declarar tuyo cada pensamiento, descubrirás que eres la
-conciencia en la que los pensamientos aparecen y desaparecen.`,
+    text: `Si puedes abstenerte de declarar tuyo cada pensamiento,
+descubrirás que eres la conciencia en la que los pensamientos aparecen y
+desaparecen.`,
     source: 'Annamalai Swami',
     tags: ['silencio']
   },
   {
     number: 2719,
-    text: `No te pongas la máscara que te dieron. No te pongas tampoco la máscara que te
-fabricaste. Quédate sin máscara, y eso es lo que eres.`,
+    text: `No te pongas la máscara que te dieron.
+No te pongas tampoco la máscara que te fabricaste. Quédate sin máscara,
+y eso es lo que eres.`,
     source: 'Siddharameshwar Maharaj',
     tags: ['silencio']
   },
   {
     number: 2720,
-    text: `No eres el papel. No eres el actor. No eres el espectador. Cuando caen todos los
-papeles, queda el escenario sin obra. Eso es la paz.`,
+    text: `No eres el papel. No eres el actor. No eres el espectador.
+Cuando caen todos los papeles, queda el escenario sin obra. Eso es la paz.`,
     source: 'Namkhai Norbu',
     tags: ['silencio']
   },
   {
     number: 2721,
-    text: `No te conviertas en santo. No te conviertas en pecador. No te conviertas
-siquiera en alguien que no se convierte. Simplemente observa: todo devenir
-ocurre solo, sin ti.`,
+    text: `No te conviertas en santo. No te conviertas en pecador.
+No te conviertas siquiera en alguien que no se convierte. Simplemente observa:
+todo devenir ocurre solo, sin ti.`,
     source: 'Sailor Bob Adamson',
     tags: ['silencio']
   },
   {
     number: 2722,
-    text: `Cada mañana te levantas y te pones a ti mismo. Como ropa. Quítatela, y quedará
-aquello que nunca se ha puesto nada.`,
+    text: `Cada mañana te levantas y te pones a ti mismo. Como ropa. Quítatela,
+y quedará aquello que nunca se ha puesto nada.`,
     source: 'Douglas Harding',
     tags: ['silencio']
   },
   {
     number: 2723,
-    text: `Un papel es un contrato que firmaste con lo inexistente. Rómpelo. No hace falta
-ser alguien para ser.`,
+    text: `Un papel es un contrato que firmaste con lo inexistente. Rómpelo.
+No hace falta ser alguien para ser.`,
     source: 'Toni Packer',
     tags: ['silencio']
   },
   {
     number: 2724,
-    text: `Llevas fingiendo ser tú mismo desde primera hora de la mañana. Basta. Nunca
-fuiste quien finges ser. Detén el fingimiento y descubrirás lo auténtico.`,
+    text: `Llevas fingiendo ser tú mismo desde primera hora de la mañana. Basta.
+Nunca fuiste quien finges ser. Detén el fingimiento y descubrirás lo auténtico.`,
     source: 'Richard Sylvester',
     tags: ['silencio']
   },
   {
     number: 2725,
-    text: `No lleves la personalidad como una armadura. No protege: encierra. Quítate la
-armadura y verás que no hay nadie a quien atacar.`,
+    text: `No lleves la personalidad como una armadura. No protege: encierra.
+Quítate la armadura y verás que no hay nadie a quien atacar.`,
     source: 'Jean Klein',
     tags: ['silencio']
   },
   {
     number: 2726,
-    text: `No eres alguien. No eres algo. Eres aquello en lo que «alguien» y «algo»
-aparecen y desaparecen. Deja de devenir y permanece como esto.`,
+    text: `No eres alguien. No eres algo.
+Eres aquello en lo que «alguien» y «algo» aparecen y desaparecen.
+Deja de devenir y permanece como esto.`,
     source: 'Franklin Merrell-Wolff',
     tags: ['silencio']
   },
   {
     number: 2727,
-    text: `Cada papel es un muro que construyes a tu alrededor. No construyas muros y el
-espacio resultará ilimitado.`,
+    text: `Cada papel es un muro que construyes a tu alrededor.
+No construyas muros y el espacio resultará ilimitado.`,
     source: 'Nathan Gill',
     tags: ['silencio']
   },
   {
     number: 2728,
-    text: `Mientras te estás convirtiendo en alguien, eres alguien. Cuando dejas de
-convertirte, descubres que nunca fuiste nadie. Eso es la liberación.`,
+    text: `Mientras te estás convirtiendo en alguien, eres alguien.
+Cuando dejas de convertirte, descubres que nunca fuiste nadie.
+Eso es la liberación.`,
     source: 'Karl Renz',
     tags: ['silencio']
   },
   {
     number: 2729,
-    text: `No te pongas el papel del buscador. No te pongas el papel del que encontró. No
-te pongas el papel del que no busca. Quítate todos los papeles y quédate
-desnudo.`,
+    text: `No te pongas el papel del buscador. No te pongas el papel del que encontró.
+No te pongas el papel del que no busca.
+Quítate todos los papeles y quédate desnudo.`,
     source: 'Tony Parsons',
     tags: ['silencio']
   },
   {
     number: 2730,
-    text: `No finjas ser humilde. No finjas ser sabio. No finjas siquiera ser alguien que
-no finge nada. Fingir es la mente. Tú no eres la mente.`,
+    text: `No finjas ser humilde. No finjas ser sabio.
+No finjas siquiera ser alguien que no finge nada. Fingir es la mente.
+Tú no eres la mente.`,
     source: 'Wei Wu Wei',
     tags: ['silencio']
   },
   {
     number: 2731,
-    text: `Llevas toda la vida interpretándote a ti mismo. Deja de actuar. Suelta la
-máscara y descubrirás que debajo no había nadie. Y eso es maravilloso.`,
+    text: `Llevas toda la vida interpretándote a ti mismo. Deja de actuar.
+Suelta la máscara y descubrirás que debajo no había nadie. Y eso es maravilloso.`,
     source: 'Paramahansa Yogananda',
     tags: ['silencio']
   },
   {
     number: 2732,
-    text: `Mientras te estás convirtiendo en alguien, estás limitado por alguien. Deja de
-convertirte y la limitación desaparecerá. Quedará lo ilimitado.`,
+    text: `Mientras te estás convirtiendo en alguien, estás limitado por alguien.
+Deja de convertirte y la limitación desaparecerá. Quedará lo ilimitado.`,
     source: 'Khenpo Gangshar',
     tags: ['silencio']
   },
   {
     number: 2733,
-    text: `No te conviertas en nadie ni en ninguno. No te conviertas siquiera en quien no
-se convierte. Todo devenir es un sueño. Despierta, y no había nadie durmiendo.`,
+    text: `No te conviertas en nadie ni en ninguno.
+No te conviertas siquiera en quien no se convierte. Todo devenir es un sueño.
+Despierta, y no había nadie durmiendo.`,
     source: 'Papaji',
     tags: ['silencio']
   },
@@ -19028,18 +19037,19 @@ fingiendo ante nosotros mismos.`,
   },
   {
     number: 2735,
-    text: `Estamos entrenando para no convertirnos en nadie especial. Y en ese
-no-ser-nadie-especial podemos ser cualquiera. El cansancio, las neurosis, la
-preocupación y el miedo provienen de identificarse con alguien. Ahora puedes
-trabajar en convertirte en nadie, lo que en realidad es alguien. Porque ser
-nadie significa que no hay nadie que no seas.`,
+    text: `Estamos entrenando para no convertirnos en nadie especial.
+Y en ese no-ser-nadie-especial podemos ser cualquiera. El cansancio, las neurosis,
+la preocupación y el miedo provienen de identificarse con alguien.
+Ahora puedes trabajar en convertirte en nadie, lo que en realidad es alguien.
+Porque ser nadie significa que no hay nadie que no seas.`,
     source: 'Mitakuye Oyasin',
     tags: ['silencio']
   },
   {
     number: 2736,
-    text: `Has pasado media vida intentando convertirte en alguien. Ahora puedes trabajar
-en convertirte en nadie. Porque cuando te conviertes en nadie, no hay tensión,
+    text: `Has pasado media vida intentando convertirte en alguien.
+Ahora puedes trabajar en convertirte en nadie.
+Porque cuando te conviertes en nadie, no hay tensión,
 ni nadie intentando ser alguien o algo.`,
     source: 'Mitakuye Oyasin',
     tags: ['silencio']
@@ -19054,61 +19064,64 @@ vista. Pero la persona es un objeto como cualquier otro. Tú no eres la persona.
   {
     number: 2738,
     text: `Todos los papeles que interpretamos —padre, hijo, amante, amigo, esposo, esposa,
-trabajador, ganador, perdedor, enfermo, sano, vivo, moribundo— los aprendimos
-muy pronto, como otros primates, por imitación. Pero definimos erróneamente
-quiénes somos a través de estos papeles. Ver nuestro verdadero rostro detrás de
-ellos significa dejar de creer en el papel como realidad.`,
+trabajador, ganador, perdedor, enfermo, sano, vivo, moribundo—
+los aprendimos muy pronto, como otros primates, por imitación.
+Pero definimos erróneamente quiénes somos a través de estos papeles.
+Ver nuestro verdadero rostro detrás de ellos significa dejar de creer en el papel
+como realidad.`,
     source: 'Gangaji',
     tags: ['silencio']
   },
   {
     number: 2739,
-    text: `No eres el cuerpo. No eres la mente. Eres el testigo eterno. Abandona la falsa
-idea de «yo soy el cuerpo». Es este concepto ilusorio el que crea la
-individualidad (jiva), mientras que comprender «no soy el cuerpo» te hace Dios
-(Shiva).`,
+    text: `No eres el cuerpo. No eres la mente. Eres el testigo eterno.
+Abandona la falsa idea de «yo soy el cuerpo».
+Es este concepto ilusorio el que crea la individualidad (jiva),
+mientras que comprender «no soy el cuerpo» te hace Dios (Shiva).`,
     source: 'Siddharameshwar Maharaj',
     tags: ['silencio']
   },
   {
     number: 2740,
-    text: `Fuera, sé cualquiera. Dentro, no seas nadie. Permanece como nada. Todas las
-experiencias son solo movimientos en el tiempo. No ser nadie es la expresión de
-la realidad que simplemente somos. Somos conciencia.`,
+    text: `Fuera, sé cualquiera. Dentro, no seas nadie. Permanece como nada.
+Todas las experiencias son solo movimientos en el tiempo.
+No ser nadie es la expresión de la realidad que simplemente somos.
+Somos conciencia.`,
     source: 'Mooji',
     tags: ['silencio']
   },
   {
     number: 2741,
-    text: `No pienses que tienes que ser otro. No desees ser nada. No debes querer
-convertirte en nada, porque no hay nada en lo que debas convertirte. No hay
-ningún futuro en el que te conviertas en algo. Tú eres Eso ahora mismo, y nunca
-has sido otra cosa.`,
+    text: `No pienses que tienes que ser otro. No desees ser nada.
+No debes querer convertirte en nada,
+porque no hay nada en lo que debas convertirte.
+No hay ningún futuro en el que te conviertas en algo. Tú eres Eso ahora mismo,
+y nunca has sido otra cosa.`,
     source: 'Robert Adams',
     tags: ['silencio']
   },
   {
     number: 2742,
     text: `El mundo es un sueño. Pero mientras estés en él, interpreta tu papel.
-Simplemente no creas que eres el actor. La acción no desaparece con el
-despertar; se vuelve espontánea.`,
+Simplemente no creas que eres el actor. La acción no desaparece con el despertar;
+se vuelve espontánea.`,
     source: 'Robert Adams',
     tags: ['silencio']
   },
   {
     number: 2743,
-    text: `No controles. Suelta y descansa naturalmente. Deja que aquello que te ata se
-suelte, y la liberación está fuera de duda. Suelta el control y descansa ahí
-mismo.`,
+    text: `No controles. Suelta y descansa naturalmente.
+Deja que aquello que te ata se suelte, y la liberación está fuera de duda.
+Suelta el control y descansa ahí mismo.`,
     source: 'Tilopa (Mahamudra)',
     tags: ['silencio']
   },
   {
     number: 2744,
-    text: `En una mente sin implicación y libre de deseo por nada, los pensamientos surgen
-y se desvanecen solos, como ondas en el agua. Sin enfocarse en ningún objeto y
-sin residir en ninguna parte, si no te desvías de la verdad, la samaya
-inmaculada es una luz en la oscuridad.`,
+    text: `En una mente sin implicación y libre de deseo por nada,
+los pensamientos surgen y se desvanecen solos, como ondas en el agua.
+Sin enfocarse en ningún objeto y sin residir en ninguna parte,
+si no te desvías de la verdad, la samaya inmaculada es una luz en la oscuridad.`,
     source: 'Tilopa (Canto del Mahamudra)',
     tags: ['silencio']
   },
@@ -19120,123 +19133,123 @@ inmaculada es una luz en la oscuridad.`,
   },
   {
     number: 2746,
-    text: `Sé feliz renunciando al apego. No tienes ni apego ni aversión. ¿Por qué sufres
-buscando objetos de deseo?`,
+    text: `Sé feliz renunciando al apego. No tienes ni apego ni aversión.
+¿Por qué sufres buscando objetos de deseo?`,
     source: 'Ashtavakra Gita',
     tags: ['silencio']
   },
   {
     number: 2747,
-    text: `El santo no siente ni aversión hacia el mundo ni atracción por él. Es libre
-tanto del apego como del rechazo.`,
+    text: `El santo no siente ni aversión hacia el mundo ni atracción por él.
+Es libre tanto del apego como del rechazo.`,
     source: 'Ashtavakra Gita',
     tags: ['silencio']
   },
   {
     number: 2748,
-    text: `El sabio no tiene apego en su corazón, ya sea que vea a un brahmán erudito, a un
-ser celestial, a un lugar sagrado, a una mujer, a un rey o a un amigo.`,
+    text: `El sabio no tiene apego en su corazón, ya sea que vea a un brahmán erudito,
+a un ser celestial, a un lugar sagrado, a una mujer, a un rey o a un amigo.`,
     source: 'Ashtavakra Gita',
     tags: ['silencio']
   },
   {
     number: 2749,
     text: `Aquel que está libre del sentimiento de «yo hago» actúa incluso cuando no actúa;
-pero para el sabio libre del sentimiento de autoría, no hay ni hecho ni no
-hecho.`,
+pero para el sabio libre del sentimiento de autoría, no hay ni hecho ni no hecho.`,
     source: 'Ashtavakra Gita',
     tags: ['silencio']
   },
   {
     number: 2750,
-    text: `Nunca soy afectado. El destino que envía sufrimiento y dolor no es para mí. No
-es para mí una mente agotada por una meditación angustiosa. No es para mí lo que
-engendra egoísmo. Soy el néctar del conocimiento.`,
+    text: `Nunca soy afectado. El destino que envía sufrimiento y dolor no es para mí.
+No es para mí una mente agotada por una meditación angustiosa.
+No es para mí lo que engendra egoísmo. Soy el néctar del conocimiento.`,
     source: 'Dattatreya (Avadhuta Gita)',
     tags: ['silencio']
   },
   {
     number: 2751,
-    text: `Es el apego el que trae el sufrimiento; la única felicidad verdadera reside
-únicamente en el desapego. Esto se llama liberación, o mukti. El desapego da
-nacimiento a la felicidad.`,
+    text: `Es el apego el que trae el sufrimiento;
+la única felicidad verdadera reside únicamente en el desapego.
+Esto se llama liberación, o mukti. El desapego da nacimiento a la felicidad.`,
     source: 'Dattatreya',
     tags: ['silencio']
   },
   {
     number: 2752,
-    text: `El aire fluye por todas partes, pero nunca se apega a ningún objeto ni ser. He
-aprendido que hay que permanecer en el mundo, pero sin apegarse a ninguna cosa
-mundana.`,
+    text: `El aire fluye por todas partes, pero nunca se apega a ningún objeto ni ser.
+He aprendido que hay que permanecer en el mundo,
+pero sin apegarse a ninguna cosa mundana.`,
     source: 'Dattatreya (del Bhagavata Purana)',
     tags: ['silencio']
   },
   {
     number: 2753,
-    text: `Mantén la mente atenta y libre, sin residir en nada ni en ninguna parte. Una
-mente que no reposa en nada es la mente verdadera.`,
+    text: `Mantén la mente atenta y libre, sin residir en nada ni en ninguna parte.
+Una mente que no reposa en nada es la mente verdadera.`,
     source: 'Huineng (del Sutra del Diamante)',
     tags: ['silencio']
   },
   {
     number: 2754,
-    text: `Si el practicante experimenta una sensación agradable, sabe que es impermanente
-y que no debe apegarse a ella ni rendirse a ella. La siente como alguien que no
-está atado por ella.`,
+    text: `Si el practicante experimenta una sensación agradable,
+sabe que es impermanente y que no debe apegarse a ella ni rendirse a ella.
+La siente como alguien que no está atado por ella.`,
     source: 'Enseñanza zen',
     tags: ['silencio']
   },
   {
     number: 2755,
-    text: `En la verdad no necesitas desapegarte de nada ni apegarte a nada. No necesitas
-hacer nada en absoluto salvo amar la vida. Lo único de lo que hay que
-desprenderse son las drogas, y la peor droga es producida por nuestros propios
-cuerpos y emociones.`,
+    text: `En la verdad no necesitas desapegarte de nada ni apegarte a nada.
+No necesitas hacer nada en absoluto salvo amar la vida.
+Lo único de lo que hay que desprenderse son las drogas,
+y la peor droga es producida por nuestros propios cuerpos y emociones.`,
     source: 'Maestro Kosen (zen)',
     tags: ['silencio']
   },
   {
     number: 2756,
-    text: `El desapego es simplemente un cambio de perspectiva. Ver las cosas desde un
-punto de vista más elevado las pone en la escala adecuada.`,
+    text: `El desapego es simplemente un cambio de perspectiva.
+Ver las cosas desde un punto de vista más elevado las pone en la escala adecuada.`,
     source: 'Maestro Kosen',
     tags: ['silencio']
   },
   {
     number: 2757,
-    text: `Deshazte de aquello a lo que estás apegado. Abandona los prejuicios. Reduce la
-cantidad de cosas.`,
+    text: `Deshazte de aquello a lo que estás apegado. Abandona los prejuicios.
+Reduce la cantidad de cosas.`,
     source: 'Shunmyo Masuno',
     tags: ['silencio']
   },
   {
     number: 2758,
-    text: `No te aferres a creencias sobre cómo son las cosas y cómo deberían ser. Suelta
-los apegos. Al hacerlo, servirás a la felicidad de los demás.`,
+    text: `No te aferres a creencias sobre cómo son las cosas y cómo deberían ser.
+Suelta los apegos. Al hacerlo, servirás a la felicidad de los demás.`,
     source: 'Shunmyo Masuno',
     tags: ['silencio']
   },
   {
     number: 2759,
-    text: `No condenes, no admires. Solo sé un testigo, un observador desapegado. No
-rechaces. No digas: «Esto no está bien», porque eso es rechazo y has empezado a
-reprimir. Sé desapegado. Simplemente observa y mira.`,
+    text: `No condenes, no admires. Solo sé un testigo, un observador desapegado.
+No rechaces. No digas: «Esto no está bien»,
+porque eso es rechazo y has empezado a reprimir. Sé desapegado.
+Simplemente observa y mira.`,
     source: 'Osho (Bhagwan Shree Rajneesh)',
     tags: ['silencio']
   },
   {
     number: 2760,
-    text: `Siéntate y observa la necia procesión de cosas y seres afuera, y los
-pensamientos y emociones adentro. «Ser testigo» significa ser un observador no
-involucrado e intacto. No eres parte de esto, solo estás presente en este
-momento.`,
+    text: `Siéntate y observa la necia procesión de cosas y seres afuera,
+y los pensamientos y emociones adentro.
+«Ser testigo» significa ser un observador no involucrado e intacto.
+No eres parte de esto, solo estás presente en este momento.`,
     source: 'Swami Chinmayananda',
     tags: ['silencio']
   },
   {
     number: 2761,
-    text: `Permanece como un testigo no involucrado y sin forma: simplemente sé. Que esto
-siga siendo un recordatorio hasta que ya no necesites recordatorio.`,
+    text: `Permanece como un testigo no involucrado y sin forma: simplemente sé.
+Que esto siga siendo un recordatorio hasta que ya no necesites recordatorio.`,
     source: 'Mooji',
     tags: ['silencio']
   },
@@ -19255,9 +19268,9 @@ pájaro capaz de volar desde el plano mortal hasta las alturas de los inmortales
   },
   {
     number: 2764,
-    text: `Vairagya no significa huir de los objetos del mundo, sino vivir entre ellos con
-la preocupación mental desconectada; vivir entre los objetos, pero aparte, sin
-esclavitud.`,
+    text: `Vairagya no significa huir de los objetos del mundo,
+sino vivir entre ellos con la preocupación mental desconectada;
+vivir entre los objetos, pero aparte, sin esclavitud.`,
     source: 'Comentario a los Yoga Sutras',
     tags: ['silencio']
   }
