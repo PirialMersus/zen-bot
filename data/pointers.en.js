@@ -19703,5 +19703,19 @@ it came, it is in the body, it will pass.
 Practice continues in this too.`,
     source: null,
     tags: ['silence']
+  },
+  {
+    number: 2827,
+    text: `The mind constantly offers you to become someone:
+a sage, a practitioner, a free one.
+Refuse all offers at once.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2828,
+    text: `He who has conquered himself is stronger than he who has conquered thousands.`,
+    source: 'Buddhist saying',
+    tags: ['silence']
   }
 ];

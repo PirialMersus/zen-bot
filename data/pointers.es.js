@@ -19706,5 +19706,19 @@ llegaron, están en el cuerpo, pasarán.
 La práctica continúa también en esto.`,
     source: null,
     tags: ['silencio']
+  },
+  {
+    number: 2827,
+    text: `La mente te propone constantemente convertirte en alguien:
+un sabio, un practicante, alguien libre.
+Rechaza todas las ofertas de una vez.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2828,
+    text: `Aquel que se ha vencido a sí mismo es más fuerte que aquel que ha vencido a miles.`,
+    source: 'Dicho budista',
+    tags: ['silencio']
   }
 ];
