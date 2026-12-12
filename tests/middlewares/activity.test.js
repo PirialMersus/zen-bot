@@ -54,6 +54,32 @@ describe('Middleware активности и уведомление о ново�
     expect(createdDatabaseUser.username).toBe('ivan_zen');
   });
 
+  it('должен учитывать нового пользователя в статистике по языкам в уведомлении администратору', async () => {
+    await User.create({
+      telegramId: 10000001,
+      firstName: 'Существующий',
+      language: 'ru'
+    });
+
+    const newTelegramUserId = 10000002;
+    const mockContext = createMockContext({
+      userId: newTelegramUserId,
+      from: {
+        id: newTelegramUserId,
+        first_name: 'Новый',
+        language_code: 'ru'
+      }
+    });
+
+    const nextMiddlewareFunction = vi.fn().mockResolvedValue();
+
+    await activityMiddleware(mockContext, nextMiddlewareFunction);
+
+    expect(mockContext.telegram.sendMessage).toHaveBeenCalledTimes(1);
+    const [, sentNotificationText] = mockContext.telegram.sendMessage.mock.calls[0];
+    expect(sentNotificationText).toContain('Русский: <b>2</b>');
+  });
+
   it('не должен отправлять уведомление администратору, если пользователь уже существует в базе', async () => {
     const existingTelegramUserId = 11223344;
     await User.create({

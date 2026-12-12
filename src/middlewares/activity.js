@@ -158,9 +158,6 @@ export const activityMiddleware = async (ctx, next) => {
   }
 
   const isBrandNewUser = !existingUserRecord;
-  if (isBrandNewUser) {
-    await notifyAdministratorAboutNewUser(ctx, numericTelegramId);
-  }
 
   const telegramLanguageCode = ctx.from?.language_code || ctx.callbackQuery?.from?.language_code;
   const initialLanguageForNewUser = detectUserLanguage(telegramLanguageCode);
@@ -208,6 +205,10 @@ export const activityMiddleware = async (ctx, next) => {
         language: effectiveLanguage
       }
     });
+
+    if (isBrandNewUser) {
+      await notifyAdministratorAboutNewUser(ctx, numericTelegramId);
+    }
   } else if (!cachedEntry) {
     if (userCache.size >= MAX_USER_CACHE_CAPACITY) {
       pruneExpiredUserCacheEntries(currentTimeMs);
