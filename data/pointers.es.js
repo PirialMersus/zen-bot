@@ -19655,5 +19655,56 @@ sino dejar de arrastrar la carga innecesaria de ideas sobre ti mismo.`,
 Toda la distancia transcurre aquí mismo, entre la inhalación y el siguiente pensamiento.`,
     source: null,
     tags: ['silencio']
+  },
+  {
+    number: 2820,
+    text: `No hay nada que no se vuelva fácil con el hábito.
+Acostumbrándome a las pequeñas dificultades, aprenderé a soportar también las grandes.`,
+    source: 'Shantideva',
+    tags: ['silencio']
+  },
+  {
+    number: 2821,
+    text: `No abandones la práctica del recuerdo porque estés distraído en ella.
+El olvido sin práctica es peor que el olvido dentro de ella.`,
+    source: 'Ibn Ata Allah',
+    tags: ['silencio']
+  },
+  {
+    number: 2822,
+    text: `Practica, y todo llegará.`,
+    source: 'Pattabhi Jois',
+    tags: ['silencio']
+  },
+  {
+    number: 2823,
+    text: `Un asunto suele derrumbarse en el umbral de su culminación.
+Sé tan atento al final como al principio, y no habrá fracaso.`,
+    source: 'Lao-Tse',
+    tags: ['silencio']
+  },
+  {
+    number: 2824,
+    text: `«Todo saldrá bien».
+¿Y qué exactamente debe salir bien, y para quién?
+No esperes respuesta. Sigue practicando.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2825,
+    text: `En los asuntos, la perseverancia es presión por un resultado.
+En la práctica, es volver para dejar de presionar.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2826,
+    text: `Las ganas de dejarlo también son una experiencia.
+Míralas como el clima:
+llegaron, están en el cuerpo, pasarán.
+La práctica continúa también en esto.`,
+    source: null,
+    tags: ['silencio']
   }
 ];

@@ -19652,5 +19652,56 @@ who exactly cannot, and what valuable thing is being taken from them right now?`
 The whole distance runs right here, between this breath and the next thought.`,
     source: null,
     tags: ['silence']
+  },
+  {
+    number: 2820,
+    text: `There is nothing that does not become easy through habit.
+Growing accustomed to small difficulties, I will learn to bear great ones too.`,
+    source: 'Shantideva',
+    tags: ['silence']
+  },
+  {
+    number: 2821,
+    text: `Do not abandon the practice of remembrance because you are distracted in it.
+Forgetfulness without practice is worse than forgetfulness within it.`,
+    source: 'Ibn Ata Allah',
+    tags: ['silence']
+  },
+  {
+    number: 2822,
+    text: `Practice, and all is coming.`,
+    source: 'Pattabhi Jois',
+    tags: ['silence']
+  },
+  {
+    number: 2823,
+    text: `An undertaking often collapses on the threshold of completion.
+Be as attentive at the end as at the beginning, and there will be no failure.`,
+    source: 'Lao Tzu',
+    tags: ['silence']
+  },
+  {
+    number: 2824,
+    text: `"Everything will work out."
+And what exactly is supposed to work out — and for whom?
+Do not wait for an answer. Keep practicing.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2825,
+    text: `In worldly affairs, persistence is pressure for a result.
+In practice, it is returning in order to stop pressuring.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2826,
+    text: `The urge to quit is also an experience.
+Look at it like the weather:
+it came, it is in the body, it will pass.
+Practice continues in this too.`,
+    source: null,
+    tags: ['silence']
   }
 ];
