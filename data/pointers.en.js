@@ -19327,5 +19327,330 @@ When you have become knowledge, you are a teacher.
 Yet when you have ceased to be either — you have arrived.`,
     source: 'Abu Hamza Baghdadi',
     tags: ['silence']
+  },
+  {
+    number: 2775,
+    text: `Choose one object — breath, sound, or a sensation in the body.
+Stay with it. Every time attention wanders, bring it back.
+Do not get irritated. Returning is the training.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2776,
+    text: `Do not wait until you discover you have been lost in thought for ten minutes.
+Learn to notice the very beginning of distraction.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2777,
+    text: `Today, try performing one ordinary action without switching to other tasks.
+If you are washing a cup — just wash the cup.
+Feel the movement of your hands, the water, and the contact of objects.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2778,
+    text: `Do not measure the strength of attention by the absence of distractions.
+Measure it by the ability to quickly recognize distraction and return.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2779,
+    text: `Look at the person in front of you without the habitual image you have created of them.
+Try to see them anew.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2780,
+    text: `Check whether your spiritual non-involvement has turned into a way of ignoring someone else's pain.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2781,
+    text: `What will change in your relationships with people if you no longer need to constantly prove yourself right?`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2782,
+    text: `When you are about to do something, notice the moment intention arises.
+Did it appear before you started thinking it over, or already after?`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2783,
+    text: `Before answering someone, take a short pause.
+Notice how the answer is formed. Do not rush to utter the first thing that arises.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2784,
+    text: `Practice does not end when you open your eyes.
+Look at how it manifests in your actions.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2785,
+    text: `Non-doing does not mean inaction.
+If it is necessary to call, apologize, help, or make a decision — do it.
+Do not turn spiritual understanding into an excuse for inaction.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2786,
+    text: `Do not look for a separate time when you will finally start living mindfully.
+Explore how you are already living.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2787,
+    text: `If you are tired, notice the tiredness.
+There is no need to turn even rest into another spiritual task.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2788,
+    text: `Do not confuse intensity with depth.
+Sometimes the sharpest observation happens when you are trying to do almost nothing.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2789,
+    text: `Not every tension needs to be overcome.
+Sometimes it is enough to see that you are trying to get too much out of practice.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2790,
+    text: `Do not wait for inspiration. Step onto the training floor.
+Even if today your only victory is that you showed up.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2791,
+    text: `Every noticed distraction is a repetition. Every return is another set.
+Do not skip training.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2792,
+    text: `Do not try to break a depth record. First, master the proper technique.
+Quality matters more than duration.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2793,
+    text: `After a slip, there is no need to make up for lost time.
+Restore your stance and begin the next round.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2794,
+    text: `Mastery is not born in moments of inspiration.
+It is born on ordinary days, when you once again do what you have already done a thousand times before.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2795,
+    text: `Do not compare your training today with someone else's result.
+Compare the quality of your attention with what it was yesterday.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2796,
+    text: `Do not train the ability never to get distracted.
+Train the ability to return faster.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2797,
+    text: `Do not confuse the amount of effort with the quality of training.
+You can spend an hour fighting yourself and not make a single accurate move.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2798,
+    text: `Not every training session has to end in victory.
+But each one can end with an understanding of what to work on next.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2799,
+    text: `A strong practitioner is not one who never falls.
+It is one who has stopped wasting energy explaining why they fell.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2800,
+    text: `Do not try to get rid of fear. Find what exactly you currently consider a threat.
+Separate the bare fact of what is happening from the scenario the mind has already built.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2801,
+    text: `Before responding, notice the impulse to attack.
+What exactly demands an immediate response? And who inside you wants to win so badly?`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2802,
+    text: `Look at what exactly you are trying to protect by replaying this situation again.
+The event itself has already happened. What continues to happen now?`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2803,
+    text: `Are you upset by what happened, or by reality not matching your expectations?
+Do not mix these two things.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2804,
+    text: `Notice how the mind tries to live through an event that has not happened yet.
+What is actually happening right now?`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2805,
+    text: `The sharpest moment for an honest look into emptiness is when the mind whispers:
+"now is not the time, let's sort out our affairs first."
+The leap happens not in silence, but in the middle of the rush.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2806,
+    text: `You can speak brilliantly about non-duality for years while remaining in the same dream.
+What decides is not sharpness of mind,
+but the stubborn willingness to return again and again to the direct fact without self-deception.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2807,
+    text: `The fear of stepping into the unknown does not belong to you —
+it belongs to the character who is afraid of losing its familiar scenery and roles.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2808,
+    text: `While you wait for courage to see that there is no "doer",
+you are just marking time in the old script.
+Take a step — and see who actually stepped.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2809,
+    text: `No "diploma" of erudition can replace a single honest moment,
+when you do not believe the mind's latest commentary.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2810,
+    text: `Persistence in practice is not clenched teeth and forcing yourself,
+but an unwillingness to buy another ticket to an endless showing of inner drama.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2811,
+    text: `The mind loves postponing what matters until "later",
+when things become calmer, freer, and clearer.
+It will not calm down on its own — remove the unnecessary noise first.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2812,
+    text: `If it is scary to let go of control, it means you are holding onto a rope,
+tied to smoke.
+Open your fingers — there is no one to fall.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2813,
+    text: `The genius of the mind is in inventing a thousand reasons,
+why today you could not look directly.
+Ordinary stubbornness looks in spite of those reasons.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2814,
+    text: `Every return from automatism is not a defeat for having "got stuck again",
+but a living point of support.
+What matters is not how many times you got distracted, but that you noticed.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2815,
+    text: `Do not wait for inspiration to check who is looking right now.
+Inspiration is weather, and the check works in any weather.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2816,
+    text: `Most of "spiritual seeking" is
+cautiously pacing at the edge of the cliff with the air of an explorer.
+Stop studying the edge and look down.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2817,
+    text: `True single-mindedness in this matter is strange:
+the goal is not to acquire something,
+but to stop dragging the extra baggage of ideas about yourself.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2818,
+    text: `When the mind says "I cannot do it right away", ask:
+who exactly cannot, and what valuable thing is being taken from them right now?`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2819,
+    text: `You do not need to wait for a great turning point in life to be honest in this second.
+The whole distance runs right here, between this breath and the next thought.`,
+    source: null,
+    tags: ['silence']
   }
 ];

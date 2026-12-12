@@ -19330,5 +19330,330 @@ Cuando te has convertido en conocimiento, eres un maestro.
 Pero cuando dejas de ser lo uno y lo otro, has llegado.`,
     source: 'Abu Hamza Baghdadi',
     tags: ['silencio']
+  },
+  {
+    number: 2775,
+    text: `Elige un objeto: la respiración, un sonido o una sensación en el cuerpo.
+Quédate con él. Cada vez que la atención se vaya, tráela de vuelta.
+No te irrites. Volver es precisamente el entrenamiento.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2776,
+    text: `No esperes a descubrir que llevas diez minutos perdido en pensamientos.
+Aprende a notar el comienzo mismo de la distracción.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2777,
+    text: `Hoy intenta realizar una acción ordinaria sin cambiar a otras tareas.
+Si estás lavando una taza, solo lava la taza.
+Siente el movimiento de las manos, el agua y el contacto de los objetos.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2778,
+    text: `No midas la fuerza de la atención por la ausencia de distracciones.
+Mídela por la capacidad de reconocer rápido la distracción y volver.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2779,
+    text: `Mira a la persona frente a ti sin la imagen habitual que creaste de ella.
+Intenta verla de nuevo.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2780,
+    text: `Comprueba si tu no-implicación espiritual no se ha convertido en una forma de no notar el dolor ajeno.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2781,
+    text: `¿Qué cambiaría en tus relaciones con las personas si dejaras de necesitar demostrar constantemente que tienes razón?`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2782,
+    text: `Cuando vayas a hacer algo, nota el momento en que surge la intención.
+¿Apareció antes de que empezaras a pensarlo, o ya después?`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2783,
+    text: `Antes de responder a alguien, haz una pequeña pausa.
+Nota cómo se forma la respuesta. No te apresures a decir lo primero que surgió.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2784,
+    text: `La práctica no termina cuando abres los ojos.
+Mira cómo se manifiesta en tus actos.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2785,
+    text: `El no-hacer no significa inacción.
+Si es necesario llamar, disculparse, ayudar o tomar una decisión, hazlo.
+No conviertas la comprensión espiritual en una excusa para la inacción.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2786,
+    text: `No busques un momento aparte en el que por fin empieces a vivir conscientemente.
+Investiga cómo ya estás viviendo.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2787,
+    text: `Si estás cansado, nota el cansancio.
+No hace falta convertir incluso el descanso en otra tarea espiritual.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2788,
+    text: `No confundas intensidad con profundidad.
+A veces la observación más precisa ocurre cuando prácticamente no intentas hacer nada.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2789,
+    text: `No toda tensión debe ser superada.
+A veces basta con ver que estás intentando obtener demasiado de la práctica.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2790,
+    text: `No esperes inspiración. Sal a entrenar.
+Aunque hoy tu única victoria sea haber venido.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2791,
+    text: `Cada distracción notada es una repetición. Cada regreso es otra serie.
+No te saltes el entrenamiento.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2792,
+    text: `No intentes batir un récord de profundidad. Primero domina la técnica correcta.
+La calidad importa más que la duración.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2793,
+    text: `Después de un tropiezo no hace falta recuperar el tiempo perdido.
+Recupera la postura y comienza el siguiente asalto.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2794,
+    text: `La maestría no nace en momentos de inspiración.
+Nace en los días ordinarios, cuando vuelves a hacer lo que ya hiciste mil veces antes.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2795,
+    text: `No compares tu entrenamiento de hoy con el resultado de otro.
+Compara la calidad de tu atención con la que tenía ayer.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2796,
+    text: `No entrenes la capacidad de no distraerte nunca.
+Entrena la capacidad de volver más rápido.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2797,
+    text: `No confundas la cantidad de esfuerzo con la calidad del entrenamiento.
+Puedes pasar una hora luchando contigo mismo y no hacer ni un solo movimiento preciso.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2798,
+    text: `No todo entrenamiento debe terminar en victoria.
+Pero cada uno puede terminar sabiendo en qué trabajar después.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2799,
+    text: `Un practicante fuerte no es quien nunca cae.
+Es quien dejó de gastar fuerzas en explicar por qué cayó.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2800,
+    text: `No intentes librarte del miedo. Encuentra qué consideras exactamente una amenaza ahora.
+Separa el hecho mismo de lo que ocurre del guion que la mente ya construyó.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2801,
+    text: `Antes de responder, nota el impulso de atacar.
+¿Qué exige exactamente una respuesta inmediata? ¿Y quién dentro de ti quiere ganar tanto?`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2802,
+    text: `Mira qué intentas proteger exactamente al repetir esta situación otra vez.
+El hecho en sí ya ocurrió. ¿Qué sigue ocurriendo ahora?`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2803,
+    text: `¿Estás molesto por lo que pasó o porque la realidad no coincidió con tus expectativas?
+No mezcles estas dos cosas.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2804,
+    text: `Nota cómo la mente intenta vivir un evento que aún no ha ocurrido.
+¿Qué está pasando en realidad ahora mismo?`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2805,
+    text: `El momento más exacto para mirar con honestidad al vacío es aquel,
+en que la mente susurra: «ahora no es el momento, primero resolvamos los asuntos».
+El salto no ocurre en el silencio, sino en medio del ajetreo.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2806,
+    text: `Se puede discurrir con talento sobre la no-dualidad durante años, permaneciendo en el mismo sueño.
+No decide la agudeza de la mente,
+sino la terca disposición a volver una y otra vez al hecho directo sin autoengaño.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2807,
+    text: `El miedo a dar un paso hacia lo desconocido no te pertenece a ti:
+pertenece al personaje, que teme perder sus decorados y papeles habituales.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2808,
+    text: `Mientras esperas valentía para ver que no hay «hacedor»,
+solo estás marcando el paso en el viejo guion.
+Da un paso, y mira quién dio el paso en realidad.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2809,
+    text: `Ningún «diploma» de erudición reemplazará un solo instante honesto,
+en el que no crees en el enésimo comentario de la mente.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2810,
+    text: `La perseverancia en la práctica no es apretar los dientes ni forzarse,
+sino no querer volver a comprar entrada para una función interminable de drama interior.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2811,
+    text: `A la mente le encanta posponer lo esencial para «después»,
+cuando todo esté más tranquilo, libre y claro.
+No se calmará solo: quita primero el ruido innecesario.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2812,
+    text: `Si da miedo soltar el control, significa que te agarras a una cuerda,
+atada al humo.
+Abre los dedos: no hay nadie que pueda caer.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2813,
+    text: `La genialidad de la mente está en inventar mil razones,
+por las que hoy no fue posible mirar de frente.
+La terquedad común mira a pesar de esas razones.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2814,
+    text: `Cada regreso del automatismo no es una derrota por haberte «quedado pegado otra vez»,
+sino un punto de apoyo vivo.
+No importa cuántas veces te distrajiste, sino que lo notaste.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2815,
+    text: `No esperes inspiración para comprobar quién está mirando ahora mismo.
+La inspiración es el clima, y la comprobación funciona con cualquier clima.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2816,
+    text: `La mayor parte de la «búsqueda espiritual» es
+caminar con cautela al borde del abismo con aire de explorador.
+Deja de estudiar el borde y mira hacia abajo.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2817,
+    text: `La verdadera determinación en esto es extraña:
+la meta no es conseguir algo,
+sino dejar de arrastrar la carga innecesaria de ideas sobre ti mismo.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2818,
+    text: `Cuando la mente dice «no puedo así de golpe», pregunta:
+¿quién exactamente no puede y qué cosa valiosa le están quitando ahora mismo?`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2819,
+    text: `No hace falta esperar un gran giro en la vida para ser honesto en este segundo.
+Toda la distancia transcurre aquí mismo, entre la inhalación y el siguiente pensamiento.`,
+    source: null,
+    tags: ['silencio']
   }
 ];
