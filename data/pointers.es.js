@@ -19720,5 +19720,157 @@ Rechaza todas las ofertas de una vez.`,
     text: `Aquel que se ha vencido a sí mismo es más fuerte que aquel que ha vencido a miles.`,
     source: 'Dicho budista',
     tags: ['silencio']
+  },
+  {
+    number: 2829,
+    text: `Por supuesto, tienes derecho a sufrir, pero como practicante no tienes derecho a no practicar.`,
+    source: 'Thich Nhat Hanh',
+    tags: ['silencio']
+  },
+  {
+    number: 2830,
+    text: `Cuando todo se tambalea y nada funciona, podemos comprender: estamos al borde de algo.
+Es un lugar muy vulnerable y tierno, y esa ternura puede ir en cualquier dirección.
+Puedes cerrarte y amargarte, o puedes quedarte con esa pulsación tierna.`,
+    source: 'Pema Chodron',
+    tags: ['silencio']
+  },
+  {
+    number: 2831,
+    text: `Si continúas esta práctica sencilla cada día, obtendrás un cierto poder maravilloso.
+Antes de obtenerlo, es algo maravilloso; pero al obtenerlo, comprenderás que no es nada especial.`,
+    source: 'Shunryu Suzuki',
+    tags: ['silencio']
+  },
+  {
+    number: 2832,
+    text: `Si practicas día y noche en la estrategia de la escuela Ichi-ryu, tu espíritu se ensanchará naturalmente.`,
+    source: 'Miyamoto Musashi',
+    tags: ['silencio']
+  },
+  {
+    number: 2833,
+    text: `Son las dificultades las que muestran quiénes somos.
+Cuando una dificultad cae sobre ti, recuerda: Dios, como un entrenador de luchadores, te ha enfrentado a un rival duro — para que puedas convertirte en un vencedor olímpico; y eso no se logra sin sudor.`,
+    source: 'Epicteto',
+    tags: ['silencio']
+  },
+  {
+    number: 2834,
+    text: `No importa lo que soportas. Importa cómo lo soportas.`,
+    source: 'Séneca',
+    tags: ['silencio']
+  },
+  {
+    number: 2835,
+    text: `Cuando ya no podemos cambiar una situación — piensa en una enfermedad incurable, como un cáncer inoperable — se nos desafía a cambiarnos a nosotros mismos.`,
+    source: 'Viktor Frankl',
+    tags: ['silencio']
+  },
+  {
+    number: 2836,
+    text: `Lo intentaste.
+Fracasaste.
+No importa.
+Inténtalo de nuevo.
+Fracasa de nuevo.
+Fracasa mejor.`,
+    source: 'Samuel Beckett',
+    tags: ['silencio']
+  },
+  {
+    number: 2837,
+    text: `Puedes sufrir muchas derrotas, pero no debes ser derrotado.
+De hecho, es precisamente ese encuentro el que puede crear en ti la vitalidad y la fuerza para soportarlo.`,
+    source: 'Maya Angelou',
+    tags: ['silencio']
+  },
+  {
+    number: 2838,
+    text: `Aunque el mundo está lleno de sufrimiento, también está lleno de su superación.`,
+    source: 'Helen Keller',
+    tags: ['silencio']
+  },
+  {
+    number: 2839,
+    text: `No te dictes sentencia de «lo dejo para siempre» en un día en que estás exprimido.
+Una mente cansada es un mal juez: juzga desde el dolor, no desde la verdad.
+Aplaza el veredicto un día, siéntate hoy sin heroísmos — y solo entonces decide qué dejas.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2840,
+    text: `Siéntate no en lugar del dolor, sino junto a él — como un vecino al que no invitaste, pero tampoco expulsas.
+Nómbralo: duelo, vergüenza, ira, miedo.
+El dolor con nombre tiene menos poder para mandarte desde atrás.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2841,
+    text: `¿Estás enfermo? La práctica no se cancela: cambia de forma.
+No puedes sentarte: acuéstate y sigue la respiración.
+Duele: escucha el dolor sin luchar contra él.
+No rendirse no significa fingir que el cuerpo no existe.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2842,
+    text: `Un mal día aún no es una mala vida, y una mala hora no eres tú.
+No conviertas el estado de hoy en un diagnóstico de por vida.
+Atravesar una hora sin firmar tu biografía entera: para eso sirve la práctica.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2843,
+    text: `El pensamiento «déjalo todo» en un mal día no es un consejo sabio, sino un síntoma de cansancio.
+No discutas con él ni le obedezcas.
+Nótalo: «Ah, ahí estás».
+Y siéntate.
+Los síntomas no tienen por qué dirigir tu práctica.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2844,
+    text: `¿Te equivocaste en las notas? No detengas el concierto.
+Una mala sesión es una nota falsa, no el fin de la música.
+Toca la pieza hasta el final, aunque sea torcido: la práctica continúa después de un error, no solo desde una toma perfecta.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2845,
+    text: `Después de una mala sesión, no te pongas nota: agradécete por no haberte ido.
+La práctica se sostiene no en los días perfectos, sino en estos «gracias por quedarte» — en los días malos.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2846,
+    text: `¿Te desahogaste con tus seres cercanos? No esperes al lunes ni te impongas un plazo ejemplar de penitencia.
+Pide perdón de verdad y luego siéntate a practicar, con esta culpa al lado, no después de su «corrección».
+Volver empieza por reparar, no por castigar.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2847,
+    text: `En el duelo, la práctica no es consuelo ni un intento de «trabajarlo todo».
+Siéntate y deja que las lágrimas fluyan, notando la respiración entre sollozos.
+Llorar con conciencia tampoco es rendirse.`,
+    source: null,
+    tags: ['silencio']
+  },
+  {
+    number: 2848,
+    text: `¿No sabes meditar bonito en un mal día? Medita con gracia.
+Ríete de ti, del cojín, del plan «hoy sí que me ilumino».
+Quien practica riéndose no se ha rendido: se quedó, solo que sin pose.`,
+    source: null,
+    tags: ['silencio']
   }
 ];

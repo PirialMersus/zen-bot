@@ -19717,5 +19717,158 @@ Refuse all offers at once.`,
     text: `He who has conquered himself is stronger than he who has conquered thousands.`,
     source: 'Buddhist saying',
     tags: ['silence']
+  },
+  {
+    number: 2829,
+    text: `Of course, you have the right to suffer, but as a practitioner you do not have the right not to practice.`,
+    source: 'Thich Nhat Hanh',
+    tags: ['silence']
+  },
+  {
+    number: 2830,
+    text: `When everything is shaky and nothing is working, we may realize: we are on the verge of something.
+It is a very vulnerable and tender place, and that tenderness can go either way.
+We can shut down and grow resentful, or we can stay with that throbbing tenderness.`,
+    source: 'Pema Chodron',
+    tags: ['silence']
+  },
+  {
+    number: 2831,
+    text: `If you continue this simple practice every day, you will obtain a certain wonderful power.
+Before you obtain it, it is something wonderful; but once you obtain it, you will see that it is nothing special.`,
+    source: 'Shunryu Suzuki',
+    tags: ['silence']
+  },
+  {
+    number: 2832,
+    text: `If you train day and night in the strategy of the Ichi-ryu school, your spirit will naturally broaden.`,
+    source: 'Miyamoto Musashi',
+    tags: ['silence']
+  },
+  {
+    number: 2833,
+    text: `It is difficulties that show who we are.
+When a difficulty falls upon you, remember: God, like a trainer of wrestlers, has matched you with a tough opponent — so that you may become an Olympic victor; and that cannot be done without sweat.`,
+    source: 'Epictetus',
+    tags: ['silence']
+  },
+  {
+    number: 2834,
+    text: `It does not matter what you bear.
+What matters is how you bear it.`,
+    source: 'Seneca',
+    tags: ['silence']
+  },
+  {
+    number: 2835,
+    text: `When we can no longer change a situation — think of an incurable disease, such as inoperable cancer — we are challenged to change ourselves.`,
+    source: 'Viktor Frankl',
+    tags: ['silence']
+  },
+  {
+    number: 2836,
+    text: `Ever tried.
+Ever failed.
+No matter.
+Try again.
+Fail again.
+Fail better.`,
+    source: 'Samuel Beckett',
+    tags: ['silence']
+  },
+  {
+    number: 2837,
+    text: `You may suffer many defeats, but you must not be defeated.
+In fact, it is precisely this encounter that may create in you the vitality and the power to endure.`,
+    source: 'Maya Angelou',
+    tags: ['silence']
+  },
+  {
+    number: 2838,
+    text: `Although the world is full of suffering, it is also full of the overcoming of it.`,
+    source: 'Helen Keller',
+    tags: ['silence']
+  },
+  {
+    number: 2839,
+    text: `Do not sentence yourself to "I quit forever" on a day when you are wrung out.
+A tired mind is a bad judge: it judges from pain, not from truth.
+Postpone the verdict for a day, sit today without heroics — and only then decide what to quit.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2840,
+    text: `Sit not instead of the pain, but beside it — like a neighbor you did not invite, yet do not chase away.
+Name it: grief, shame, anger, fear.
+Pain that has a name has less power to command you from behind your back.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2841,
+    text: `Are you ill? Practice is not cancelled — it changes form.
+You cannot sit — lie down and watch the breath.
+It hurts — listen to the pain without fighting it.
+Not giving up does not mean pretending the body is not there.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2842,
+    text: `A bad day is not yet a bad life, and a bad hour is not you.
+Do not turn today's state into a lifelong diagnosis.
+To get through an hour without signing away your whole biography — that is what practice is for.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2843,
+    text: `The thought "quit everything" on a lousy day is not wise advice, but a symptom of tiredness.
+Do not argue with it and do not obey it.
+Notice it: "Ah, there you are."
+And sit down.
+Symptoms do not have to run your practice.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2844,
+    text: `Missed the notes? Do not stop the concert.
+A bad session is a wrong note, not the end of the music.
+Play the piece to the end, crooked as it may be: practice continues after a mistake, not only from a flawless take.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2845,
+    text: `After a bad session, do not grade yourself — thank yourself for not leaving.
+Practice is held together not by perfect days, but by such moments of "thank you for staying" — on rotten days.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2846,
+    text: `Snapped at people close to you? Do not wait until Monday, and do not impose a ritual penance on yourself.
+Apologize honestly, then sit down to practice — with this guilt beside you, not after its "fixing."
+Returning begins with repair, not with punishment.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2847,
+    text: `In grief, practice is not consolation and not an attempt to "work it all through."
+Sit and let the tears flow, noticing the breath between sobs.
+To cry mindfully is also not giving up.`,
+    source: null,
+    tags: ['silence']
+  },
+  {
+    number: 2848,
+    text: `Cannot meditate beautifully on a lousy day? Then meditate funnily.
+Laugh at yourself, at the cushion, at the plan "today I will surely get enlightened."
+A practitioner who laughs has not given up: he stayed, only without the pose.`,
+    source: null,
+    tags: ['silence']
   }
 ];
