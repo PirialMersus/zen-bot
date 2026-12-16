@@ -1,0 +1,754 @@
+[
+  {
+    "outNumber": 1,
+    "cleanNumbers": [
+      6
+    ]
+  },
+  {
+    "outNumber": 2,
+    "cleanNumbers": [
+      7
+    ]
+  },
+  {
+    "outNumber": 3,
+    "cleanNumbers": [
+      12
+    ]
+  },
+  {
+    "outNumber": 4,
+    "cleanNumbers": [
+      15
+    ]
+  },
+  {
+    "outNumber": 5,
+    "cleanNumbers": [
+      19
+    ]
+  },
+  {
+    "outNumber": 6,
+    "cleanNumbers": [
+      20
+    ]
+  },
+  {
+    "outNumber": 7,
+    "cleanNumbers": [
+      21
+    ]
+  },
+  {
+    "outNumber": 8,
+    "cleanNumbers": [
+      23
+    ]
+  },
+  {
+    "outNumber": 9,
+    "cleanNumbers": [
+      35
+    ]
+  },
+  {
+    "outNumber": 10,
+    "cleanNumbers": [
+      45
+    ]
+  },
+  {
+    "outNumber": 11,
+    "cleanNumbers": [
+      46
+    ]
+  },
+  {
+    "outNumber": 12,
+    "cleanNumbers": [
+      47
+    ]
+  },
+  {
+    "outNumber": 13,
+    "cleanNumbers": [
+      57
+    ]
+  },
+  {
+    "outNumber": 14,
+    "cleanNumbers": [
+      67
+    ]
+  },
+  {
+    "outNumber": 15,
+    "cleanNumbers": [
+      94
+    ]
+  },
+  {
+    "outNumber": 16,
+    "cleanNumbers": [
+      99
+    ]
+  },
+  {
+    "outNumber": 17,
+    "cleanNumbers": [
+      128
+    ]
+  },
+  {
+    "outNumber": 18,
+    "cleanNumbers": [
+      131
+    ]
+  },
+  {
+    "outNumber": 19,
+    "cleanNumbers": [
+      132
+    ]
+  },
+  {
+    "outNumber": 20,
+    "cleanNumbers": [
+      138
+    ]
+  },
+  {
+    "outNumber": 21,
+    "cleanNumbers": [
+      219
+    ]
+  },
+  {
+    "outNumber": 22,
+    "cleanNumbers": [
+      221
+    ]
+  },
+  {
+    "outNumber": 23,
+    "cleanNumbers": [
+      222
+    ]
+  },
+  {
+    "outNumber": 24,
+    "cleanNumbers": [
+      225
+    ]
+  },
+  {
+    "outNumber": 25,
+    "cleanNumbers": [
+      244
+    ]
+  },
+  {
+    "outNumber": 26,
+    "cleanNumbers": [
+      249
+    ]
+  },
+  {
+    "outNumber": 27,
+    "cleanNumbers": [
+      254
+    ]
+  },
+  {
+    "outNumber": 28,
+    "cleanNumbers": [
+      255
+    ]
+  },
+  {
+    "outNumber": 29,
+    "cleanNumbers": [
+      304
+    ]
+  },
+  {
+    "outNumber": 30,
+    "cleanNumbers": [
+      409
+    ]
+  },
+  {
+    "outNumber": 31,
+    "cleanNumbers": [
+      419
+    ]
+  },
+  {
+    "outNumber": 32,
+    "cleanNumbers": [
+      420
+    ]
+  },
+  {
+    "outNumber": 33,
+    "cleanNumbers": [
+      425
+    ]
+  },
+  {
+    "outNumber": 34,
+    "cleanNumbers": [
+      436
+    ]
+  },
+  {
+    "outNumber": 35,
+    "cleanNumbers": [
+      448
+    ]
+  },
+  {
+    "outNumber": 36,
+    "cleanNumbers": [
+      454
+    ]
+  },
+  {
+    "outNumber": 37,
+    "cleanNumbers": [
+      466
+    ]
+  },
+  {
+    "outNumber": 38,
+    "cleanNumbers": [
+      483
+    ]
+  },
+  {
+    "outNumber": 39,
+    "cleanNumbers": [
+      506
+    ]
+  },
+  {
+    "outNumber": 40,
+    "cleanNumbers": [
+      507
+    ]
+  },
+  {
+    "outNumber": 41,
+    "cleanNumbers": [
+      515
+    ]
+  },
+  {
+    "outNumber": 42,
+    "cleanNumbers": [
+      527
+    ]
+  },
+  {
+    "outNumber": 43,
+    "cleanNumbers": [
+      528
+    ]
+  },
+  {
+    "outNumber": 44,
+    "cleanNumbers": [
+      534
+    ]
+  },
+  {
+    "outNumber": 45,
+    "cleanNumbers": [
+      543
+    ]
+  },
+  {
+    "outNumber": 46,
+    "cleanNumbers": [
+      544
+    ]
+  },
+  {
+    "outNumber": 47,
+    "cleanNumbers": [
+      557
+    ]
+  },
+  {
+    "outNumber": 48,
+    "cleanNumbers": [
+      563
+    ]
+  },
+  {
+    "outNumber": 49,
+    "cleanNumbers": [
+      564
+    ]
+  },
+  {
+    "outNumber": 50,
+    "cleanNumbers": [
+      567
+    ]
+  },
+  {
+    "outNumber": 51,
+    "cleanNumbers": [
+      568
+    ]
+  },
+  {
+    "outNumber": 52,
+    "cleanNumbers": [
+      577
+    ]
+  },
+  {
+    "outNumber": 53,
+    "cleanNumbers": [
+      580
+    ]
+  },
+  {
+    "outNumber": 54,
+    "cleanNumbers": [
+      581
+    ]
+  },
+  {
+    "outNumber": 55,
+    "cleanNumbers": [
+      584
+    ]
+  },
+  {
+    "outNumber": 56,
+    "cleanNumbers": [
+      586
+    ]
+  },
+  {
+    "outNumber": 57,
+    "cleanNumbers": [
+      589
+    ]
+  },
+  {
+    "outNumber": 58,
+    "cleanNumbers": [
+      590
+    ]
+  },
+  {
+    "outNumber": 59,
+    "cleanNumbers": [
+      591
+    ]
+  },
+  {
+    "outNumber": 60,
+    "cleanNumbers": [
+      612
+    ]
+  },
+  {
+    "outNumber": 61,
+    "cleanNumbers": [
+      613
+    ]
+  },
+  {
+    "outNumber": 62,
+    "cleanNumbers": [
+      622
+    ]
+  },
+  {
+    "outNumber": 63,
+    "cleanNumbers": [
+      626
+    ]
+  },
+  {
+    "outNumber": 64,
+    "cleanNumbers": [
+      627
+    ]
+  },
+  {
+    "outNumber": 65,
+    "cleanNumbers": [
+      628
+    ]
+  },
+  {
+    "outNumber": 66,
+    "cleanNumbers": [
+      630
+    ]
+  },
+  {
+    "outNumber": 67,
+    "cleanNumbers": [
+      636
+    ]
+  },
+  {
+    "outNumber": 68,
+    "cleanNumbers": [
+      642
+    ]
+  },
+  {
+    "outNumber": 69,
+    "cleanNumbers": [
+      654
+    ]
+  },
+  {
+    "outNumber": 70,
+    "cleanNumbers": [
+      673
+    ]
+  },
+  {
+    "outNumber": 71,
+    "cleanNumbers": [
+      674
+    ]
+  },
+  {
+    "outNumber": 72,
+    "cleanNumbers": [
+      678
+    ]
+  },
+  {
+    "outNumber": 73,
+    "cleanNumbers": [
+      680
+    ]
+  },
+  {
+    "outNumber": 74,
+    "cleanNumbers": [
+      681
+    ]
+  },
+  {
+    "outNumber": 75,
+    "cleanNumbers": [
+      685
+    ]
+  },
+  {
+    "outNumber": 76,
+    "cleanNumbers": [
+      691
+    ]
+  },
+  {
+    "outNumber": 77,
+    "cleanNumbers": [
+      693
+    ]
+  },
+  {
+    "outNumber": 78,
+    "cleanNumbers": [
+      705
+    ]
+  },
+  {
+    "outNumber": 79,
+    "cleanNumbers": [
+      707
+    ]
+  },
+  {
+    "outNumber": 80,
+    "cleanNumbers": [
+      713
+    ]
+  },
+  {
+    "outNumber": 81,
+    "cleanNumbers": [
+      718
+    ]
+  },
+  {
+    "outNumber": 82,
+    "cleanNumbers": [
+      722
+    ]
+  },
+  {
+    "outNumber": 83,
+    "cleanNumbers": [
+      731
+    ]
+  },
+  {
+    "outNumber": 84,
+    "cleanNumbers": [
+      732
+    ]
+  },
+  {
+    "outNumber": 85,
+    "cleanNumbers": [
+      734
+    ]
+  },
+  {
+    "outNumber": 86,
+    "cleanNumbers": [
+      737
+    ]
+  },
+  {
+    "outNumber": 87,
+    "cleanNumbers": [
+      740
+    ]
+  },
+  {
+    "outNumber": 88,
+    "cleanNumbers": [
+      748
+    ]
+  },
+  {
+    "outNumber": 89,
+    "cleanNumbers": [
+      752
+    ]
+  },
+  {
+    "outNumber": 90,
+    "cleanNumbers": [
+      753
+    ]
+  },
+  {
+    "outNumber": 91,
+    "cleanNumbers": [
+      771
+    ]
+  },
+  {
+    "outNumber": 92,
+    "cleanNumbers": [
+      773
+    ]
+  },
+  {
+    "outNumber": 93,
+    "cleanNumbers": [
+      780
+    ]
+  },
+  {
+    "outNumber": 94,
+    "cleanNumbers": [
+      791
+    ]
+  },
+  {
+    "outNumber": 95,
+    "cleanNumbers": [
+      792
+    ]
+  },
+  {
+    "outNumber": 96,
+    "cleanNumbers": [
+      826
+    ]
+  },
+  {
+    "outNumber": 97,
+    "cleanNumbers": [
+      836
+    ]
+  },
+  {
+    "outNumber": 98,
+    "cleanNumbers": [
+      838
+    ]
+  },
+  {
+    "outNumber": 99,
+    "cleanNumbers": [
+      868
+    ]
+  },
+  {
+    "outNumber": 100,
+    "cleanNumbers": [
+      877
+    ]
+  },
+  {
+    "outNumber": 101,
+    "cleanNumbers": [
+      888
+    ]
+  },
+  {
+    "outNumber": 102,
+    "cleanNumbers": [
+      896
+    ]
+  },
+  {
+    "outNumber": 103,
+    "cleanNumbers": [
+      898,
+      899,
+      900
+    ]
+  },
+  {
+    "outNumber": 104,
+    "cleanNumbers": [
+      905
+    ]
+  },
+  {
+    "outNumber": 105,
+    "cleanNumbers": [
+      906
+    ]
+  },
+  {
+    "outNumber": 106,
+    "cleanNumbers": [
+      917
+    ]
+  },
+  {
+    "outNumber": 107,
+    "cleanNumbers": [
+      925
+    ]
+  },
+  {
+    "outNumber": 108,
+    "cleanNumbers": [
+      931
+    ]
+  },
+  {
+    "outNumber": 109,
+    "cleanNumbers": [
+      934
+    ]
+  },
+  {
+    "outNumber": 110,
+    "cleanNumbers": [
+      938
+    ]
+  },
+  {
+    "outNumber": 111,
+    "cleanNumbers": [
+      943
+    ]
+  },
+  {
+    "outNumber": 112,
+    "cleanNumbers": [
+      946
+    ]
+  },
+  {
+    "outNumber": 113,
+    "cleanNumbers": [
+      953
+    ]
+  },
+  {
+    "outNumber": 114,
+    "cleanNumbers": [
+      956
+    ]
+  },
+  {
+    "outNumber": 115,
+    "cleanNumbers": [
+      958
+    ]
+  },
+  {
+    "outNumber": 116,
+    "cleanNumbers": [
+      959
+    ]
+  },
+  {
+    "outNumber": 117,
+    "cleanNumbers": [
+      963
+    ]
+  },
+  {
+    "outNumber": 118,
+    "cleanNumbers": [
+      966
+    ]
+  },
+  {
+    "outNumber": 119,
+    "cleanNumbers": [
+      969
+    ]
+  },
+  {
+    "outNumber": 120,
+    "cleanNumbers": [
+      973
+    ]
+  },
+  {
+    "outNumber": 121,
+    "cleanNumbers": [
+      983
+    ]
+  },
+  {
+    "outNumber": 122,
+    "cleanNumbers": [
+      984
+    ]
+  },
+  {
+    "outNumber": 123,
+    "cleanNumbers": [
+      987
+    ]
+  },
+  {
+    "outNumber": 124,
+    "cleanNumbers": [
+      989
+    ]
+  },
+  {
+    "outNumber": 125,
+    "cleanNumbers": [
+      994
+    ]
+  }
+]

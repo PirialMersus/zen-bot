@@ -1,0 +1,94 @@
+{
+  "groups": {
+    "channel": {
+      "total": 2358,
+      "text": 1840,
+      "media": 518
+    },
+    "bezkommentariev": {
+      "total": 404,
+      "text": 186,
+      "media": 218
+    },
+    "grade1": {
+      "total": 334,
+      "text": 257,
+      "media": 77
+    },
+    "mediaAll": {
+      "total": 813
+    }
+  },
+  "droppedCounts": {
+    "exactMain": 19,
+    "exactInternal": 5,
+    "nearInternal": 33
+  },
+  "totalKept": 3096,
+  "totalDropped": 57,
+  "dropped": {
+    "exactMain": [
+      "text-channel-01#40",
+      "text-channel-02#43",
+      "text-channel-03#26",
+      "text-channel-03#48",
+      "text-channel-05#54",
+      "text-channel-05#64",
+      "text-channel-06#26",
+      "text-channel-06#42",
+      "text-channel-06#57",
+      "text-channel-06#74",
+      "text-channel-06#96",
+      "text-channel-07#58",
+      "text-channel-15#68",
+      "text-channel-16#48",
+      "text-channel-17#20",
+      "text-channel-27#22",
+      "text-bezkommentariev-02#42",
+      "text-bezkommentariev-03#36",
+      "text-bezkommentariev-03#52"
+    ],
+    "exactInternal": [
+      "text-channel-06#24 = text-channel-04#84",
+      "text-channel-06#34 = text-channel-04#7",
+      "text-channel-06#52 = text-channel-04#44",
+      "text-channel-07#36 = text-channel-06#59",
+      "text-channel-07#45 = text-channel-03#78"
+    ],
+    "nearInternal": [
+      "text-channel-06#23 ~ kept#288",
+      "text-channel-06#28 ~ kept#264",
+      "text-channel-06#32 ~ kept#216",
+      "text-channel-06#35 ~ kept#242",
+      "text-channel-06#36 ~ kept#336",
+      "text-channel-06#56 ~ kept#108",
+      "text-channel-06#106 ~ kept#339",
+      "text-channel-06#127 ~ kept#199",
+      "text-channel-07#3 ~ kept#79",
+      "text-channel-07#9 ~ kept#40",
+      "text-channel-07#21 ~ kept#352",
+      "text-channel-07#30 ~ kept#251",
+      "text-channel-07#48 ~ kept#201",
+      "text-channel-07#57 ~ kept#125",
+      "text-channel-07#62 ~ kept#199",
+      "text-channel-08#31 ~ kept#223",
+      "text-channel-10#22 ~ kept#300",
+      "text-channel-11#27 ~ kept#516",
+      "text-channel-15#4 ~ kept#416",
+      "text-channel-19#53 ~ kept#457",
+      "text-channel-24#1 ~ kept#111",
+      "text-channel-24#2 ~ kept#454",
+      "text-channel-24#3 ~ kept#352",
+      "text-channel-24#55 ~ kept#431",
+      "text-channel-24#56 ~ kept#416",
+      "text-bezkommentariev-01#11 ~ kept#601",
+      "text-bezkommentariev-01#21 ~ kept#655",
+      "text-bezkommentariev-01#23 ~ kept#660",
+      "text-bezkommentariev-01#28 ~ kept#701",
+      "text-bezkommentariev-02#10 ~ kept#902",
+      "text-bezkommentariev-04#6 ~ kept#1706",
+      "text-grade1-01#55 ~ kept#2800",
+      "text-grade1-03#42 ~ kept#1501"
+    ]
+  }
+}
