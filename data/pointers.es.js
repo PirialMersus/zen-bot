@@ -20888,5 +20888,328 @@ el cuerpo por sí mismo se rascará o generará pensamientos, a dónde ir al mé
 No pongas en marcha la idea «me estoy muriendo, todo se perdió»: solo estorba a los demás para trabajar.`,
     source: "Quiero Claridad",
     tags: ['silencio']
+  },
+  {
+    number: 2974,
+    text: `No empieces intentando calmar la mente.
+Primero, organiza tu vida para que tus propias acciones no creen agitación innecesaria:
+la claridad en la conducta apoya la claridad en la meditación.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2975,
+    text: `No conviertas la simplicidad de la práctica en negligencia.
+Moderación, atención y cuidado en los asuntos ordinarios — son parte del entrenamiento mental.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2976,
+    text: `Observa cómo la intención precede a la acción.
+Aprende a ver el momento en que un deseo ya ha surgido pero aún no se ha convertido en acción.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2977,
+    text: `Simplifica tu vida externa donde el exceso de cosas, tareas y obligaciones dispersa constantemente la atención.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2978,
+    text: `Comprueba cuánta atención va hacia la búsqueda de comodidad, entretenimiento y aprobación.
+No te juzgues — simplemente ve cómo estas búsquedas ocupan la mente.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2979,
+    text: `No busques condiciones especiales para cada práctica.
+Aprende a mantener la recogida en circunstancias simples y ordinarias.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2980,
+    text: `Al elegir un lugar para practicar, busca no una atmósfera bonita, sino condiciones con menos distracciones donde sea más fácil mantener la regularidad.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2981,
+    text: `Elige un objeto y vuelve a él una y otra vez.
+La estabilidad se desarrolla mediante la repetición, no cambiando constantemente de métodos.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2982,
+    text: `Cuando la atención divaga, no la regañes.
+Regresa suavemente al objeto elegido — este mismo regreso es parte del entrenamiento.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2983,
+    text: `No intentes mantener la concentración a la fuerza.
+Combina una atención clara con estabilidad relajada.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2984,
+    text: `Desarrolla la habilidad de notar el comienzo de la distracción.
+Cuanto antes se reconoce la dispersión, más fácil es volver.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2985,
+    text: `Elige un objeto simple y estable y estudia cuidadosamente sus características.
+No te precipites a estados sutiles hasta que la atención se haya vuelto estable.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2986,
+    text: `Cuando la atención se ha vuelto estable, no tomes la primera experiencia placentera como el final del camino.
+Continúa investigando qué sostiene exactamente la recogida.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2987,
+    text: `Aprende a notar cuando la mente pierde el objeto y tráelo de vuelta suavemente.
+La estabilidad se crea con el regreso repetido.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2988,
+    text: `No confundas la claridad del objeto con la excitación por una nueva experiencia.
+La verdadera recogida es calmada y continua.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2989,
+    text: `Investiga el cuerpo sin las evaluaciones habituales 'hermoso,' 'feo,' 'mío.'
+Considéralo como una colección de procesos y partes.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2990,
+    text: `No reduzcas el cuerpo a la imagen que se ve en el espejo.
+Investiga cuidadosamente las sensaciones, elementos y procesos que constituyen la experiencia corporal.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2991,
+    text: `Reflexiona sobre las cualidades de las personas dignas de modo que fortalezca tu propia aspiración a la claridad y la virtud, no que se convierta en adoración de una imagen.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2992,
+    text: `Recuerda la finitud de la vida no para la ansiedad, sino para dejar de posponer indefinidamente lo importante y relacionarte con el presente más atentamente.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2993,
+    text: `Recuerda la muerte con calma y sobriedad:
+la vida no garantiza tiempo infinito, así que no lo gastes todo en distracción.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2994,
+    text: `Observa el cuerpo directamente:
+postura, movimiento, contacto y respiración.
+No añadas una historia extra a las sensaciones sobre quién las posee.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2995,
+    text: `Al caminar, sabe que está ocurriendo caminar; al estar de pie — que está ocurriendo estar de pie; al sentarse — que está ocurriendo sentarse.
+Regresa la atención a la experiencia real.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2996,
+    text: `No limites la atención plena a la meditación formal.
+Lleva la observación del cuerpo y las acciones a las actividades ordinarias.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2997,
+    text: `Permite que la respiración se calme naturalmente.
+Tu tarea es estar atento y entrenar, no controlar a la fuerza cada inhalación.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2998,
+    text: `Cuando se pierde la atención, regresa a la respiración otra vez.
+No cuentes la distracción como fracaso:
+el regreso fortalece la atención plena.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 2999,
+    text: `A medida que crece la estabilidad, observa no solo la respiración sino también cómo el sentimiento corporal, el tono afectivo y la mente cambian junto con ella.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 3000,
+    text: `Investiga cómo la respiración se vuelve más sutil cuando la mente se aquieta.
+No intentes retener la sutileza — continúa conociendo claramente lo que sucede.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 3001,
+    text: `Incluye el gozo y la tranquilidad en la observación de la respiración cuando surjan.
+Óbservalos sin aferrarte al estado placentero.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 3002,
+    text: `Aprende a distinguir los factores de la respiración en la inhalación y la exhalación:
+distracción, recogida, claridad, tensión.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 3003,
+    text: `Usa la respiración para ver la impermanencia:
+cada inhalación comienza, dura y termina; cada exhalación pasa.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 3004,
+    text: `Investiga lo placentero de la comida y simultáneamente su función:
+la comida sustenta el cuerpo, no está obligada a ser una fuente constante de entretenimiento.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 3005,
+    text: `Cuando surge una sensación corporal, investiga sus cualidades específicas en lugar de etiquetarla inmediatamente 'mi cuerpo' o 'yo.'`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 3006,
+    text: `No trates la concentración como un fin en sí misma.
+Usa la estabilidad mental como base para la investigación clara de la experiencia.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 3007,
+    text: `Distinguir la tranquilidad de la sabiduría:
+la tranquilidad hace la mente estable; la sabiduría ve la naturaleza de lo experimentado.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 3008,
+    text: `No te esfuerces por habilidades inusuales o estados impresionantes.
+Dirige el esfuerzo hacia reducir la ignorancia y el apego.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 3009,
+    text: `Cuando dices 'siento,' haz una pausa y distingue:
+hay un sentimiento, hay su reconocimiento, hay conciencia del objeto.
+No añadas automáticamente un dueño separado.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 3010,
+    text: `Reconoce un pensamiento como un evento mental, no como una esencia inmutable o una descripción final de la realidad.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 3011,
+    text: `No busques una persona separada de los procesos del cuerpo y la mente.
+Investiga los mismos procesos que constituyen el sentido habitual de personalidad.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 3012,
+    text: `Cuando surge el deseo, investiga el deseo como un proceso, no como una orden que debe ser obedecida.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 3013,
+    text: `Cuando surge el deseo, traza su cadena:
+contacto, sensación, anhelo, aferramiento y acción posterior.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 3014,
+    text: `Considera el cuerpo y la mente como procesos, no como una sola persona inmutable oculta tras ellos.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 3015,
+    text: `Comprueba si un 'ser' separado puede encontrarse aparte de los procesos corporales y mentales.
+Investiga esto directamente, no basándote en una respuesta de libro.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 3016,
+    text: `No tomes el brillo, el éxtasis, la ligereza o la claridad meditativa inusual como logro final.
+Investiga también estos estados como condicionados.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 3017,
+    text: `Cuando la práctica trae experiencias placenteras, no te las apropies como señal de tu especialidad.
+Regresa a investigar su surgimiento y desaparición.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 3018,
+    text: `Desarrolla el desapego no como supresión de sentimientos, sino como debilitamiento del hábito de aferrarse a lo placentero y rechazar lo desagradable.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 3019,
+    text: `No hagas una nueva personalidad de los logros espirituales.
+Incluso el pensamiento 'he progresado' puede convertirse en ocasión de apego.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
+  },
+  {
+    number: 3020,
+    text: `Deja que la práctica se manifieste en la vida diaria:
+menos reactividad, más claridad, bondad y libertad de la apropiación automática.`,
+    source: "Visuddhimagga",
+    tags: ['silencio']
   }
 ];

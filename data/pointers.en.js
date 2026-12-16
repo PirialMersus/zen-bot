@@ -20886,5 +20886,328 @@ the body will scratch itself by itself or generate thoughts where to go to the d
 Do not trigger the idea "I am dying, everything is lost" — it only hinders the rest from working.`,
     source: "Want Clarity",
     tags: ['silence']
+  },
+  {
+    number: 2974,
+    text: `Don't start by trying to calm the mind.
+First, arrange your life so that your own actions don't create unnecessary agitation:
+clarity of conduct supports clarity of meditation.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2975,
+    text: `Don't turn the simplicity of practice into negligence.
+Moderation, attentiveness, and care in ordinary matters — these are part of training the mind.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2976,
+    text: `Notice how intention precedes action.
+Learn to see the moment when a desire has already arisen but has not yet become an action.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2977,
+    text: `Simplify your external life where an excess of things, tasks, and obligations constantly scatters attention.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2978,
+    text: `Check how much attention goes toward seeking comfort, entertainment, and approval.
+Don't judge yourself — simply see how these pursuits occupy the mind.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2979,
+    text: `Don't look for special conditions for every practice.
+Learn to maintain collectedness in simple, ordinary circumstances.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2980,
+    text: `When choosing a place for practice, seek not a beautiful atmosphere but conditions with fewer distractions where it's easier to maintain regularity.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2981,
+    text: `Choose one object and return to it again and again.
+Stability develops through repetition, not by constantly switching methods.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2982,
+    text: `When attention wanders, don't scold it.
+Gently return to the chosen object — this very returning is part of the training.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2983,
+    text: `Don't try to hold concentration by brute force.
+Combine clear attention with relaxed stability.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2984,
+    text: `Develop the skill of noticing the beginning of distraction.
+The earlier distraction is recognized, the easier it is to return.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2985,
+    text: `Choose a simple, stable object and carefully study its characteristics.
+Don't rush to subtle states until attention has become stable.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2986,
+    text: `When attention has become stable, don't take the first pleasant experience as the end of the path.
+Continue investigating what exactly sustains collectedness.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2987,
+    text: `Learn to notice when the mind loses the object and gently bring it back.
+Stability is created by repeated returning.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2988,
+    text: `Don't confuse clarity of the object with excitement from a new experience.
+True collectedness is calm and continuous.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2989,
+    text: `Investigate the body without the habitual evaluations 'beautiful,' 'ugly,' 'mine.'
+Regard it as a collection of processes and parts.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2990,
+    text: `Don't reduce the body to the image seen in a mirror.
+Carefully investigate the sensations, elements, and processes that constitute bodily experience.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2991,
+    text: `Reflect on the qualities of worthy people in a way that strengthens your own aspiration for clarity and virtue, rather than turning into worship of an image.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2992,
+    text: `Remember the finitude of life not for anxiety, but to stop endlessly postponing what matters and to relate to the present more attentively.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2993,
+    text: `Recollect death calmly and soberly:
+life does not guarantee infinite time, so don't spend it entirely on distraction.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2994,
+    text: `Observe the body directly:
+posture, movement, contact, and breath.
+Don't add an extra story to sensations about who owns them.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2995,
+    text: `When walking, know that walking is happening; when standing — that standing is happening; when sitting — that sitting is happening.
+Return attention to the actual experience.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2996,
+    text: `Don't confine mindfulness to formal meditation.
+Carry the observation of body and actions into ordinary activities.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2997,
+    text: `Allow the breath to calm naturally.
+Your task is to be aware and train, not to forcibly control every inhalation.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2998,
+    text: `When attention is lost, return to the breath again.
+Don't count distraction as failure:
+returning strengthens mindfulness.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 2999,
+    text: `As stability grows, observe not only the breath but also how bodily feeling, feeling-tone, and mind change along with it.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 3000,
+    text: `Investigate how the breath becomes subtler when the mind settles.
+Don't try to hold onto subtlety — continue knowing clearly what is happening.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 3001,
+    text: `Include joy and tranquility in breath observation when they arise.
+Notice them without clinging to the pleasant state.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 3002,
+    text: `Learn to distinguish the factors of the breath on the in-breath and out-breath:
+distraction, collectedness, clarity, tension.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 3003,
+    text: `Use the breath to see impermanence:
+each in-breath begins, lasts, and ends; each out-breath passes away.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 3004,
+    text: `Investigate the pleasantness of food and simultaneously its function:
+food sustains the body, it is not obliged to be a constant source of entertainment.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 3005,
+    text: `When a bodily sensation arises, investigate its specific qualities rather than immediately labeling it 'my body' or 'me.'`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 3006,
+    text: `Don't treat concentration as an end in itself.
+Use mental stability as a basis for clear investigation of experience.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 3007,
+    text: `Distinguish tranquility from wisdom:
+tranquility makes the mind stable; wisdom sees the nature of what is experienced.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 3008,
+    text: `Don't strive for unusual abilities or impressive states.
+Direct effort toward reducing ignorance and clinging.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 3009,
+    text: `When you say 'I feel,' pause and distinguish:
+there is a feeling, there is its recognition, there is consciousness of the object.
+Don't automatically add a separate owner.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 3010,
+    text: `Recognize a thought as a mental event, not as an immutable essence or a final description of reality.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 3011,
+    text: `Don't look for a person separate from the processes of body and mind.
+Investigate the very processes that constitute the habitual sense of personality.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 3012,
+    text: `When desire arises, investigate it as a process, not as a command that must be obeyed.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 3013,
+    text: `When desire arises, trace its chain:
+contact, feeling, craving, clinging, and further action.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 3014,
+    text: `Regard body and mind as processes, not as a single unchanging person hidden behind them.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 3015,
+    text: `Check whether a separate 'being' can be found apart from bodily and mental processes.
+Investigate this directly, not relying on a book answer.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 3016,
+    text: `Don't take brightness, rapture, lightness, or unusual meditative clarity as final attainment.
+Investigate these states too as conditioned.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 3017,
+    text: `When practice brings pleasant experiences, don't appropriate them as a sign of your own specialness.
+Return to investigating their arising and passing away.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 3018,
+    text: `Develop dispassion not as suppression of feelings, but as the weakening of the habit of clinging to the pleasant and pushing away the unpleasant.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 3019,
+    text: `Don't make a new personality out of spiritual attainments.
+Even the thought 'I have progressed' can become an occasion for clinging.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
+  },
+  {
+    number: 3020,
+    text: `Let practice manifest in daily life:
+less reactivity, more clarity, kindness, and freedom from automatic appropriation.`,
+    source: "Visuddhimagga",
+    tags: ['silence']
   }
 ];
