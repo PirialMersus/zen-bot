@@ -21766,5 +21766,747 @@ la mente no entiende qué hábito estás desarrollando.
 Reserva tiempo para una permanencia continua y relajada en la consciencia, hasta que el estado se vuelva ligero.`,
     source: "Quiero Claridad",
     tags: ['silencio']
+  },
+  {
+    number: 3085,
+    text: `Observa qué está haciendo el cuerpo ahora mismo.
+¿Qué hace el habla?
+¿Qué hace la mente?
+¿Y qué parte de todo eso haces tú?`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3086,
+    text: `El cuerpo tiene una fecha de nacimiento.
+¿Cómo sabes que es la fecha de tu nacimiento?`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3087,
+    text: `La mente ya ha visitado una docena de lugares.
+¿Y tú has ido a alguna parte?`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3088,
+    text: `Primero piensas «todavía no soy Eso».
+Después, «ya soy Eso».
+Intenta dejar de lado ambos pensamientos por un momento.`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3089,
+    text: `Todo lo que puedes examinar tiene límites.
+¿Y aquello que mira?`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3090,
+    text: `Dices «no consigo captarlo».
+¿Qué te hace pensar que puedes captarte a ti mismo?`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3091,
+    text: `Mientras comes, intenta notar en qué momento se añade al comer la idea «esto lo hago
+yo».`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3092,
+    text: `¿Hombre o mujer?
+Antes de responder, observa si la consciencia misma tiene género.`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3093,
+    text: `Supongamos que has conseguido detener todos los pensamientos.
+¿Qué se ha vuelto más puro en ti por ello?`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3094,
+    text: `Primero te imaginabas como un cuerpo.
+Ahora te imaginas sin forma.
+¿Quién eres sin esas imágenes?`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3095,
+    text: `«Ni esto ni aquello» también se aplica al vacío apenas perceptible en el que tanto
+deseas detenerte.`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3096,
+    text: `Deja de lado por un minuto todo lo que supones sobre ti.
+¿Qué sabes de ti con certeza?`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3097,
+    text: `El agua caliente se ha enfriado.
+¿En qué momento dejó de ser agua?
+¿Y en quién te convertiste tú al calmarte?`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3098,
+    text: `Al pasar de una habitación a otra, observa qué es exactamente lo que se desplaza.`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3099,
+    text: `Cierra los ojos.
+¿Dónde está el límite entre «dentro» y «fuera»?
+Ábrelos.
+¿Ahora puedes verlo?`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3100,
+    text: `Deja de lado todo lo que sabes.
+Ahora deja en paz también a quien sabe.`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3101,
+    text: `En plena meditación, encuentra a quien medita.`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3102,
+    text: `¿Has renunciado a todo?
+Ahora renuncia también a quien renunció a todo.`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3103,
+    text: `Di «no existo».
+¿Qué ha desaparecido, aparte del sonido de esas palabras?`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3104,
+    text: `Deja de lado la imagen mental del cuerpo.
+Ahora deja de lado la imagen de espacio vacío con la que la sustituiste.`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3105,
+    text: `La atención se redujo a un solo punto.
+Después abarcó toda la habitación.
+¿Qué ocurrió con la consciencia misma?`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3106,
+    text: `Observa con detenimiento cuánto aprecias tu desapego.`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3107,
+    text: `Ha surgido un deseo.
+Observa si la inquietud necesariamente lo acompaña.`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3108,
+    text: `Fíjate en cómo escuchas a una persona de la que crees que no tienes nada que aprender.`,
+    source: "Avadhuta Gita (adaptación)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3109,
+    text: `¿Adónde te apresuras ahora mismo, como si te persiguiera un espíritu maligno?
+Señala un solo lugar donde aún no estés, dentro o fuera.`,
+    source: "Avadhuta Gita",
+    tags: ["silencio"]
+  },
+  {
+    number: 3110,
+    text: `Dices «estoy confundido».
+¿Quién nota esa confusión?
+¿Ha cambiado algo en quien la nota mientras está presente?`,
+    source: "Avadhuta Gita",
+    tags: ["silencio"]
+  },
+  {
+    number: 3111,
+    text: `Imagina una vasija rota.
+¿En qué momento se unió el espacio de su interior con el de fuera?
+¿Cuándo habían estado separados?`,
+    source: "Avadhuta Gita",
+    tags: ["silencio"]
+  },
+  {
+    number: 3112,
+    text: `Mientras defiendes la no dualidad o la dualidad, observa con quién discutes.
+¿A cuál de los bandos pertenece quien nota la discusión misma?`,
+    source: "Avadhuta Gita",
+    tags: ["silencio"]
+  },
+  {
+    number: 3113,
+    text: `Vierte agua en agua.
+Ahora señala dónde termina una y empieza la otra.
+¿Qué permanece igual cuando ya no se distingue entre materia y espíritu?`,
+    source: "Avadhuta Gita",
+    tags: ["silencio"]
+  },
+  {
+    number: 3114,
+    text: `Aún no has reflexionado sobre ti ni te has sentado a meditar siguiendo las
+instrucciones de un maestro.
+Sin embargo, ya sabes que existes.
+¿De dónde viene ese saber, si no del espacio y el tiempo?`,
+    source: "Avadhuta Gita",
+    tags: ["silencio"]
+  },
+  {
+    number: 3115,
+    text: `Observa de cerca la sensación de que no haces nada.
+¿Quién se ha atribuido la inacción y las acciones pasadas y presentes?
+¿Dónde está el cuerpo que sería tuyo o no tuyo?`,
+    source: "Avadhuta Gita",
+    tags: ["silencio"]
+  },
+  {
+    number: 3116,
+    text: `Escucha ahora tus palabras.
+¿Qué deseo las impulsa?
+¿Qué permanece en ti cuando los deseos se han desarraigado y lo omnipresente no ha
+desaparecido?`,
+    source: "Avadhuta Gita",
+    tags: ["silencio"]
+  },
+  {
+    number: 3117,
+    text: `Recuerda una escena que te perturbó y permanece primero dentro de ella,
+en el centro de las emociones.
+Después nota la parte de ti que está fuera y simplemente observa la escena.
+Compara ambas maneras de vivirla.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3118,
+    text: `Cuando aparezca un pensamiento, pregunta «¿De dónde surge este pensamiento?»
+y nota el espacio anterior a él, del que surge.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3119,
+    text: `Cuando aparezca un pensamiento, pregunta «¿A quién le aparece este pensamiento?».
+Ante la respuesta «a mí», pregunta enseguida «¿Quién es este yo?».`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3120,
+    text: `Siéntate con los ojos cerrados y nota los «yo» fugaces —«me siento bien»,
+«no me gusto»—.
+Después concéntrate en el «Yo» testigo constante que observa todos esos «yo».`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3121,
+    text: `Recuerda la ira, nota su calor, su forma y sus límites en el cuerpo,
+y aparta la atención del motivo de tu enfado.
+Permanece con ella como energía, en vez de ser quien está enfadado.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3122,
+    text: `Nota tu deseo actual, aparta la atención del objeto deseado y llévala al lugar del
+cuerpo donde sientes su tirón.
+Permanece con el deseo mismo como energía, sin perseguir la imagen mental.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3123,
+    text: `Cuando surja un pensamiento sobre chocolate o algo para picar,
+aparta la atención de la fantasía de comida y llévala al lugar del deseo en el cuerpo.
+Pon un trocito en la boca y observa su sabor y cómo se derrite,
+simplemente como energía.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3124,
+    text: `Imagina un ciervo en el centro de la habitación.
+Después deja de observarlo y no compruebes si ha desaparecido.
+Nota cómo la pregunta «¿sigue aquí?»
+vuelve a crearlo, igual que la atención sostiene un pensamiento o un sentimiento.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3125,
+    text: `Nota una emoción que te inquieta —tristeza,
+ira o resentimiento— y llámala por un momento «mala e indeseable»,
+sintiendo cómo se vuelve más densa.
+Después retira esa etiqueta y obsérvala simplemente como energía.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3126,
+    text: `Elige una creencia sobre ti y observa cómo pasa flotando.
+Después entra en ella, fúndete con ella y siente su pesadez y estrechez.
+Sal de ella como observador y nota la diferencia —más ligereza y espacio—.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3127,
+    text: `Recuerda una reacción automática que se repite en tu vida y observa los sentimientos,
+las asociaciones y las reacciones corporales como si «te estuvieran sucediendo».
+Después crea deliberadamente ese pensamiento,
+sentimiento o recuerdo y contempla lo que surge simplemente como energía.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3128,
+    text: `Imagina dos actitudes contradictorias,
+una junto a otra —«quiero ser como ella» y «quiero ser yo mismo, no como ella»—.
+Entra en cada una por turnos, colócate luego entre ambas,
+siente el conflicto y contémplalas como una misma energía.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3129,
+    text: `Elige un sentimiento que estés experimentando,
+obsérvalo deliberadamente y después entra en él y sé ese sentimiento.
+Nota su tamaño y su forma, sal de esa forma como observador y siente cómo ha cambiado
+la experiencia.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3130,
+    text: `Nota un recuerdo antiguo que aparece a menudo —por ejemplo,
+tu madre o tu padre haciéndote algo— y observa su forma.
+Después incluye en la consciencia el espacio alrededor de esa imagen,
+como si miraras una fotografía pequeña en una página grande,
+y nota cómo pierde parte de su carga.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3131,
+    text: `Mírate en el espejo y nota que el reflejo ha cambiado con el tiempo, mientras que tú,
+que miras sin memoria, has permanecido igual.
+¿Dónde estás ahora —en el tiempo, fuera de él o en ninguno de los dos—?`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3132,
+    text: `Nota tu frase «no tengo tiempo» y sustituye «tiempo» por «existencia» —«me falta
+existencia»—.
+¿Qué cambia en la experiencia ahora mismo si el problema no tiene tiempo para existir?`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3133,
+    text: `Recuerda una emoción y obsérvala ahora mismo, identificando su comienzo,
+su punto de mayor intensidad y su final.
+Nota dónde permanece la parte de ti que ve esto mientras la emoción transcurre en el
+tiempo.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3134,
+    text: `Mira un objeto de la habitación, por ejemplo una silla,
+y lleva la atención hacia atrás, hacia la nuca,
+al espacio anterior al pensamiento o a la impresión de ese objeto.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3135,
+    text: `Camina mirando objetos, personas, pensamientos y emociones como si los vieras por
+primera vez.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3136,
+    text: `Pasa rápidamente la mirada de un objeto de la habitación a otro y encuentra el espacio
+entre ambos.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3137,
+    text: `Escucha una palabra, una frase o cualquier sonido y concéntrate en el espacio al
+final, permaneciendo en ese silencio después del sonido.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3138,
+    text: `Siente el límite de la piel como una masa sólida,
+después el espacio dentro y fuera de ella, y experimenta todo como un mismo espacio.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3139,
+    text: `Cierra los ojos y dirige la atención por turnos al espacio encima de ti, debajo,
+a la derecha, a la izquierda y delante.
+Después siéntelo en todas las direcciones a la vez, dentro y fuera.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3140,
+    text: `Nota ahora los dos lados de tu conflicto y el espacio entre ellos en el que flotan.
+Sé cada lado por turnos, después colócate entre ambos y fúndete con el espacio mismo.
+Observa cómo las dos partes y el espacio resultan ser de una misma sustancia,
+y nota qué ha ocurrido con el conflicto en este acertijo de Einstein.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3141,
+    text: `Cierra los ojos y condensa el vacío frente a ti en varias burbujas de sistemas
+psicológicos y espirituales.
+Entra en cada una por turnos y permanece en ella, excluyendo las demás.
+Después sal de un salto, mira todas las burbujas a la vez y nota quién convirtió el
+vacío en formas y volvió a disolverlas.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3142,
+    text: `Nota un pensamiento pasajero y busca a quien lo piensa, mirando a su alrededor.
+Si no encuentras un pensador separado del pensar,
+permanece con el pensar mismo y nota que el pensador es ese pensar,
+por lo que no existe por separado.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3143,
+    text: `Mira tu mano, después desenfoca la mirada e imagínala hecha de partículas que flotan
+en el vacío.
+Haz lo mismo con el cuerpo y la habitación que te rodea.
+¿Quién mira ese vacío si tú también estás hecho de él?`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3144,
+    text: `Apunta con el dedo índice hacia donde supuestamente está tu cabeza y mira con atención
+qué hay realmente allí.
+¿Quién mira desde ahí si no hay ninguna cabeza?`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3145,
+    text: `Cierra los ojos e imagina el mundo como un truco de magia en el que todo,
+por alguna razón, ha resultado ser así.
+Después abre los ojos y mira la habitación desde esa perspectiva.
+Nota la libertad cuando nadie controla nada.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3146,
+    text: `Cierra los ojos y observa desde fuera el desfile de tus deseos,
+como una película en una pantalla.
+Después abre los ojos, mira a las personas y los objetos que te rodean e imagina cuál
+es su deseo más profundo.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3147,
+    text: `Cierra los ojos y expande suavemente la sensación del cuerpo,
+primero a toda la habitación, después a la casa, la ciudad y el planeta entero.
+Sigue creciendo hasta abarcar la galaxia y el universo,
+y nota dónde está ahora el límite de tu cuerpo.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3148,
+    text: `Cierra los ojos y permite que aparezca la imagen de un símbolo espiritual,
+religioso o político, notando tus sentimientos hacia él.
+Después regresa al espacio vacío anterior a ese símbolo y permanece allí.
+Repite con otra imagen.`,
+    source: "Stephen Wolinsky",
+    tags: ["silencio"]
+  },
+  {
+    number: 3149,
+    text: `El único capital con el que naces es la consciencia —un reflejo del Absoluto en el
+cuerpo, como el sol en una gota de rocío—.
+Pero el reflejo del sol no es el sol.`,
+    source: "Ramesh Balsekar",
+    tags: ["silencio"]
+  },
+  {
+    number: 3150,
+    text: `¿La oración es una petición o una comunión y unidad?
+Cuando hablas contigo mismo, ¿con quién hablas en realidad?`,
+    source: "Ramesh Balsekar",
+    tags: ["silencio"]
+  },
+  {
+    number: 3151,
+    text: `Cortas una cabeza de la hidra de los problemas y crece otra.
+Golpea en el corazón.
+Yo, tú y el mundo somos originalmente imágenes en la consciencia.
+Antes de sanar el mundo, conoce a quien supuestamente va a sanarlo.`,
+    source: "Ramesh Balsekar",
+    tags: ["silencio"]
+  },
+  {
+    number: 3152,
+    text: `La iluminación no se adquiere ni se alcanza.
+Libera la casa del «yo» conceptual y entrará por sí sola cuando lo falso se vea como
+falso.`,
+    source: "Ramesh Balsekar",
+    tags: ["silencio"]
+  },
+  {
+    number: 3153,
+    text: `Comprende directamente y olvida enseguida.
+Las palabras son solo flechas hacia la consciencia,
+no una plataforma para nuevos conceptos.`,
+    source: "Ramesh Balsekar",
+    tags: ["silencio"]
+  },
+  {
+    number: 3154,
+    text: `Aceptaste la acusación de «nacimiento», que no experimentaste ni consentiste,
+y después aceptaste también la «muerte».
+Mira esta broma.`,
+    source: "Ramesh Balsekar",
+    tags: ["silencio"]
+  },
+  {
+    number: 3155,
+    text: `Una señal de progreso es perder por completo el interés en el progreso y la
+liberación, relajarse y renunciar a la voluntad personal.`,
+    source: "Ramesh Balsekar",
+    tags: ["silencio"]
+  },
+  {
+    number: 3156,
+    text: `El miedo a la muerte nace del deseo de perpetuar un «yo» ilusorio,
+separado de los demás.
+Lo que eres nunca nace ni muere.`,
+    source: "Ramesh Balsekar",
+    tags: ["silencio"]
+  },
+  {
+    number: 3157,
+    text: `El cuerpo sin consciencia es materia muerta, y la consciencia es su naturaleza,
+como el dulzor del azúcar.
+¿Dónde estás cuando la consciencia se retira al sueño profundo y no hay mundo para ti?`,
+    source: "Ramesh Balsekar",
+    tags: ["silencio"]
+  },
+  {
+    number: 3158,
+    text: `Detén el movimiento del pensamiento y el espacio,
+el tiempo y la dualidad entre observador y observado desaparecerán juntos.
+¿Qué queda cuando cesa la conceptualización y no hay nadie que experimente?`,
+    source: "Ramesh Balsekar",
+    tags: ["silencio"]
+  },
+  {
+    number: 3159,
+    text: `Presta atención a la sensación de «yo».
+¿Permanece igual o cambia?
+¿Qué nota esos cambios?`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"]
+  },
+  {
+    number: 3160,
+    text: `Durante la meditación, dirige la atención a quien medita.
+¿Quién está meditando ahora?`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"]
+  },
+  {
+    number: 3161,
+    text: `Permanece con la sensación «yo soy»,
+permitiendo que la atención se sumerja en esa misma sensación.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"]
+  },
+  {
+    number: 3162,
+    text: `Deja de lado por un tiempo todo lo que sabes de ti por los libros y las palabras de
+otros.
+¿Qué está disponible directamente ahora?`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"]
+  },
+  {
+    number: 3163,
+    text: `Ha surgido un pensamiento.
+Nota cómo aparece en la consciencia y cómo te lo apropias.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"]
+  },
+  {
+    number: 3164,
+    text: `Continúa con tus actividades.
+Al mismo tiempo, nota cómo se añade a las acciones que ocurren la sensación «esto lo
+hago yo».`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"]
+  },
+  {
+    number: 3165,
+    text: `Permanece sin intentar cambiar nada en tu presencia.
+Nota el esfuerzo mismo por convertirte en alguien diferente.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"]
+  },
+  {
+    number: 3166,
+    text: `Si todavía necesitas esfuerzo para no involucrarte en los pensamientos,
+vuelve con suavidad.
+Nota los momentos en que la no implicación ya ocurre por sí sola.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"]
+  },
+  {
+    number: 3167,
+    text: `Observa si has confundido el contenido del pensamiento actual contigo mismo.
+¿Qué queda cuando ese pensamiento pasa?`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"]
+  },
+  {
+    number: 3168,
+    text: `Antes de explorar otro concepto espiritual, averigua quién crees que eres ahora mismo.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"]
+  },
+  {
+    number: 3169,
+    text: `Deja de buscarte como algo que puedas mirar.
+Por un momento, simplemente sé tú mismo, sin crear una imagen.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"]
+  },
+  {
+    number: 3170,
+    text: `Cuando notes que el pensamiento te ha arrastrado,
+vuelve hacia aquello en lo que surgió toda esa corriente.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"]
+  },
+  {
+    number: 3171,
+    text: `Investiga la sensación de presencia misma.
+¿Hay momentos en que aparece, cambia o deja de notarse?`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"]
+  },
+  {
+    number: 3172,
+    text: `Conoces la fecha de nacimiento del cuerpo por lo que otros te han dicho.
+Distingue lo que has oído de lo que tú mismo has experimentado.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"]
+  },
+  {
+    number: 3173,
+    text: `Siéntate en silencio y permanece con el simple saber de tu existencia.
+Deja de lado por un tiempo la preocupación por lo que ocurre en el mundo.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"]
+  },
+  {
+    number: 3174,
+    text: `Observa que la sensación del cuerpo también aparece en la consciencia.
+Permanece con esa observación sin precipitarte a una conclusión.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"]
+  },
+  {
+    number: 3175,
+    text: `Lleva la atención del contenido de las experiencias a la consciencia misma,
+gracias a la cual se conocen.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"]
+  },
+  {
+    number: 3176,
+    text: `Ha surgido un sentimiento intenso.
+Obsérvalo como una experiencia e investiga la costumbre de decir enseguida «esto soy
+yo».`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"]
+  },
+  {
+    number: 3177,
+    text: `Deja de lado por un tiempo tu nombre y todas las etiquetas con las que te defines.
+¿Qué eres sin ellas?`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"]
+  },
+  {
+    number: 3178,
+    text: `Durante la práctica ocurrió algo inusual.
+Nota cómo de ello nace un pensamiento sobre tu propia importancia.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"]
+  },
+  {
+    number: 3179,
+    text: `Observa qué ocupa tu atención a lo largo del día.
+¿Vuelve a la indagación de ti mismo o solo comenta tareas y acontecimientos?`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"]
+  },
+  {
+    number: 3180,
+    text: `Observa qué temas desarrolla la mente de buena gana y cuáles evita.
+Investiga tu propia selectividad en la misma corriente de pensamientos.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silencio"]
   }
 ];

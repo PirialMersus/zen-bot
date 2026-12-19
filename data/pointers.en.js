@@ -21764,5 +21764,744 @@ the mind does not understand what habit you are developing.
 Set aside time for continuous relaxed abiding in awareness, until the state becomes light.`,
     source: "Want Clarity",
     tags: ['silence']
+  },
+  {
+    number: 3085,
+    text: `Notice what the body is doing right now.
+What is speech doing?
+What is the mind doing?
+And which of these things are you doing?`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3086,
+    text: `The body has a date of birth.
+How do you know that it is your date of birth?`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3087,
+    text: `The mind has already visited a dozen places.
+Have you gone anywhere?`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3088,
+    text: `First you think, “I am not That yet.”
+Then, “I am That already.”
+Try leaving both thoughts aside for a moment.`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3089,
+    text: `Everything you can examine has boundaries.
+What about that which is looking?`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3090,
+    text: `You say, “I cannot grasp it.”
+What makes you think you can grasp yourself?`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3091,
+    text: `While eating, try to notice the moment when “I am doing this” is added to the eating.`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3092,
+    text: `Man or woman?
+Before answering, look to see whether awareness itself has a gender.`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3093,
+    text: `Suppose you have managed to stop all thoughts.
+What in you has become purer as a result?`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3094,
+    text: `First you imagined yourself as a body.
+Now you imagine yourself as formless.
+Who are you without these images?`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3095,
+    text: `“Not this, not this” also applies to the barely perceptible emptiness where you so
+want to stop.`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3096,
+    text: `For a minute, leave aside everything you assume about yourself.
+What do you know about yourself for certain?`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3097,
+    text: `Hot water has cooled down.
+At what point did it stop being water?
+And who did you become when you calmed down?`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3098,
+    text: `As you walk from room to room, observe exactly what is moving.`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3099,
+    text: `Close your eyes.
+Where is the boundary between “inside” and “outside”?
+Open them.
+Can you see it now?`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3100,
+    text: `Put aside everything you know.
+Now leave the one who knows alone as well.`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3101,
+    text: `Right in the midst of meditation, find the one who is meditating.`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3102,
+    text: `Have you renounced everything?
+Now renounce the one who renounced it all.`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3103,
+    text: `Say, “I do not exist.”
+What disappeared apart from the sound of those words?`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3104,
+    text: `Let go of the mental image of the body.
+Now let go of the image of empty space you replaced it with.`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3105,
+    text: `Attention narrowed to a single point.
+Then it took in the whole room.
+What happened to awareness itself?`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3106,
+    text: `Look closely at how you cherish your non-attachment.`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3107,
+    text: `A desire has arisen.
+Notice whether restlessness necessarily comes with it.`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3108,
+    text: `Notice how you listen to someone you believe has nothing to teach you.`,
+    source: "Avadhuta Gita (adaptation)",
+    tags: ["silence"]
+  },
+  {
+    number: 3109,
+    text: `Where are you rushing right now, as though driven by an evil spirit?
+Show one place where you are not already present, inside or outside.`,
+    source: "Avadhuta Gita",
+    tags: ["silence"]
+  },
+  {
+    number: 3110,
+    text: `You say, “I am confused.”
+Who notices this confusion, and has anything changed in the one noticing it while it
+is there?`,
+    source: "Avadhuta Gita",
+    tags: ["silence"]
+  },
+  {
+    number: 3111,
+    text: `Imagine a broken pot.
+At what point did the space inside it join the space outside,
+and when had they been separated?`,
+    source: "Avadhuta Gita",
+    tags: ["silence"]
+  },
+  {
+    number: 3112,
+    text: `While defending nonduality or duality, look at whom you are arguing with.
+Which side does the one noticing the argument belong to?`,
+    source: "Avadhuta Gita",
+    tags: ["silence"]
+  },
+  {
+    number: 3113,
+    text: `Pour water into water.
+Now show where one ends and the other begins.
+What remains the same when matter and spirit are no longer distinguished?`,
+    source: "Avadhuta Gita",
+    tags: ["silence"]
+  },
+  {
+    number: 3114,
+    text: `You have not yet reflected on yourself or sat down to meditate as your teacher
+instructed.
+Yet you already know that you are.
+Where does this knowledge come from if not from space and time?`,
+    source: "Avadhuta Gita",
+    tags: ["silence"]
+  },
+  {
+    number: 3115,
+    text: `Look closely at the feeling that you are doing nothing.
+Who has claimed inaction and past and present actions as their own,
+and where is a body that would be yours or not yours?`,
+    source: "Avadhuta Gita",
+    tags: ["silence"]
+  },
+  {
+    number: 3116,
+    text: `Listen to your speech right now.
+What desire drives it?
+What remains in you when desires are uprooted and the omnipresent has gone nowhere?`,
+    source: "Avadhuta Gita",
+    tags: ["silence"]
+  },
+  {
+    number: 3117,
+    text: `Recall a scene that upset you and first stay within it, at the center of the emotions.
+Then notice the part of you outside it that simply observes the scene,
+and compare the two ways of experiencing it.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3118,
+    text: `When a thought appears, ask, “Where does this thought come from?”
+Notice the space before it, from which it arises.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3119,
+    text: `When a thought appears, ask, “To whom does this thought appear?”
+When the answer is “to me,” immediately ask, “Who is this me?”`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3120,
+    text: `Sit with your eyes closed and notice the fleeting “I”s —
+“I feel good,” “I do not like myself.”
+Then focus on the constant witnessing “I” that observes all these “I”s.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3121,
+    text: `Recall anger, notice its heat, shape, and boundaries in the body,
+and shift attention away from the reason you are angry.
+Be with it as energy rather than as the one who is angry.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3122,
+    text: `Notice your current desire, shift attention from the desired object to where you feel
+its pull in the body, and be with the desire itself as energy,
+without chasing the image in your mind.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3123,
+    text: `When a thought of chocolate or a snack arises,
+shift attention from the fantasy of food to the place of desire in your body.
+Put a small piece in your mouth and observe its taste and melting simply as energy.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3124,
+    text: `Imagine a deer in the middle of the room,
+then stop observing it and do not check whether it has disappeared.
+Notice how the question “Is it still here?”
+creates it again, just as attention sustains a thought or feeling.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3125,
+    text: `Notice a troubling emotion — sadness, anger, or hurt —
+and briefly call it “bad and unwanted,” feeling how it becomes denser.
+Then remove that label and simply observe it as energy.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3126,
+    text: `Choose a belief about yourself and notice it floating past.
+Then enter it, merging with it, and feel its heaviness and confinement.
+Step out as an observer and notice the difference — more lightness and space.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3127,
+    text: `Recall an automatic reaction that keeps recurring in your life,
+and observe the feelings, associations,
+and bodily reactions as though they were “happening to you.”
+Then deliberately create this thought, feeling,
+or memory yourself and regard what arises simply as energy.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3128,
+    text: `Imagine two opposing attitudes side by side —
+“I want to be like her” and “I want to be myself, not like her.”
+Enter each in turn, then stand between them, feel the conflict,
+and look at both as the same energy.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3129,
+    text: `Choose a feeling you are experiencing now, deliberately observe it,
+then enter it and be that feeling.
+Notice its size and shape, step out of this form as an observer,
+and feel how the experience has changed.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3130,
+    text: `Notice an old memory that often comes up — for example,
+your mother or father doing something to you — and observe its form.
+Then include the space around this image in awareness,
+as though looking at a small photograph on a large page,
+and notice it losing some of its charge.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3131,
+    text: `Look in the mirror and notice that the reflection has changed over time, while you,
+looking without memory, have remained unchanged.
+Where are you now — in time, outside it, or neither?`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3132,
+    text: `Notice yourself saying, “I have no time,” and replace “time” with “existence” —
+“I do not have enough existence.”
+What changes in your experience right now if the problem has no time in which to
+exist?`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3133,
+    text: `Recall an emotion and observe it right now, identifying its beginning,
+its most intense middle, and its end.
+Notice where the part of you that sees this remains as the emotion passes through
+time.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3134,
+    text: `Look at an object in the room, such as a chair,
+and draw attention back toward the back of your head,
+into the space before any thought or impression of the object.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3135,
+    text: `Walk around, looking at objects, people, thoughts,
+and emotions as though seeing them for the very first time.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3136,
+    text: `Quickly shift your gaze from one object in the room to another and find the space
+between the two objects.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3137,
+    text: `Listen to a word, a sentence, or any sound and focus on the space at its end,
+remaining in the silence after the sound.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3138,
+    text: `Feel the boundary of your skin as a solid mass, then the space inside and outside it,
+and experience everything as one and the same space.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3139,
+    text: `Close your eyes and direct attention in turn to the space above you, below you,
+to the right, to the left, and in front.
+Then feel it in all directions at once, inside and outside.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3140,
+    text: `Notice the two sides of your conflict and the space between them in which they float.
+Be each side in turn, then stand between them and merge with the space itself.
+See how both sides and the space turn out to be made of the same substance,
+and notice what happened to the conflict in this Einstein puzzle.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3141,
+    text: `Close your eyes and condense the emptiness before you into several bubbles of
+psychological and spiritual systems.
+Enter each in turn and stay within it, excluding the others.
+Then jump out, look at all the bubbles at once,
+and notice who turned emptiness into forms and dissolved them back again.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3142,
+    text: `Notice a passing thought and look around it for the one who thinks it.
+If no thinker can be found apart from thinking,
+stay with thinking itself and notice that the thinker is this thinking,
+so there is no separate thinker.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3143,
+    text: `Look at your hand, then soften your gaze and imagine it as particles floating in
+emptiness.
+Do the same with your body and the room around you.
+Who is looking at this emptiness if you too are made of it?`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3144,
+    text: `Point your index finger to where your head supposedly is and look carefully at what is
+actually there.
+Who is looking from there if there is no head there?`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3145,
+    text: `Close your eyes and imagine the world as a magician’s trick in which, for some reason,
+everything has turned out just this way.
+Then open your eyes and look around the room from this perspective.
+Notice the freedom when no one controls anything.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3146,
+    text: `Close your eyes and watch the parade of your desires from the outside,
+like a film on a screen.
+Then open your eyes, look at the people and objects around you,
+and imagine their deepest desire.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3147,
+    text: `Close your eyes and gently expand the feeling of your body, first to fill the room,
+then the house, the city, and the whole planet.
+Keep growing until you encompass the galaxy and the universe,
+and notice where the boundary of your body is now.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3148,
+    text: `Close your eyes and allow an image of a spiritual, religious,
+or political symbol to appear, noticing your feelings toward it.
+Then return to the empty space before that symbol arose and remain there.
+Repeat with another image.`,
+    source: "Stephen Wolinsky",
+    tags: ["silence"]
+  },
+  {
+    number: 3149,
+    text: `The only capital you are born with is consciousness —
+a reflection of the Absolute in the body, like the sun in a dewdrop.
+But the reflection of the sun is not the sun.`,
+    source: "Ramesh Balsekar",
+    tags: ["silence"]
+  },
+  {
+    number: 3150,
+    text: `Is prayer a request for something, or communion and unity?
+When you speak to yourself, whom are you really speaking to?`,
+    source: "Ramesh Balsekar",
+    tags: ["silence"]
+  },
+  {
+    number: 3151,
+    text: `Cut off one head of the hydra of problems and another grows back.
+Strike at its heart.
+I, you, and the world are originally images in consciousness.
+Before healing the world, know the one who supposedly intends to heal it.`,
+    source: "Ramesh Balsekar",
+    tags: ["silence"]
+  },
+  {
+    number: 3152,
+    text: `Enlightenment is neither acquired nor attained.
+Clear the house of the conceptual “I,” and it will enter on its own when the false is
+seen as false.`,
+    source: "Ramesh Balsekar",
+    tags: ["silence"]
+  },
+  {
+    number: 3153,
+    text: `Understand directly and immediately let go.
+Words are merely arrows pointing toward consciousness,
+not a platform for new concepts.`,
+    source: "Ramesh Balsekar",
+    tags: ["silence"]
+  },
+  {
+    number: 3154,
+    text: `You accepted the charge of “birth,” which you neither experienced nor consented to,
+and then accepted “death” as well.
+Look at this joke.`,
+    source: "Ramesh Balsekar",
+    tags: ["silence"]
+  },
+  {
+    number: 3155,
+    text: `A sign of progress is the complete loss of interest in progress and liberation,
+relaxation, and relinquishing personal volition.`,
+    source: "Ramesh Balsekar",
+    tags: ["silence"]
+  },
+  {
+    number: 3156,
+    text: `Fear of death arises from the wish to perpetuate an illusory “I,” separate from
+others.
+What you are is never born and never dies.`,
+    source: "Ramesh Balsekar",
+    tags: ["silence"]
+  },
+  {
+    number: 3157,
+    text: `A body without consciousness is dead matter, and consciousness is its nature,
+like the sweetness of sugar.
+Where are you when consciousness recedes into deep sleep and there is no world for
+you?`,
+    source: "Ramesh Balsekar",
+    tags: ["silence"]
+  },
+  {
+    number: 3158,
+    text: `Stop the movement of thought, and space, time,
+and the duality of observer and observed disappear together.
+What remains when conceptualization ceases and there is no one to experience?`,
+    source: "Ramesh Balsekar",
+    tags: ["silence"]
+  },
+  {
+    number: 3159,
+    text: `Pay attention to the sense of “I.”
+Does it remain unchanged, or does it change?
+What notices these changes?`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silence"]
+  },
+  {
+    number: 3160,
+    text: `During meditation, direct attention to the meditator.
+Who is meditating right now?`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silence"]
+  },
+  {
+    number: 3161,
+    text: `Stay with the feeling “I am,” allowing attention to sink into the feeling itself.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silence"]
+  },
+  {
+    number: 3162,
+    text: `For a while, set aside everything you know about yourself from books and other
+people’s words.
+What is directly available now?`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silence"]
+  },
+  {
+    number: 3163,
+    text: `A thought has arisen.
+Notice its appearance in consciousness and how you claim it as your own.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silence"]
+  },
+  {
+    number: 3164,
+    text: `Continue with your activities.
+At the same time, notice how the feeling “I am doing this” is added to the actions
+taking place.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silence"]
+  },
+  {
+    number: 3165,
+    text: `Remain without trying to change anything about your presence.
+Notice the very effort to become someone different.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silence"]
+  },
+  {
+    number: 3166,
+    text: `If it still takes effort not to get involved in thoughts, gently return.
+Notice the moments when non-involvement is already happening on its own.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silence"]
+  },
+  {
+    number: 3167,
+    text: `Look to see whether you have mistaken the content of the current thought for yourself.
+What remains when that thought passes?`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silence"]
+  },
+  {
+    number: 3168,
+    text: `Before exploring yet another spiritual concept,
+find out who you take yourself to be right now.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silence"]
+  },
+  {
+    number: 3169,
+    text: `Stop looking for yourself as something you can look at.
+For a moment, simply be yourself, without creating an image.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silence"]
+  },
+  {
+    number: 3170,
+    text: `When you notice that thinking has carried you away,
+turn toward that in which this whole stream arose.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silence"]
+  },
+  {
+    number: 3171,
+    text: `Investigate the sense of presence itself.
+Are there moments when it appears, changes, or stops being noticed?`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silence"]
+  },
+  {
+    number: 3172,
+    text: `You know the body’s date of birth from what others have told you.
+Distinguish what you have heard from what you have experienced yourself.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silence"]
+  },
+  {
+    number: 3173,
+    text: `Sit quietly and remain with the simple knowing of your existence.
+For a while, set aside concern about what is happening in the world.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silence"]
+  },
+  {
+    number: 3174,
+    text: `Notice that the feeling of the body also appears in consciousness.
+Stay with this observation without rushing to a conclusion.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silence"]
+  },
+  {
+    number: 3175,
+    text: `Shift attention from the content of experiences to consciousness itself,
+through which they are known.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silence"]
+  },
+  {
+    number: 3176,
+    text: `A strong feeling has arisen.
+Notice it as an experience and investigate the habit of immediately saying,
+“This is me.”`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silence"]
+  },
+  {
+    number: 3177,
+    text: `For a while, put aside your name and every label you give yourself.
+What are you without them?`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silence"]
+  },
+  {
+    number: 3178,
+    text: `Something unusual happened during practice.
+Notice how this gives rise to a thought of your own importance.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silence"]
+  },
+  {
+    number: 3179,
+    text: `Observe what occupies your attention throughout the day.
+Does it return to self-inquiry, or only discuss tasks and events?`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silence"]
+  },
+  {
+    number: 3180,
+    text: `Look at which topics the mind readily develops and which it avoids.
+Investigate your own selectivity right within the stream of thoughts.`,
+    source: "Nisargadatta Maharaj",
+    tags: ["silence"]
   }
 ];
