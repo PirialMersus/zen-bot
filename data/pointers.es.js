@@ -22508,5 +22508,244 @@ Nota cómo de ello nace un pensamiento sobre tu propia importancia.`,
 Investiga tu propia selectividad en la misma corriente de pensamientos.`,
     source: "Nisargadatta Maharaj",
     tags: ["silencio"]
+  },
+  {
+    number: 3181,
+    text: `No eres el centro del universo.
+Eres solo un desapego inquebrantable, un bien inmueble transparente a través del cual pasa la corriente llamada vida.
+Siéntela sin involucrarte en ella ni dejarte llevar por ella.
+Confía en ella permaneciendo intacto ante ella.`,
+    source: "Quiero Claridad",
+    tags: ["silencio"]
+  },
+  {
+    number: 3182,
+    text: `Pon la verdad por encima del confort, la felicidad y la imagen de «buena persona espiritual».`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3183,
+    text: `Pregúntate honestamente si estás dispuesto a perderlo todo, incluyéndote a ti mismo.
+Si no, llámalo por su nombre: por ahora, estás jugando a la espiritualidad.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3184,
+    text: `Deja de mejorar el sueño.
+El trabajo sobre ti mismo, una vida mejor y mejores relaciones solo amueblan el sueño.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3185,
+    text: `Trabaja con lo concreto: con este miedo, este resentimiento, este deseo.
+Las elucubraciones generales te llevan por otro camino.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3186,
+    text: `Ve hacia donde da miedo.
+El miedo muestra qué es exactamente lo que proteges.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3187,
+    text: `Pregunta: «¿Qué me amenaza?
+¿Y quién es este “yo” que está amenazado?»`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3188,
+    text: `No adormezcas el dolor con técnicas y rituales.
+Lleva información.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3189,
+    text: `Observa cómo esquivas: pospones, te distraes, esperas el ánimo adecuado.
+El trabajo está exactamente ahí.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3190,
+    text: `Encuentra en ti el “quiero” más fuerte y pregunta qué esperas en realidad cuando se cumpla.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3191,
+    text: `Elige una creencia en la que se apoya tu vida y pregunta: «¿Lo verifiqué o me lo dijeron?»`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3192,
+    text: `No sustituyas una creencia por otra.
+Cambiar de religión significa cambiar de disfraz.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3193,
+    text: `No crees una nueva identidad: la de «buscador» o la de «despierto».`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3194,
+    text: `Duda incluso de ese “yo” que está practicando ahora.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3195,
+    text: `Llama a las cosas por palabras simples.
+Si no puedes explicarlo sin «energías» y «vibraciones», no lo entiendes.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3196,
+    text: `No confundas la experiencia con la verdad.
+La experiencia más intensa sigue siendo una experiencia.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3197,
+    text: `Siéntate en silencio y mira qué surge cuando no estás con nada ni con nadie.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3198,
+    text: `No huyas del aburrimiento.
+Déjalo ser y mira qué hay detrás de él.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3199,
+    text: `Asume la responsabilidad completa de tu vida, sin remitirte al pasado, al destino ni a las circunstancias.
+Comprueba qué te ocurre a partir de eso.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3200,
+    text: `Pregunta por cada identidad: ¿puedo perderla?
+Si puedes perderla, no eres tú.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3201,
+    text: `Observa cada «ser mejor, más sabio, más libre».
+Es movimiento dentro del sueño.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3202,
+    text: `No hagas del despertar una meta que se pueda alcanzar.
+Quien alcanza es precisamente lo que debe irse.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3203,
+    text: `Soporta la ausencia de respuesta.
+No tapes el vacío con la primera idea que aparezca.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3204,
+    text: `Si la misma pregunta vuelve una y otra vez, no has llegado a la raíz.
+Ve más profundo.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3205,
+    text: `Detente y pregunta: «¿Qué estoy haciendo ahora para no mirar lo principal?»`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3206,
+    text: `Pregunta: «¿Qué no quiero ver aquí?» y mira exactamente ahí.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3207,
+    text: `Pregunta: «¿Para qué necesito este conocimiento?
+¿Qué haré con él, además de sentirme avanzado?»`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3208,
+    text: `Deja de coleccionar libros, técnicas, experiencias y estatus.
+Elige uno y recórrelo hasta el final.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3209,
+    text: `No esperes que alguien haga el trabajo por ti.
+Es imposible.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3210,
+    text: `Observa que incluso ahora, mientras lees esto, estás buscando alivio.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3211,
+    text: `Toma el pensamiento más vergonzoso sobre ti mismo y míralo directamente.
+No lo justifiques ni lo suavices.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3212,
+    text: `Di en voz alta «No sé» sobre lo más importante de tu vida.
+Mira qué se resiste en ti.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3213,
+    text: `Pregunta: «¿Qué hay en mi vida que se sostiene solo en el hábito de creer?»`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3214,
+    text: `Observa el momento en que empiezas a explicarte por qué no conviene seguir excavando.
+Eso es un muro.
+Ve hacia él.`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
+  },
+  {
+    number: 3215,
+    text: `La decepción también es un puntero.
+Significa que esperabas algo concreto.
+¿Qué?`,
+    source: "Jed McKenna",
+    tags: ["silencio"]
   }
 ];

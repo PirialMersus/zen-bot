@@ -22503,5 +22503,244 @@ Does it return to self-inquiry, or only discuss tasks and events?`,
 Investigate your own selectivity right within the stream of thoughts.`,
     source: "Nisargadatta Maharaj",
     tags: ["silence"]
+  },
+  {
+    number: 3181,
+    text: `You are not the center of the universe.
+You are only unshakeable detachment, transparent real estate through which the stream called life passes.
+Feel it without getting involved in it or being carried away by it.
+Trust it, while remaining untouched by it.`,
+    source: "Want Clarity",
+    tags: ["silence"]
+  },
+  {
+    number: 3182,
+    text: `Put truth above comfort, happiness, and the image of a “good spiritual person”.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3183,
+    text: `Honestly ask yourself: are you willing to lose everything, including yourself?
+If not, call it by its name: for now, you are playing at spirituality.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3184,
+    text: `Stop trying to improve the dream.
+Self-improvement, a better life, and better relationships only furnish the dream.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3185,
+    text: `Work with the specific: this fear, this resentment, this desire.
+General theorizing takes you off course.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3186,
+    text: `Go where it is frightening.
+Fear shows you exactly what you are protecting.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3187,
+    text: `Ask: “What is threatening me?
+And who is this ‘I’ that is threatened?”`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3188,
+    text: `Do not numb pain with techniques and rituals.
+It carries information.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3189,
+    text: `Notice how you evade: you procrastinate, get distracted, wait for the mood.
+The work is exactly there.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3190,
+    text: `Find your strongest “I want” and ask what you are really expecting when it is fulfilled.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3191,
+    text: `Choose one belief your life rests on and ask: “Did I verify this, or was I told it?”`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3192,
+    text: `Do not replace one belief with another.
+Changing religion means changing costume.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3193,
+    text: `Do not create a new identity — the “seeker” or the “awakening one”.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3194,
+    text: `Doubt even the “I” that is practicing right now.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3195,
+    text: `Call things by simple words.
+If you cannot explain it without “energies” and “vibrations”, you do not understand it.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3196,
+    text: `Do not confuse experience with truth.
+The brightest experience remains an experience.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3197,
+    text: `Sit in silence and see what arises when you are with nothing and no one.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3198,
+    text: `Do not run away from boredom.
+Let it be, and see what is behind it.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3199,
+    text: `Take full responsibility for your life, with no appeals to the past, fate, or circumstances.
+Check what happens to you from this.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3200,
+    text: `For each identity, ask: can I lose it?
+If yes, it is not you.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3201,
+    text: `Notice every “become better, wiser, freer”.
+That is movement inside the dream.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3202,
+    text: `Do not make awakening a goal that can be achieved.
+The one who achieves is exactly what must go.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3203,
+    text: `Endure the absence of an answer.
+Do not plug the emptiness with the first idea that comes along.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3204,
+    text: `If the same question keeps returning, you have not reached the root.
+Go deeper.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3205,
+    text: `Stop and ask: “What am I doing right now so as not to look at the main thing?”`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3206,
+    text: `Ask: “What do I not want to see here?” — and look exactly there.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3207,
+    text: `Ask: “Why do I need this knowledge?
+What will I do with it, besides feel advanced?”`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3208,
+    text: `Stop collecting books, techniques, experiences, and status.
+Choose one and follow it through to the end.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3209,
+    text: `Do not wait for someone else to do the work for you.
+It is impossible.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3210,
+    text: `Notice that even now, while you are reading this, you are looking for relief.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3211,
+    text: `Take the most shameful thought about yourself and look at it directly.
+Do not justify it or soften it.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3212,
+    text: `Say out loud, “I don’t know,” about the most important thing in your life.
+See what resists in you.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3213,
+    text: `Ask: “What in my life rests only on the habit of believing?”`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3214,
+    text: `Notice the moment you start explaining to yourself why you should not dig further.
+That is the wall.
+Go into it.`,
+    source: "Jed McKenna",
+    tags: ["silence"]
+  },
+  {
+    number: 3215,
+    text: `Disappointment is also a pointer.
+It means you were expecting something specific.
+What?`,
+    source: "Jed McKenna",
+    tags: ["silence"]
   }
 ];
