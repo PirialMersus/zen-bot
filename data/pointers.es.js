@@ -22747,5 +22747,15 @@ Significa que esperabas algo concreto.
 ¿Qué?`,
     source: "Jed McKenna",
     tags: ["silencio"]
+  },
+  {
+    number: 3216,
+    text: `Recuerda:
+No eres el centro del universo.
+Eres tan solo un desapego inquebrantable, la quietud transparente a través de la cual fluye esa corriente llamada vida.
+Siente su fluir sin enredarte en ella ni dejarte arrastrar.
+Confía en ella y deja que pase sin que te altere.`,
+    source: "Quiero Claridad",
+    tags: ["silencio"]
   }
 ];

@@ -22742,5 +22742,15 @@ It means you were expecting something specific.
 What?`,
     source: "Jed McKenna",
     tags: ["silence"]
+  },
+  {
+    number: 3216,
+    text: `Remember:
+You are not the center of the universe.
+You are simply unwavering detachment, the transparent stillness through which the river of life flows.
+Feel its current without getting caught up in it or swept away by it.
+Trust it and remain untouched by it.`,
+    source: "Want Clarity",
+    tags: ["stillness"]
   }
 ];
