@@ -5,6 +5,7 @@ import { buildReminderPointerInlineKeyboard } from '../keyboard/pointers.js';
 import { buildAutoDeleteKeepKeyboard } from '../keyboard/reminders.js';
 import { registerDeletionTimer } from './deletionTimers.js';
 import { escapeHtml } from '../utils/escapeHtml.js';
+import { BIRTHDAY_PUSH_TITLES } from '../constants/birthdayGreetings.js';
 
 export const getDeleteAfterSeconds = (reminder) => {
   return reminder.deleteAfterSeconds ?? null;
@@ -172,16 +173,32 @@ export const deliverReminder = async ({
     ? buildAutoDeleteKeepKeyboard(deleteAfterSeconds, userLanguage)
     : null;
 
-  const sentMessage = await bot.telegram.sendMessage(
-    reminder.chatId,
-    escapeHtml(messageText),
-    {
-      parse_mode: 'HTML',
-      ...(keepKeyboard || {})
-    }
-  );
+  const sentMessage = await bot.telegram.sendMessage(reminder.chatId, escapeHtml(messageText), {
+    parse_mode: 'HTML',
+    ...(keepKeyboard || {})
+  });
 
   scheduleMessageDeletion(bot, reminder.chatId, sentMessage?.message_id, deleteAfterSeconds);
+};
+
+/**
+ * Sends a single plain-text birthday greeting over the regular transport:
+ * the app push channel when configured and tokens exist, Telegram otherwise.
+ * Resolves `true` when delivered, `false` when the request definitely did
+ * not go out (push returned false). Telegram/API/network failures throw and
+ * are classified by the caller.
+ */
+export const deliverBirthdayGreeting = async ({ bot, user, text, language }) => {
+  const useApp = user?.notificationChannel === 'app' && user?.pushTokens?.length > 0;
+
+  if (useApp) {
+    const title = BIRTHDAY_PUSH_TITLES[language] || BIRTHDAY_PUSH_TITLES.ru;
+    const pushResult = await sendPushNotification(user.pushTokens, text, null, title);
+    return pushResult !== false;
+  }
+
+  await bot.telegram.sendMessage(user.telegramId, text);
+  return true;
 };
 
 export const handleDeliveryError = async ({ error, reminder }) => {

@@ -50,6 +50,7 @@ export const handleReminders = async (ctx) => {
   ctx.session.reminderStep = null;
   ctx.session.creatingReminder = null;
   ctx.session.isSettingCustomQuietHours = null;
+  ctx.session.isSettingBirthday = null;
   const userLanguage = await resolveUserLanguage(ctx);
   const texts = getTexts(userLanguage);
   await ctx.reply(texts.MENU.REMINDERS, getRemindersKeyboard(userLanguage));

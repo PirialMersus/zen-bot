@@ -6,6 +6,7 @@ import { resolveUserLanguage, invalidateUserCache } from '../../middlewares/acti
 import { suppressExpectedError } from '../../utils/logger.js';
 
 export const handleLanguageMenu = async (ctx) => {
+  if (ctx.session) ctx.session.isSettingBirthday = null;
   const userLanguage = await resolveUserLanguage(ctx);
   const texts = getTexts(userLanguage);
 

@@ -7,6 +7,7 @@ import { renderSettings } from './general.js';
 import { suppressExpectedError } from '../../utils/logger.js';
 
 export const handleTimezoneMenu = async (ctx) => {
+  if (ctx.session) ctx.session.isSettingBirthday = null;
   const userLanguage = await resolveUserLanguage(ctx);
   const texts = getTexts(userLanguage);
   await ctx.answerCbQuery().catch(suppressExpectedError);

@@ -62,7 +62,11 @@ import {
   handleTimezoneRegion,
   handleTimezoneSet,
   handleLanguageMenu,
-  handleLanguageSet
+  handleLanguageSet,
+  handleBirthdayMenu,
+  handleBirthdayInputPrompt,
+  handleBirthdayDelete,
+  handleBirthdayInput
 } from './handlers/settings/index.js';
 import { mainKeyboard } from './keyboard/main.js';
 import { getSupportInlineKeyboard } from './keyboard/support.js';
@@ -183,6 +187,9 @@ bot.action('reminder:list', handleReminderListCallback);
 bot.action(/^reminder:view:/, handleViewReminder);
 
 bot.action('settings:quiet_toggle', handleQuietToggle);
+bot.action('settings:birthday', handleBirthdayMenu);
+bot.action('settings:birthday:set', handleBirthdayInputPrompt);
+bot.action('settings:birthday:delete', handleBirthdayDelete);
 
 bot.action('settings:back', async (ctx) => {
   const userLanguage = await resolveUserLanguage(ctx);
@@ -269,6 +276,7 @@ bot.on('text', async (ctx) => {
   if (await handleFeedbackMessage(ctx)) return;
   if (await handleAdminBroadcastMessage(ctx)) return;
   if (await handleQuietHoursCustomInput(ctx)) return;
+  if (await handleBirthdayInput(ctx)) return;
   if (await handleDeleteAfterInput(ctx)) return;
   if (await handleIntervalInput(ctx)) return;
   if (await handleAdminGetPointerByNumber(ctx)) return;

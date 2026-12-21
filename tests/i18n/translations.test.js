@@ -33,8 +33,20 @@ import { PointerEn, PointerEs } from '../../src/models/Pointer.js';
 import Reminder from '../../src/models/Reminder.js';
 import User from '../../src/models/User.js';
 import { createMockContext } from '../helpers/mockContext.js';
+import { BIRTHDAY_GREETINGS } from '../../src/constants/birthdayGreetings.js';
 
 describe('Покрытие всех переводов и целостность мультиязычности (i18n Coverage)', () => {
+  it('должен содержать восемь разных непустых поздравлений на каждом языке', () => {
+    expect(BIRTHDAY_GREETINGS).toHaveLength(8);
+    for (const language of ['ru', 'en', 'uk', 'es']) {
+      const localizedTexts = BIRTHDAY_GREETINGS.map((greeting) => greeting[language]);
+      expect(
+        localizedTexts.every((text) => typeof text === 'string' && text.trim().length > 0)
+      ).toBe(true);
+      expect(new Set(localizedTexts).size).toBe(8);
+    }
+  });
+
   it('должен гарантировать полную симметрию ключей в TEXTS между ru и en', () => {
     const collectObjectLeafKeys = (sourceObject, currentPrefix = '') => {
       let accumulatedKeyPaths = [];

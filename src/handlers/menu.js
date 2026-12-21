@@ -37,6 +37,7 @@ export const handleStart = async (ctx) => {
   ctx.session.reminderStep = null;
   ctx.session.creatingReminder = null;
   ctx.session.isSettingCustomQuietHours = null;
+  ctx.session.isSettingBirthday = null;
   ctx.session.isWaitingForSearchQuery = false;
   ctx.session.searchLanguage = null;
   ctx.session.lastFailedSearchQuery = null;
@@ -79,10 +80,25 @@ export const handleStart = async (ctx) => {
   const currentLanguageDisplayName =
     LOCALIZED_LANGUAGE_NAMES[userLanguage] || LOCALIZED_LANGUAGE_NAMES.ru;
 
-  const timezoneOnboardingKeyboard = Markup.inlineKeyboard([
+  const onboardingKeyboardRows = [
     [Markup.button.callback(texts.MENU.ONBOARDING_TIMEZONE_BUTTON, 'settings:timezone')],
     [Markup.button.callback(texts.MENU.ONBOARDING_LANGUAGE_BUTTON, 'settings:language')]
-  ]);
+  ];
+
+  const shouldOfferBirthday =
+    ctx.state?.isNewUser === true &&
+    ctx.chat?.type === 'private' &&
+    !startPayload &&
+    ctx.state?.birthdaySync?.status === 'ok' &&
+    !ctx.state.birthdaySync.monthDay;
+
+  if (shouldOfferBirthday) {
+    onboardingKeyboardRows.push([
+      Markup.button.callback(texts.MENU.ONBOARDING_BIRTHDAY_BUTTON, 'settings:birthday:set')
+    ]);
+  }
+
+  const timezoneOnboardingKeyboard = Markup.inlineKeyboard(onboardingKeyboardRows);
 
   await ctx
     .reply(

@@ -2,8 +2,13 @@ import Activity from '../models/Activity.js';
 import User from '../models/User.js';
 import { escapeHtml } from '../utils/escapeHtml.js';
 import { isAdministratorUser } from '../utils/admin.js';
-import { SUPPORTED_LANGUAGES, DEFAULT_LANGUAGE, LOCALIZED_LANGUAGE_NAMES } from '../constants/languages.js';
+import {
+  SUPPORTED_LANGUAGES,
+  DEFAULT_LANGUAGE,
+  LOCALIZED_LANGUAGE_NAMES
+} from '../constants/languages.js';
 import { logError, suppressExpectedError } from '../utils/logger.js';
+import { syncBirthdayFromTelegram, isBirthdaySyncDue } from '../services/birthdaySync.js';
 
 const defaultFallbackLanguage = DEFAULT_LANGUAGE;
 const userCache = new Map();
@@ -104,9 +109,7 @@ const notifyAdministratorAboutNewUser = async (ctx, telegramId) => {
     }
   ]).catch(() => []);
 
-  const languageStatsMap = new Map(
-    userCountsByLanguage.map((item) => [item._id, item.count])
-  );
+  const languageStatsMap = new Map(userCountsByLanguage.map((item) => [item._id, item.count]));
 
   const formattedLanguageBreakdown = SUPPORTED_LANGUAGES.map((langCode) => {
     const languageLabel = LOCALIZED_LANGUAGE_NAMES[langCode] || langCode;
@@ -132,6 +135,36 @@ const notifyAdministratorAboutNewUser = async (ctx, telegramId) => {
         parse_mode: 'HTML'
       })
       .catch(suppressExpectedError);
+  }
+};
+
+const maybeSyncBirthdayFromTelegram = async (ctx, { telegramId, existingUserRecord, now }) => {
+  if (ctx.chat?.type !== 'private') return null;
+  if (typeof ctx.telegram?.getChat !== 'function') return null;
+
+  const birthday = existingUserRecord?.birthday;
+  if (birthday?.source === 'manual' || birthday?.source === 'deleted') {
+    return { status: 'skipped', monthDay: birthday.monthDay || null, reason: birthday.source };
+  }
+  if (!isBirthdaySyncDue(existingUserRecord, now, ctx.state?.isNewUser === true)) {
+    return { status: 'skipped', monthDay: birthday?.monthDay || null, reason: 'not_due' };
+  }
+
+  try {
+    return await syncBirthdayFromTelegram({
+      getChat: (chatId) => ctx.telegram.getChat(chatId),
+      telegramId,
+      now
+    });
+  } catch (syncError) {
+    logError(syncError, { context: 'BIRTHDAY_SYNC_MIDDLEWARE_ERROR', telegramId });
+    return {
+      status: 'error',
+      monthDay: null,
+      previousMonthDay: null,
+      retryAfterMs: null,
+      reason: 'middleware_error'
+    };
   }
 };
 
@@ -174,7 +207,7 @@ export const activityMiddleware = async (ctx, next) => {
     isBrandNewUser || currentTimeMs - lastActivityTimestamp >= ACTIVITY_UPDATE_INTERVAL_MS;
 
   if (shouldUpdateDatabaseActivity) {
-    await User.updateOne(
+    const upsertResult = await User.updateOne(
       { telegramId: numericTelegramId },
       {
         $set: {
@@ -190,7 +223,10 @@ export const activityMiddleware = async (ctx, next) => {
       { upsert: true }
     ).catch((error) => {
       logError(error, { context: 'USER_ACTIVITY_UPSERT' });
+      return null;
     });
+
+    ctx.state.isNewUser = upsertResult?.upsertedCount === 1;
 
     if (userCache.size >= MAX_USER_CACHE_CAPACITY) {
       pruneExpiredUserCacheEntries(currentTimeMs);
@@ -208,6 +244,16 @@ export const activityMiddleware = async (ctx, next) => {
 
     if (isBrandNewUser) {
       await notifyAdministratorAboutNewUser(ctx, numericTelegramId);
+    }
+
+    const birthdaySyncResult = await maybeSyncBirthdayFromTelegram(ctx, {
+      telegramId: numericTelegramId,
+      existingUserRecord,
+      now
+    });
+    ctx.state.birthdaySync = birthdaySyncResult;
+    if (birthdaySyncResult && birthdaySyncResult.status !== 'skipped') {
+      invalidateUserCache(numericTelegramId);
     }
   } else if (!cachedEntry) {
     if (userCache.size >= MAX_USER_CACHE_CAPACITY) {

@@ -25,6 +25,7 @@ import { escapeHtml } from '../utils/escapeHtml.js';
 import { isNavigationButton } from '../utils/navigation.js';
 import { handleReminderText, REMINDER_STEP } from './reminders.js';
 import { suppressExpectedError } from '../utils/logger.js';
+import { clearConflictingInputModes, hasConflictingBirthdayInput } from '../utils/inputModes.js';
 
 export { buildPointerInlineKeyboard };
 
@@ -82,6 +83,7 @@ export const handlePointersMenu = async (ctx) => {
   ctx.session.reminderStep = null;
   ctx.session.creatingReminder = null;
   ctx.session.isSettingCustomQuietHours = null;
+  ctx.session.isSettingBirthday = null;
   const userLanguage = await resolveUserLanguage(ctx);
   const texts = getTexts(userLanguage);
   await ctx.reply(texts.POINTERS.MENU_LABEL, getPointersMenuKeyboard(userLanguage));
@@ -548,6 +550,8 @@ export const handlePointerToMenu = async (ctx) => {
 };
 
 export const executePointersSearch = async (ctx, searchPhrase, targetLanguage) => {
+  ctx.session ??= {};
+  clearConflictingInputModes(ctx, 'isWaitingForSearchQuery');
   const portionSizeLimit = 5;
   const texts = getTexts(targetLanguage);
 
@@ -570,9 +574,7 @@ export const executePointersSearch = async (ctx, searchPhrase, targetLanguage) =
 
     await ctx.reply(
       notFoundMessage,
-      Markup.inlineKeyboard([
-        [Markup.button.callback(texts.SEARCH.CANCEL_BUTTON, 'search:cancel')]
-      ])
+      Markup.inlineKeyboard([[Markup.button.callback(texts.SEARCH.CANCEL_BUTTON, 'search:cancel')]])
     );
     return true;
   }
@@ -621,6 +623,9 @@ export const executePointersSearch = async (ctx, searchPhrase, targetLanguage) =
 };
 
 export const handleSearchPointers = async (ctx) => {
+  ctx.session ??= {};
+  clearConflictingInputModes(ctx, 'isWaitingForSearchQuery');
+
   const rawIncomingMessageText = ctx.message?.text || '';
   const trimmedLowerCasedText = rawIncomingMessageText.trim().toLowerCase();
 
@@ -658,6 +663,12 @@ export const handleSearchPointers = async (ctx) => {
 
 export const handleSearchQueryInput = async (ctx) => {
   if (!ctx.session?.isWaitingForSearchQuery) return false;
+  if (hasConflictingBirthdayInput(ctx)) {
+    ctx.session.isWaitingForSearchQuery = false;
+    ctx.session.searchLanguage = null;
+    ctx.session.lastFailedSearchQuery = null;
+    return false;
+  }
 
   const rawInputText = ctx.message?.text?.trim() || '';
   if (!rawInputText) return false;

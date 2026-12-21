@@ -6,6 +6,7 @@ import { registerBotCommands } from '../../src/bot.js';
 import { REMINDER_STEP } from '../../src/handlers/reminders.js';
 import { createMockContext } from '../helpers/mockContext.js';
 import User from '../../src/models/User.js';
+import { activityMiddleware, clearUserCache } from '../../src/middlewares/activity.js';
 
 describe('Главное меню и навигация', () => {
   it('должен отправлять приветственное сообщение и карточку онбординга часового пояса при вызове handleStart без параметров', async () => {
@@ -177,5 +178,119 @@ describe('Главное меню и навигация', () => {
       ],
       { language_code: 'es' }
     );
+  });
+
+  it('добавляет кнопку дня рождения только при первом обычном /start нового пользователя без даты', async () => {
+    const mockContext = createMockContext({ userId: 77880001 });
+    mockContext.state = {
+      isNewUser: true,
+      birthdaySync: { status: 'ok', monthDay: null }
+    };
+
+    await handleStart(mockContext);
+
+    expect(mockContext.reply).toHaveBeenCalledTimes(2);
+    const onboardingKeyboard = mockContext.reply.mock.calls[1][1].reply_markup.inline_keyboard;
+    expect(onboardingKeyboard).toHaveLength(3);
+    expect(onboardingKeyboard[2][0].text).toBe('🎂 Указать день рождения');
+    expect(onboardingKeyboard[2][0].callback_data).toBe('settings:birthday:set');
+  });
+
+  it('не добавляет кнопку дня рождения при известной дате из Telegram', async () => {
+    const mockContext = createMockContext({ userId: 77880002 });
+    mockContext.state = {
+      isNewUser: true,
+      birthdaySync: { status: 'ok', monthDay: '09-05' }
+    };
+
+    await handleStart(mockContext);
+
+    const onboardingKeyboard = mockContext.reply.mock.calls[1][1].reply_markup.inline_keyboard;
+    expect(onboardingKeyboard).toHaveLength(2);
+  });
+
+  it('не добавляет кнопку дня рождения при ошибке проверки профиля', async () => {
+    const mockContext = createMockContext({ userId: 77880003 });
+    mockContext.state = {
+      isNewUser: true,
+      birthdaySync: { status: 'error', monthDay: null }
+    };
+
+    await handleStart(mockContext);
+
+    const onboardingKeyboard = mockContext.reply.mock.calls[1][1].reply_markup.inline_keyboard;
+    expect(onboardingKeyboard).toHaveLength(2);
+  });
+
+  it('не добавляет кнопку дня рождения при повторном /start существующего пользователя', async () => {
+    const mockContext = createMockContext({ userId: 77880004 });
+    mockContext.state = {
+      isNewUser: false,
+      birthdaySync: { status: 'skipped', monthDay: null, reason: 'never_checked' }
+    };
+
+    await handleStart(mockContext);
+
+    const onboardingKeyboard = mockContext.reply.mock.calls[1][1].reply_markup.inline_keyboard;
+    expect(onboardingKeyboard).toHaveLength(2);
+  });
+
+  it('не добавляет кнопку дня рождения при /start getcode', async () => {
+    const mockContext = createMockContext({ userId: 77880005 });
+    mockContext.state = {
+      isNewUser: true,
+      birthdaySync: { status: 'ok', monthDay: null }
+    };
+    mockContext.startPayload = 'getcode';
+
+    await handleStart(mockContext);
+
+    const allReplyOptions = JSON.stringify(mockContext.reply.mock.calls);
+    expect(allReplyOptions).not.toContain('settings:birthday:set');
+  });
+
+  it('показывает кнопку при настоящем первом /start нового пользователя после проверки профиля без даты', async () => {
+    clearUserCache();
+    const mockContext = createMockContext({ userId: 77880006 });
+    mockContext.telegram.getChat = vi.fn().mockResolvedValue({});
+    const nextFunction = vi.fn().mockResolvedValue();
+
+    await activityMiddleware(mockContext, nextFunction);
+
+    expect(mockContext.state.isNewUser).toBe(true);
+    expect(mockContext.state.birthdaySync).toMatchObject({ status: 'ok', monthDay: null });
+    expect(mockContext.telegram.getChat).toHaveBeenCalledWith(77880006);
+
+    await handleStart(mockContext);
+
+    expect(mockContext.reply).toHaveBeenCalledTimes(2);
+    const onboardingKeyboard = mockContext.reply.mock.calls[1][1].reply_markup.inline_keyboard;
+    expect(onboardingKeyboard).toHaveLength(3);
+    expect(onboardingKeyboard[2][0].callback_data).toBe('settings:birthday:set');
+  });
+
+  it('для существующего пользователя без даты не запрашивает дату при обычном взаимодействии, даже спустя 30 дней', async () => {
+    clearUserCache();
+    const telegramUserId = 77880007;
+    await User.create({ telegramId: telegramUserId });
+
+    const getChat = vi.fn().mockResolvedValue({ birthdate: { day: 5, month: 9 } });
+
+    for (let interactionIndex = 0; interactionIndex < 2; interactionIndex += 1) {
+      clearUserCache();
+      const mockContext = createMockContext({
+        userId: telegramUserId,
+        text: 'обычное сообщение'
+      });
+      mockContext.telegram.getChat = getChat;
+      const nextFunction = vi.fn().mockResolvedValue();
+
+      await activityMiddleware(mockContext, nextFunction);
+
+      expect(mockContext.state.isNewUser).toBe(false);
+      expect(mockContext.state.birthdaySync.status).toBe('skipped');
+    }
+
+    expect(getChat).not.toHaveBeenCalled();
   });
 });

@@ -6,7 +6,10 @@ export const settingsKeyboard = (enabled, language = 'ru', userPreferences = {})
   const buttons = getButtons(language);
 
   const startHourFormatted = String(userPreferences.quietHours?.start ?? 23).padStart(2, '0');
-  const startMinuteFormatted = String(userPreferences.quietHours?.startMinute ?? 0).padStart(2, '0');
+  const startMinuteFormatted = String(userPreferences.quietHours?.startMinute ?? 0).padStart(
+    2,
+    '0'
+  );
   const endHourFormatted = String(userPreferences.quietHours?.end ?? 8).padStart(2, '0');
   const endMinuteFormatted = String(userPreferences.quietHours?.endMinute ?? 0).padStart(2, '0');
   const quietHoursFormattedRange = `${startHourFormatted}:${startMinuteFormatted}–${endHourFormatted}:${endMinuteFormatted}`;
@@ -29,7 +32,11 @@ export const settingsKeyboard = (enabled, language = 'ru', userPreferences = {})
   const activeLanguageName = localizedLanguageNames[language] || localizedLanguageNames.ru;
   const languageButtonLabel = `${buttons.LANGUAGE} (${activeLanguageName})`;
 
-  return Markup.inlineKeyboard([
+  const birthdayButtonLabel = userPreferences.birthdayMonthDay
+    ? `${buttons.BIRTHDAY} (${userPreferences.birthdayMonthDay})`
+    : buttons.BIRTHDAY;
+
+  const keyboardRows = [
     [
       Markup.button.callback(
         enabled ? buttons.QUIET_OFF : buttons.QUIET_ON,
@@ -38,7 +45,14 @@ export const settingsKeyboard = (enabled, language = 'ru', userPreferences = {})
     ],
     [Markup.button.callback(quietHoursScheduleLabel, 'settings:quiet_hours:menu')],
     [Markup.button.callback(timezoneButtonLabel, 'settings:timezone')],
-    [Markup.button.callback(languageButtonLabel, 'settings:language')],
-    [Markup.button.callback(buttons.BACK, 'settings:back')]
-  ]);
+    [Markup.button.callback(languageButtonLabel, 'settings:language')]
+  ];
+
+  if (userPreferences.showBirthday) {
+    keyboardRows.push([Markup.button.callback(birthdayButtonLabel, 'settings:birthday')]);
+  }
+
+  keyboardRows.push([Markup.button.callback(buttons.BACK, 'settings:back')]);
+
+  return Markup.inlineKeyboard(keyboardRows);
 };

@@ -12,7 +12,8 @@ export const createMockContext = (customOptions = {}) => {
     editMessageText: vi.fn().mockResolvedValue(true),
     editMessageReplyMarkup: vi.fn().mockResolvedValue(true),
     answerCbQuery: vi.fn().mockResolvedValue(true),
-    copyMessage: vi.fn().mockResolvedValue({ message_id: 1002 })
+    copyMessage: vi.fn().mockResolvedValue({ message_id: 1002 }),
+    getChat: vi.fn().mockResolvedValue({})
   };
 
   const contextObject = {

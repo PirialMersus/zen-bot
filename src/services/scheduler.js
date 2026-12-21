@@ -9,6 +9,7 @@ import { cleanupUser } from './cleanupUser.js';
 import { createDatabaseBackup } from './backupService.js';
 import { isQuietNow, getQuietEndDate } from './quietHours.js';
 import { getNextPointerForUser, getNextFavoritePointerForUser } from '../services/pointers.js';
+import { processBirthdayGreetings } from './birthdayGreetings.js';
 import {
   deliverReminder,
   handleDeliveryError,
@@ -109,176 +110,181 @@ export const stopScheduler = () => {
   }
 };
 
-export const startScheduler = (bot) => {
-  schedulerIntervalIdentifier = setInterval(async () => {
-    if (isSchedulerTickProcessing) {
-      logError(new Error('Scheduler tick skipped: previous tick is still in progress'), {
-        scope: 'schedulerTickOverlap'
-      });
-      return;
+export const runSchedulerTick = async (bot, now = new Date()) => {
+  if (isSchedulerTickProcessing) {
+    logError(new Error('Scheduler tick skipped: previous tick is still in progress'), {
+      scope: 'schedulerTickOverlap'
+    });
+    return;
+  }
+
+  isSchedulerTickProcessing = true;
+
+  try {
+    if (process.env.NODE_ENV === 'production' && process.env.HEALTHCHECKS_URL) {
+      https
+        .get(process.env.HEALTHCHECKS_URL, (response) => response.resume())
+        .on('error', () => {});
     }
 
-    isSchedulerTickProcessing = true;
+    await performInactiveUsersCleanup(now);
 
-    try {
-      if (process.env.NODE_ENV === 'production' && process.env.HEALTHCHECKS_URL) {
-        https
-          .get(process.env.HEALTHCHECKS_URL, (response) => response.resume())
-          .on('error', () => {});
-      }
+    const reminders = await Reminder.find({
+      isActive: true,
+      nextRunAt: { $lte: now }
+    })
+      .sort({ nextRunAt: 1 })
+      .lean(false)
+      .catch((findRemindersError) => {
+        logError(findRemindersError, { scope: 'schedulerFindDueReminders' });
+        return [];
+      });
 
-      const now = new Date();
-      await performInactiveUsersCleanup(now);
+    const usersCache = new Map();
+    const sentThisTick = new Set();
 
-      const reminders = await Reminder.find({
-        isActive: true,
-        nextRunAt: { $lte: now }
-      })
-        .sort({ nextRunAt: 1 })
-        .lean(false)
-        .catch((findRemindersError) => {
-          logError(findRemindersError, { scope: 'schedulerFindDueReminders' });
-          return [];
-        });
+    for (const reminderItem of reminders) {
+      try {
+        if (!reminderItem.text || !reminderItem.intervalMinutes) continue;
 
-      if (!reminders.length) return;
-
-      const usersCache = new Map();
-      const sentThisTick = new Set();
-
-      for (const reminderItem of reminders) {
-        try {
-          if (!reminderItem.text || !reminderItem.intervalMinutes) continue;
-
-          let targetUser = usersCache.get(reminderItem.userId);
-          if (!targetUser) {
-            targetUser = await User.findOne({ telegramId: reminderItem.userId }).catch(
-              (findUserError) => {
-                logError(findUserError, {
-                  scope: 'schedulerFindUser',
-                  userId: reminderItem.userId
-                });
-                return null;
-              }
-            );
-            usersCache.set(reminderItem.userId, targetUser);
-          }
-
-          if (isQuietNow(targetUser, now)) {
-            const quietEndDate = getQuietEndDate(targetUser, now);
-            const nextRunByInterval = calcNextRun(now, reminderItem.intervalMinutes);
-            const nextScheduledDate =
-              nextRunByInterval < quietEndDate ? nextRunByInterval : quietEndDate;
-
-            reminderItem.nextRunAt = nextScheduledDate;
-            await reminderItem.save().catch((databaseSaveError) => {
-              logError(databaseSaveError, {
-                scope: 'schedulerQuietHoursSave',
-                reminderId: reminderItem._id
+        let targetUser = usersCache.get(reminderItem.userId);
+        if (!targetUser) {
+          targetUser = await User.findOne({ telegramId: reminderItem.userId }).catch(
+            (findUserError) => {
+              logError(findUserError, {
+                scope: 'schedulerFindUser',
+                userId: reminderItem.userId
               });
-            });
-            continue;
-          }
-
-          if (sentThisTick.has(reminderItem.userId)) {
-            continue;
-          }
-
-          const lockedReminder = await acquireReminderExecutionLock(reminderItem._id, now);
-          if (!lockedReminder) {
-            continue;
-          }
-
-          const userLanguage = SUPPORTED_LANGUAGES.includes(targetUser?.language)
-            ? targetUser.language
-            : DEFAULT_LANGUAGE;
-          let messageText = reminderItem.text;
-          let currentPointer = null;
-
-          if (reminderItem.isFavoritePointer) {
-            const favoritePointer = await getNextFavoritePointerForUser(reminderItem.userId).catch(
-              (findFavoriteError) => {
-                logError(findFavoriteError, {
-                  scope: 'schedulerFindFavoritePointer',
-                  userId: reminderItem.userId
-                });
-                return null;
-              }
-            );
-            if (favoritePointer) {
-              currentPointer = favoritePointer;
-              messageText = favoritePointer.source
-                ? `${favoritePointer.text}\n\n— ${favoritePointer.source}`
-                : favoritePointer.text;
+              return null;
             }
-          } else if (reminderItem.isRandomPointer) {
-            const tagForLanguage = getPointerTagForLanguage(userLanguage);
-            const pointer = await getNextPointerForUser(reminderItem.userId, tagForLanguage).catch(
-              (findPointerError) => {
-                logError(findPointerError, {
-                  scope: 'schedulerFindPointer',
-                  userId: reminderItem.userId
-                });
-                return null;
-              }
-            );
-            if (pointer) {
-              currentPointer = pointer;
-              messageText = pointer.source
-                ? `${pointer.text}\n\n— ${pointer.source}`
-                : pointer.text;
-            }
-          }
+          );
+          usersCache.set(reminderItem.userId, targetUser);
+        }
 
-          try {
-            await deliverReminder({
-              bot,
-              reminder: reminderItem,
-              user: targetUser,
-              userLanguage,
-              currentPointer,
-              messageText
-            });
-          } catch (deliveryError) {
-            await handleDeliveryError({ error: deliveryError, reminder: reminderItem });
-            reminderItem.lockedAt = null;
-            await reminderItem.save().catch((databaseSaveError) => {
-              logError(databaseSaveError, {
-                scope: 'schedulerUnlockAfterDeliveryErrorSave',
-                reminderId: reminderItem._id
-              });
-            });
-            continue;
-          }
+        if (isQuietNow(targetUser, now)) {
+          const quietEndDate = getQuietEndDate(targetUser, now);
+          const nextRunByInterval = calcNextRun(now, reminderItem.intervalMinutes);
+          const nextScheduledDate =
+            nextRunByInterval < quietEndDate ? nextRunByInterval : quietEndDate;
 
-          sentThisTick.add(reminderItem.userId);
-
-          reminderItem.lastSentAt = now;
-          if (reminderItem.type === 'daily' && reminderItem.targetTime) {
-            const userTimezone = targetUser?.timezone || DEFAULT_TIMEZONE;
-            reminderItem.nextRunAt = calculateDailyNextRun(
-              reminderItem.targetTime,
-              userTimezone,
-              now
-            );
-          } else {
-            reminderItem.nextRunAt = calcNextRun(now, reminderItem.intervalMinutes);
-          }
-          reminderItem.lockedAt = null;
+          reminderItem.nextRunAt = nextScheduledDate;
           await reminderItem.save().catch((databaseSaveError) => {
             logError(databaseSaveError, {
-              scope: 'schedulerNextRunSave',
+              scope: 'schedulerQuietHoursSave',
               reminderId: reminderItem._id
             });
           });
-        } catch (itemError) {
-          logError(itemError, { scope: 'reminderItem', reminderId: reminderItem._id });
+          continue;
         }
+
+        if (sentThisTick.has(reminderItem.userId)) {
+          continue;
+        }
+
+        const lockedReminder = await acquireReminderExecutionLock(reminderItem._id, now);
+        if (!lockedReminder) {
+          continue;
+        }
+
+        const userLanguage = SUPPORTED_LANGUAGES.includes(targetUser?.language)
+          ? targetUser.language
+          : DEFAULT_LANGUAGE;
+        let messageText = reminderItem.text;
+        let currentPointer = null;
+
+        if (reminderItem.isFavoritePointer) {
+          const favoritePointer = await getNextFavoritePointerForUser(reminderItem.userId).catch(
+            (findFavoriteError) => {
+              logError(findFavoriteError, {
+                scope: 'schedulerFindFavoritePointer',
+                userId: reminderItem.userId
+              });
+              return null;
+            }
+          );
+          if (favoritePointer) {
+            currentPointer = favoritePointer;
+            messageText = favoritePointer.source
+              ? `${favoritePointer.text}\n\n— ${favoritePointer.source}`
+              : favoritePointer.text;
+          }
+        } else if (reminderItem.isRandomPointer) {
+          const tagForLanguage = getPointerTagForLanguage(userLanguage);
+          const pointer = await getNextPointerForUser(reminderItem.userId, tagForLanguage).catch(
+            (findPointerError) => {
+              logError(findPointerError, {
+                scope: 'schedulerFindPointer',
+                userId: reminderItem.userId
+              });
+              return null;
+            }
+          );
+          if (pointer) {
+            currentPointer = pointer;
+            messageText = pointer.source ? `${pointer.text}\n\n— ${pointer.source}` : pointer.text;
+          }
+        }
+
+        try {
+          await deliverReminder({
+            bot,
+            reminder: reminderItem,
+            user: targetUser,
+            userLanguage,
+            currentPointer,
+            messageText
+          });
+        } catch (deliveryError) {
+          await handleDeliveryError({ error: deliveryError, reminder: reminderItem });
+          reminderItem.lockedAt = null;
+          await reminderItem.save().catch((databaseSaveError) => {
+            logError(databaseSaveError, {
+              scope: 'schedulerUnlockAfterDeliveryErrorSave',
+              reminderId: reminderItem._id
+            });
+          });
+          continue;
+        }
+
+        sentThisTick.add(reminderItem.userId);
+
+        reminderItem.lastSentAt = now;
+        if (reminderItem.type === 'daily' && reminderItem.targetTime) {
+          const userTimezone = targetUser?.timezone || DEFAULT_TIMEZONE;
+          reminderItem.nextRunAt = calculateDailyNextRun(
+            reminderItem.targetTime,
+            userTimezone,
+            now
+          );
+        } else {
+          reminderItem.nextRunAt = calcNextRun(now, reminderItem.intervalMinutes);
+        }
+        reminderItem.lockedAt = null;
+        await reminderItem.save().catch((databaseSaveError) => {
+          logError(databaseSaveError, {
+            scope: 'schedulerNextRunSave',
+            reminderId: reminderItem._id
+          });
+        });
+      } catch (itemError) {
+        logError(itemError, { scope: 'reminderItem', reminderId: reminderItem._id });
       }
-    } catch (tickError) {
-      logError(tickError, { scope: 'schedulerTick' });
-    } finally {
-      isSchedulerTickProcessing = false;
     }
+
+    try {
+      await processBirthdayGreetings({ bot, now, sentThisTick });
+    } catch (birthdayError) {
+      logError(birthdayError, { scope: 'schedulerBirthdayGreetings' });
+    }
+  } catch (tickError) {
+    logError(tickError, { scope: 'schedulerTick' });
+  } finally {
+    isSchedulerTickProcessing = false;
+  }
+};
+
+export const startScheduler = (bot) => {
+  schedulerIntervalIdentifier = setInterval(() => {
+    void runSchedulerTick(bot);
   }, TICK_MS);
 };

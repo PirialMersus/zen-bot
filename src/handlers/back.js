@@ -6,6 +6,7 @@ import { resolveUserLanguage } from '../middlewares/activity.js';
 export const handleBack = async (ctx) => {
   ctx.session ??= {};
   ctx.session.isSettingCustomQuietHours = null;
+  ctx.session.isSettingBirthday = null;
   ctx.session.isWaitingForSearchQuery = false;
   ctx.session.searchLanguage = null;
   ctx.session.lastFailedSearchQuery = null;
@@ -45,6 +46,7 @@ export const handleBack = async (ctx) => {
 export const handleCancel = async (ctx) => {
   ctx.session ??= {};
   ctx.session.isSettingCustomQuietHours = null;
+  ctx.session.isSettingBirthday = null;
   ctx.session.isWaitingForSearchQuery = false;
   ctx.session.searchLanguage = null;
   ctx.session.lastFailedSearchQuery = null;

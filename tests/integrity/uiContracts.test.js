@@ -303,6 +303,7 @@ describe('Контракты пользовательского интерфей
       expect(callbacks).toContain('settings:timezone');
       expect(callbacks).toContain('settings:language');
       expect(callbacks).toContain('settings:quiet_hours:menu');
+      expect(callbacks).toContain('settings:birthday');
     });
 
     it('handleLanguageMenu должен отображать инлайн-кнопки всех 4 поддерживаемых языков', async () => {

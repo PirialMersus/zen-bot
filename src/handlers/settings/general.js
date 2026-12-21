@@ -6,6 +6,10 @@ import { resolveUserLanguage } from '../../middlewares/activity.js';
 import { suppressExpectedError } from '../../utils/logger.js';
 
 export const renderSettings = async (ctx, prefixMessage = '') => {
+  if (ctx.session) {
+    ctx.session.isSettingBirthday = null;
+  }
+
   const userLanguage = await resolveUserLanguage(ctx);
   const texts = getTexts(userLanguage);
 
@@ -31,11 +35,19 @@ export const renderSettings = async (ctx, prefixMessage = '') => {
     await ctx.deleteMessage().catch(suppressExpectedError);
   }
 
+  const isPrivateChat = ctx.chat?.type === 'private';
+  const storedMonthDay = user.birthday?.monthDay || null;
+  const birthdayMonthDayLabel = storedMonthDay
+    ? `${storedMonthDay.slice(3, 5)}.${storedMonthDay.slice(0, 2)}`
+    : null;
+
   await ctx.reply(
     localizedSettingsText,
     settingsKeyboard(quietSettings.enabled, userLanguage, {
       quietHours: quietSettings,
-      timezone: timezoneValue
+      timezone: timezoneValue,
+      showBirthday: isPrivateChat,
+      birthdayMonthDay: birthdayMonthDayLabel
     })
   );
 };
@@ -45,5 +57,6 @@ export const handleSettings = async (ctx) => {
   ctx.session.reminderStep = null;
   ctx.session.creatingReminder = null;
   ctx.session.isSettingCustomQuietHours = null;
+  ctx.session.isSettingBirthday = null;
   await renderSettings(ctx);
 };

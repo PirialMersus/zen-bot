@@ -9,7 +9,10 @@ const RUSSIAN_BUTTONS = {
   BACK: '⬅️ Назад',
   CANCEL: '❌ Отмена',
   LANGUAGE: '🌐 Язык',
-  QUIET_HOURS_SCHEDULE: '⏰ Время тихих часов'
+  QUIET_HOURS_SCHEDULE: '⏰ Время тихих часов',
+  BIRTHDAY: '🎂 День рождения',
+  BIRTHDAY_CHANGE: '✏️ Изменить дату',
+  BIRTHDAY_DELETE: '🗑 Удалить дату'
 };
 
 const ENGLISH_BUTTONS = {
@@ -23,7 +26,10 @@ const ENGLISH_BUTTONS = {
   BACK: '⬅️ Back',
   CANCEL: '❌ Cancel',
   LANGUAGE: '🌐 Language',
-  QUIET_HOURS_SCHEDULE: '⏰ Quiet hours'
+  QUIET_HOURS_SCHEDULE: '⏰ Quiet hours',
+  BIRTHDAY: '🎂 Birthday',
+  BIRTHDAY_CHANGE: '✏️ Change date',
+  BIRTHDAY_DELETE: '🗑 Delete date'
 };
 
 const UKRAINIAN_BUTTONS = {
@@ -37,7 +43,10 @@ const UKRAINIAN_BUTTONS = {
   BACK: '⬅️ Назад',
   CANCEL: '❌ Скасувати',
   LANGUAGE: '🌐 Мова',
-  QUIET_HOURS_SCHEDULE: '⏰ Час тихих годин'
+  QUIET_HOURS_SCHEDULE: '⏰ Час тихих годин',
+  BIRTHDAY: '🎂 День народження',
+  BIRTHDAY_CHANGE: '✏️ Змінити дату',
+  BIRTHDAY_DELETE: '🗑 Видалити дату'
 };
 
 const SPANISH_BUTTONS = {
@@ -51,7 +60,10 @@ const SPANISH_BUTTONS = {
   BACK: '⬅️ Atrás',
   CANCEL: '❌ Cancelar',
   LANGUAGE: '🌐 Idioma',
-  QUIET_HOURS_SCHEDULE: '⏰ Horas de silencio'
+  QUIET_HOURS_SCHEDULE: '⏰ Horas de silencio',
+  BIRTHDAY: '🎂 Cumpleaños',
+  BIRTHDAY_CHANGE: '✏️ Cambiar fecha',
+  BIRTHDAY_DELETE: '🗑 Eliminar fecha'
 };
 
 export const BUTTONS = {

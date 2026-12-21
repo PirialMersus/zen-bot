@@ -79,6 +79,16 @@ const schema = new mongoose.Schema(
       default: 0
     },
 
+    birthday: {
+      monthDay: { type: String, default: null },
+      source: { type: String, default: null },
+      checkedAt: { type: Date, default: null },
+      checkAfter: { type: Date, default: null },
+      cycleYear: { type: Number, default: null },
+      nextIndex: { type: Number, default: 0 },
+      nextAllowedAt: { type: Date, default: null }
+    },
+
     authCode: { type: String, index: true },
     authCodeExpiresAt: { type: Date },
     pushTokens: [{ type: String }],
@@ -93,5 +103,6 @@ const schema = new mongoose.Schema(
 );
 
 schema.index({ authCode: 1, authCodeExpiresAt: 1 });
+schema.index({ 'birthday.monthDay': 1 });
 
 export default mongoose.model('User', schema);

@@ -15,7 +15,7 @@ const RUSSIAN_TEXTS = {
 
 🧘‍♀️ «Указатели» — мудрые мысли, цитаты и подсказки для возвращения внимания в настоящий момент (недвойственность, дзен, осознанность)
 ⏳ «Напоминания» — создание и управление напоминаниями (текст, фото, видео)
-⚙️ «Настройки» — часовой пояс, тихие часы и язык
+⚙️ «Настройки» — часовой пояс, тихие часы, язык и день рождения
 
 💡 Чтобы создать напоминание, нажми «⏳ Напоминания» ➡️ «➕ Создать». Можно указать интервал в минутах или точное время (например, 09:00).`,
     ONBOARDING_TIMEZONE_PROMPT: (
@@ -25,7 +25,8 @@ const RUSSIAN_TEXTS = {
     ) =>
       `🌍 Твой часовой пояс: <b>${timezone}</b>\n🔕 Тихие часы: <b>${quietHoursText}</b> (рассчитываются по нему)\n🌐 Язык бота: <b>${languageName}</b>\n\nЕсли определился не твой язык или ты в другом регионе — настрой их ниже 👇`,
     ONBOARDING_TIMEZONE_BUTTON: '🌍 Выбрать часовой пояс',
-    ONBOARDING_LANGUAGE_BUTTON: '🌐 Сменить язык / Change language'
+    ONBOARDING_LANGUAGE_BUTTON: '🌐 Сменить язык / Change language',
+    ONBOARDING_BIRTHDAY_BUTTON: '🎂 Указать день рождения'
   },
 
   POINTERS: {
@@ -122,7 +123,17 @@ const RUSSIAN_TEXTS = {
       custom: '✍️ Задать своё время'
     },
     QUIET_STATUS: (enabled, range) =>
-      enabled ? `🔕 Включены (${range})` : `🔔 Выключены (${range})`
+      enabled ? `🔕 Включены (${range})` : `🔔 Выключены (${range})`,
+    BIRTHDAY_NOT_SET:
+      'День рождения не указан. Укажи его, и в этот день я пришлю до восьми поздравлений с интервалом два часа.',
+    BIRTHDAY_SET_VALUE: (formattedDate) => `Твой день рождения: <b>${formattedDate}</b>`,
+    BIRTHDAY_SCHEDULE_INFO: (quietText) =>
+      `В твой день рождения пришлю до 8 поздравлений с интервалом 2 часа с соблюдением тихих часов (${quietText}).`,
+    BIRTHDAY_PROMPT: 'Напиши день и месяц, например 05.09. Год не нужен',
+    BIRTHDAY_ERROR: '⚠️ Проверь дату: нужна существующая дата в формате ДД.ММ, например 05.09',
+    BIRTHDAY_SAVED: (formattedDate) => `🎂 Запомнил, твой день рождения — ${formattedDate}`,
+    BIRTHDAY_FEB29_NOTE: 'В невисокосные годы поздравим 28 февраля.',
+    BIRTHDAY_DELETED: '🎂 Дата рождения удалена. Поздравления больше не придут.'
   },
 
   SUPPORT: `🛠 Техподдержка, обратная связь и пожелания:
@@ -187,7 +198,7 @@ I will remind you about what truly matters.
 
 🧘‍♀️ "Pointers" — wise thoughts, quotes, and clues to return attention to the present moment (non-duality, Zen, mindfulness)
 ⏳ "Reminders" — create and manage reminders (text, photo, video)
-⚙️ "Settings" — timezone, quiet hours, and language
+⚙️ "Settings" — timezone, quiet hours, language and birthday
 
 💡 To create a reminder, press "⏳ Reminders" ➡️ "➕ Create". You can set interval in minutes or exact daily time (e.g., 09:00).`,
     ONBOARDING_TIMEZONE_PROMPT: (
@@ -197,7 +208,8 @@ I will remind you about what truly matters.
     ) =>
       `🌍 Your timezone: <b>${timezone}</b>\n🔕 Quiet hours: <b>${quietHoursText}</b> (calculated based on it)\n🌐 Bot language: <b>${languageName}</b>\n\nIf your language is different or you are in another region, customize them below 👇`,
     ONBOARDING_TIMEZONE_BUTTON: '🌍 Choose timezone',
-    ONBOARDING_LANGUAGE_BUTTON: '🌐 Change language / Сменить язык'
+    ONBOARDING_LANGUAGE_BUTTON: '🌐 Change language / Сменить язык',
+    ONBOARDING_BIRTHDAY_BUTTON: '🎂 Add birthday'
   },
 
   POINTERS: {
@@ -276,7 +288,8 @@ I will remind you about what truly matters.
       '✍️ Enter quiet hours as <code>START-END</code> (e.g. <code>23-8</code>, <code>23:35-07:00</code> or <code>22:00-07:00</code>):',
     QUIET_CUSTOM_ERROR:
       '⚠️ Please specify hours in format <code>23-8</code>, <code>23:35-07:00</code> or <code>22:00-07:00</code>:',
-    QUIET_RANGE_ERROR: '⚠️ Hours must be between 0 and 23, minutes between 0 and 59, and must not match:',
+    QUIET_RANGE_ERROR:
+      '⚠️ Hours must be between 0 and 23, minutes between 0 and 59, and must not match:',
     QUIET_CUSTOM_SUCCESS: (start, end, startMinute = 0, endMinute = 0) => {
       const formattedStartHour = String(start).padStart(2, '0');
       const formattedStartMinute = String(startMinute).padStart(2, '0');
@@ -291,7 +304,18 @@ I will remind you about what truly matters.
       late: '🌌 01:00 – 10:00 (Late)',
       custom: '✍️ Custom schedule'
     },
-    QUIET_STATUS: (enabled, range) => (enabled ? `🔕 Enabled (${range})` : `🔔 Disabled (${range})`)
+    QUIET_STATUS: (enabled, range) =>
+      enabled ? `🔕 Enabled (${range})` : `🔔 Disabled (${range})`,
+    BIRTHDAY_NOT_SET:
+      "No birthday set. Add it and I'll send up to eight greetings on that day, two hours apart.",
+    BIRTHDAY_SET_VALUE: (formattedDate) => `Your birthday: <b>${formattedDate}</b>`,
+    BIRTHDAY_SCHEDULE_INFO: (quietText) =>
+      `On your birthday I'll send up to 8 greetings, two hours apart, respecting your quiet hours (${quietText}).`,
+    BIRTHDAY_PROMPT: 'Write the day and month, e.g. 05.09. The year is not needed',
+    BIRTHDAY_ERROR: '⚠️ Please check the date: use a valid date in DD.MM format, e.g. 05.09',
+    BIRTHDAY_SAVED: (formattedDate) => `🎂 Got it, your birthday is ${formattedDate}`,
+    BIRTHDAY_FEB29_NOTE: 'In non-leap years we will celebrate on 28 February.',
+    BIRTHDAY_DELETED: '🎂 Birthday deleted. No more birthday greetings will be sent.'
   },
 
   SUPPORT: `🛠 Support, feedback & suggestions:
@@ -357,7 +381,7 @@ const UKRAINIAN_TEXTS = {
 
 🧘‍♀️ «Вказівники» — мудрі думки, цитати та підказки для повернення уваги в теперішній момент (недвоїстість, дзен, усвідомленість)
 ⏳ «Нагадування» — створення та керування нагадуваннями (текст, фото, відео)
-⚙️ «Налаштування» — часовий пояс, тихі години та мова
+⚙️ «Налаштування» — часовий пояс, тихі години, мова та день народження
 
 💡 Щоб створити нагадування, натисни «⏳ Нагадування» ➡️ «➕ Створити». Можна вказати інтервал у хвилинах або точний час (наприклад, 09:00).`,
     ONBOARDING_TIMEZONE_PROMPT: (
@@ -367,7 +391,8 @@ const UKRAINIAN_TEXTS = {
     ) =>
       `🌍 Твій часовий пояс: <b>${timezone}</b>\n🔕 Тихі години: <b>${quietHoursText}</b> (розраховуються за ним)\n🌐 Мова бота: <b>${languageName}</b>\n\nЯкщо мова визначилася невірно або ти в іншому регіоні — налаштуй їх нижче 👇`,
     ONBOARDING_TIMEZONE_BUTTON: '🌍 Обрати часовий пояс',
-    ONBOARDING_LANGUAGE_BUTTON: '🌐 Змінити мову / Change language'
+    ONBOARDING_LANGUAGE_BUTTON: '🌐 Змінити мову / Change language',
+    ONBOARDING_BIRTHDAY_BUTTON: '🎂 Вказати день народження'
   },
 
   POINTERS: {
@@ -464,7 +489,17 @@ const UKRAINIAN_TEXTS = {
       custom: '✍️ Вказати свій час'
     },
     QUIET_STATUS: (enabled, range) =>
-      enabled ? `🔕 Увімкнено (${range})` : `🔔 Вимкнено (${range})`
+      enabled ? `🔕 Увімкнено (${range})` : `🔔 Вимкнено (${range})`,
+    BIRTHDAY_NOT_SET:
+      'День народження не вказано. Вкажи його, і цього дня я надішлю до восьми привітань з інтервалом дві години.',
+    BIRTHDAY_SET_VALUE: (formattedDate) => `Твій день народження: <b>${formattedDate}</b>`,
+    BIRTHDAY_SCHEDULE_INFO: (quietText) =>
+      `У твій день народження надішлю до 8 привітань з інтервалом 2 години з дотриманням тихих годин (${quietText}).`,
+    BIRTHDAY_PROMPT: 'Напиши день і місяць, наприклад 05.09. Рік не потрібен',
+    BIRTHDAY_ERROR: '⚠️ Перевір дату: потрібна наявна дата у форматі ДД.ММ, наприклад 05.09',
+    BIRTHDAY_SAVED: (formattedDate) => `🎂 Запам’ятав, твій день народження — ${formattedDate}`,
+    BIRTHDAY_FEB29_NOTE: 'У невисокосні роки привітаємо 28 лютого.',
+    BIRTHDAY_DELETED: '🎂 Дату народження видалено. Привітання більше не надходитимуть.'
   },
 
   SUPPORT: `🛠 Техпідтримка, зворотний зв'язок та побажання:
@@ -530,7 +565,7 @@ Te recordaré lo que verdaderamente importa.
 
 🧘‍♀️ «Punteros» — pensamientos sabios, citas y pistas para devolver la atención al momento presente (no-dualidad, Zen, atención plena)
 ⏳ «Recordatorios» — crear y gestionar recordatorios (texto, foto, video)
-⚙️ «Ajustes» — zona horaria, horas de silencio e idioma
+⚙️ «Ajustes» — zona horaria, horas de silencio, idioma y cumpleaños
 
 💡 Para crear un recordatorio, presiona «⏳ Recordatorios» ➡️ «➕ Crear». Puedes indicar el intervalo en minutos o la hora exacta (por ejemplo, 09:00).`,
     ONBOARDING_TIMEZONE_PROMPT: (
@@ -540,7 +575,8 @@ Te recordaré lo que verdaderamente importa.
     ) =>
       `🌍 Tu zona horaria: <b>${timezone}</b>\n🔕 Horas de silencio: <b>${quietHoursText}</b> (calculadas en base a ella)\n🌐 Idioma del bot: <b>${languageName}</b>\n\nSi el idioma no es el tuyo o estás en otra región, ajústalos abajo 👇`,
     ONBOARDING_TIMEZONE_BUTTON: '🌍 Elegir zona horaria',
-    ONBOARDING_LANGUAGE_BUTTON: '🌐 Cambiar idioma / Change language'
+    ONBOARDING_LANGUAGE_BUTTON: '🌐 Cambiar idioma / Change language',
+    ONBOARDING_BIRTHDAY_BUTTON: '🎂 Indicar cumpleaños'
   },
 
   POINTERS: {
@@ -641,7 +677,17 @@ Te recordaré lo que verdaderamente importa.
       custom: '✍️ Horario personalizado'
     },
     QUIET_STATUS: (enabled, range) =>
-      enabled ? `🔕 Activado (${range})` : `🔔 Desactivado (${range})`
+      enabled ? `🔕 Activado (${range})` : `🔔 Desactivado (${range})`,
+    BIRTHDAY_NOT_SET:
+      'No hay cumpleaños indicado. Añádelo y ese día enviaré hasta ocho felicitaciones con dos horas de intervalo.',
+    BIRTHDAY_SET_VALUE: (formattedDate) => `Tu cumpleaños: <b>${formattedDate}</b>`,
+    BIRTHDAY_SCHEDULE_INFO: (quietText) =>
+      `En tu cumpleaños enviaré hasta 8 felicitaciones con 2 horas de intervalo respetando tus horas de silencio (${quietText}).`,
+    BIRTHDAY_PROMPT: 'Escribe el día y el mes, por ejemplo 05.09. El año no hace falta',
+    BIRTHDAY_ERROR: '⚠️ Revisa la fecha: usa una fecha válida en formato DD.MM, por ejemplo 05.09',
+    BIRTHDAY_SAVED: (formattedDate) => `🎂 Entendido, tu cumpleaños es el ${formattedDate}`,
+    BIRTHDAY_FEB29_NOTE: 'En los años no bisiestos celebraremos el 28 de febrero.',
+    BIRTHDAY_DELETED: '🎂 Cumpleaños eliminado. Ya no se enviarán felicitaciones.'
   },
 
   SUPPORT: `🛠 Soporte técnico, comentarios y sugerencias:

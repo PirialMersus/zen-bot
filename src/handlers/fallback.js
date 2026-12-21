@@ -5,6 +5,7 @@ import { getTexts } from '../constants/texts.js';
 import { REMINDER_STEP } from './reminders.js';
 import { renderReminderStep } from './reminders/create.js';
 import { suppressExpectedError } from '../utils/logger.js';
+import { clearConflictingInputModes } from '../utils/inputModes.js';
 
 export const handleUnknownMessage = async (ctx) => {
   const userLanguage = await resolveUserLanguage(ctx);
@@ -38,7 +39,7 @@ export const handleFallbackCreateReminder = async (ctx) => {
   const pendingReminderText = ctx.session?.pendingFallbackReminderText;
 
   ctx.session ??= {};
-  ctx.session.isSettingCustomQuietHours = null;
+  clearConflictingInputModes(ctx);
 
   if (!pendingReminderText) {
     ctx.session.creatingReminder = {

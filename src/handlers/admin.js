@@ -10,7 +10,12 @@ import { allKnownNavigationButtons } from '../utils/navigation.js';
 import { getTexts } from '../constants/texts.js';
 import { resolveUserLanguage } from '../middlewares/activity.js';
 import { suppressExpectedError } from '../utils/logger.js';
-import { SUPPORTED_LANGUAGES, DEFAULT_LANGUAGE, LOCALIZED_LANGUAGE_NAMES } from '../constants/languages.js';
+import { clearConflictingInputModes, hasConflictingBirthdayInput } from '../utils/inputModes.js';
+import {
+  SUPPORTED_LANGUAGES,
+  DEFAULT_LANGUAGE,
+  LOCALIZED_LANGUAGE_NAMES
+} from '../constants/languages.js';
 
 export const handleAdminActiveUsers = async (ctx) => {
   if (!isAdministratorContext(ctx)) return;
@@ -43,9 +48,7 @@ export const handleAdminActiveUsers = async (ctx) => {
   ]);
 
   const activeRemindersUsersCount = usersWithActiveReminders.length;
-  const languageStatsMap = new Map(
-    userCountsByLanguage.map((item) => [item._id, item.count])
-  );
+  const languageStatsMap = new Map(userCountsByLanguage.map((item) => [item._id, item.count]));
 
   const formattedLanguageBreakdown = SUPPORTED_LANGUAGES.map((langCode) => {
     const languageLabel = LOCALIZED_LANGUAGE_NAMES[langCode] || langCode;
@@ -73,6 +76,7 @@ export const handleAdminBroadcastStart = async (ctx) => {
   if (!isAdministratorContext(ctx)) return;
 
   ctx.session ??= {};
+  clearConflictingInputModes(ctx, 'adminBroadcastStep');
   ctx.session.adminBroadcastStep = 'AWAITING_MESSAGE';
   ctx.session.broadcastSourceChatId = null;
   ctx.session.broadcastSourceMessageId = null;
@@ -111,6 +115,12 @@ export const handleAdminBroadcastCancel = async (ctx) => {
 export const handleAdminBroadcastMessage = async (ctx) => {
   if (!isAdministratorContext(ctx)) return false;
   if (ctx.session?.adminBroadcastStep !== 'AWAITING_MESSAGE') return false;
+  if (hasConflictingBirthdayInput(ctx)) {
+    ctx.session.adminBroadcastStep = null;
+    ctx.session.broadcastSourceChatId = null;
+    ctx.session.broadcastSourceMessageId = null;
+    return false;
+  }
 
   const incomingText = ctx.message?.text;
   if (incomingText) {
@@ -241,6 +251,7 @@ export const handleAdminBroadcastConfirm = async (ctx) => {
 
 export const handleFeedbackStart = async (ctx) => {
   ctx.session ??= {};
+  clearConflictingInputModes(ctx, 'feedbackAwaiting');
   ctx.session.feedbackAwaiting = true;
 
   await ctx.answerCbQuery().catch(suppressExpectedError);
@@ -272,6 +283,10 @@ export const handleFeedbackCancel = async (ctx) => {
 
 export const handleFeedbackMessage = async (ctx) => {
   if (!ctx.session?.feedbackAwaiting) return false;
+  if (hasConflictingBirthdayInput(ctx)) {
+    ctx.session.feedbackAwaiting = false;
+    return false;
+  }
 
   const incomingMessageText = ctx.message?.text;
   if (incomingMessageText) {

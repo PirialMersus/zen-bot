@@ -104,6 +104,7 @@ export const handleCreateReminder = async (ctx) => {
 
   ctx.session ??= {};
   ctx.session.isSettingCustomQuietHours = null;
+  ctx.session.isSettingBirthday = null;
   ctx.session.creatingReminder = {
     deleteAfterSeconds: null
   };

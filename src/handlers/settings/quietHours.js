@@ -9,6 +9,7 @@ import { renderSettings, handleSettings } from './general.js';
 import { handleTimezoneMenu, handleTimezoneRegion, handleTimezoneSet } from './timezone.js';
 import { handleLanguageMenu, handleLanguageSet } from './language.js';
 import { suppressExpectedError } from '../../utils/logger.js';
+import { clearConflictingInputModes, hasConflictingBirthdayInput } from '../../utils/inputModes.js';
 
 export {
   renderSettings,
@@ -21,6 +22,7 @@ export {
 };
 
 export const handleQuietHoursMenu = async (ctx) => {
+  if (ctx.session) ctx.session.isSettingBirthday = null;
   const userLanguage = await resolveUserLanguage(ctx);
   const texts = getTexts(userLanguage);
   await ctx.answerCbQuery().catch(suppressExpectedError);
@@ -62,6 +64,7 @@ export const handleQuietHoursCustomPrompt = async (ctx) => {
   await ctx.deleteMessage().catch(suppressExpectedError);
 
   ctx.session ??= {};
+  clearConflictingInputModes(ctx, 'isSettingCustomQuietHours');
   ctx.session.isSettingCustomQuietHours = true;
 
   await ctx.reply(texts.SETTINGS.QUIET_CUSTOM_PROMPT, { parse_mode: 'HTML' });
@@ -69,6 +72,10 @@ export const handleQuietHoursCustomPrompt = async (ctx) => {
 
 export const handleQuietHoursCustomInput = async (ctx) => {
   if (!ctx.session?.isSettingCustomQuietHours) return false;
+  if (hasConflictingBirthdayInput(ctx)) {
+    ctx.session.isSettingCustomQuietHours = null;
+    return false;
+  }
 
   const rawInputText = ctx.message?.text?.trim() || '';
   if (rawInputText.startsWith('/') || allKnownNavigationButtons.includes(rawInputText)) {

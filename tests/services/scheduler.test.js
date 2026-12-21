@@ -1,9 +1,11 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import Reminder from '../../src/models/Reminder.js';
 import User from '../../src/models/User.js';
 import { Pointer } from '../../src/models/Pointer.js';
 import { isQuietNow, getQuietEndDate } from '../../src/services/quietHours.js';
 import { getNextPointerForUser } from '../../src/services/pointers.js';
+import { runSchedulerTick } from '../../src/services/scheduler.js';
+import { BIRTHDAY_GREETINGS } from '../../src/constants/birthdayGreetings.js';
 
 describe('Планировщик и тихие часы (Scheduler & Quiet Hours)', () => {
   it('должен возвращать false, если тихие часы отключены', () => {
@@ -99,8 +101,12 @@ describe('Планировщик и тихие часы (Scheduler & Quiet Hours
     const morningDate = new Date('2026-10-28T05:00:00Z');
     const expectedEndDate = new Date('2026-10-28T07:15:00Z');
 
-    expect(getQuietEndDate(testUser, eveningDate).toISOString()).toBe(expectedEndDate.toISOString());
-    expect(getQuietEndDate(testUser, morningDate).toISOString()).toBe(expectedEndDate.toISOString());
+    expect(getQuietEndDate(testUser, eveningDate).toISOString()).toBe(
+      expectedEndDate.toISOString()
+    );
+    expect(getQuietEndDate(testUser, morningDate).toISOString()).toBe(
+      expectedEndDate.toISOString()
+    );
   });
 
   it('должен находить только активные напоминания, чей срок выполнения наступил', async () => {
@@ -264,5 +270,80 @@ describe('Рандомные напоминания — фильтр по тег
 
     expect(finalMessageText).not.toContain('автоудаление');
     expect(finalMessageText).toBe('Внимательность — это ключ\n\n— Будда');
+  });
+});
+
+describe('Планировщик с поздравлениями ко дню рождения', () => {
+  const createBirthdayTickUser = async (telegramId) =>
+    User.create({
+      telegramId,
+      timezone: 'UTC',
+      language: 'ru',
+      quietHours: { enabled: false, start: 23, end: 8, startMinute: 0, endMinute: 0 },
+      birthday: {
+        monthDay: '09-05',
+        source: 'manual',
+        cycleYear: null,
+        nextIndex: 0,
+        nextAllowedAt: null
+      }
+    });
+
+  const createMockBot = () => ({
+    telegram: {
+      sendMessage: vi.fn().mockResolvedValue({ message_id: 777 })
+    }
+  });
+
+  it('выполняет настоящий тик при пустой коллекции напоминаний и отправляет первое поздравление', async () => {
+    const telegramId = 93001;
+    await createBirthdayTickUser(telegramId);
+    const bot = createMockBot();
+
+    await runSchedulerTick(bot, new Date('2026-09-05T08:00:00.000Z'));
+
+    expect(bot.telegram.sendMessage).toHaveBeenCalledTimes(1);
+    expect(bot.telegram.sendMessage.mock.calls[0][0]).toBe(telegramId);
+    expect(bot.telegram.sendMessage.mock.calls[0][1]).toBe(BIRTHDAY_GREETINGS[0].ru);
+
+    const storedUser = await User.findOne({ telegramId }).lean();
+    expect(storedUser.birthday.nextIndex).toBe(1);
+    expect(storedUser.birthday.cycleYear).toBe(2026);
+  });
+
+  it('при совпадении с обычным напоминанием откладывает поздравление, но не дольше пяти минут от срока', async () => {
+    const telegramId = 93002;
+    await createBirthdayTickUser(telegramId);
+    const reminder = await Reminder.create({
+      userId: String(telegramId),
+      chatId: telegramId,
+      text: 'Обычное напоминание',
+      intervalMinutes: 60,
+      isActive: true,
+      nextRunAt: new Date('2026-09-05T08:00:00.000Z')
+    });
+    const bot = createMockBot();
+
+    // Тик 08:00: обычное напоминание уходит первым, поздравление отложено без траты текста.
+    await runSchedulerTick(bot, new Date('2026-09-05T08:00:00.000Z'));
+    expect(bot.telegram.sendMessage.mock.calls.map((call) => call[1])).toEqual([
+      'Обычное напоминание'
+    ]);
+    expect((await User.findOne({ telegramId }).lean()).birthday.nextIndex).toBe(0);
+
+    // Тик 08:05: напоминание снова совпадает в этом же тике, но отсрочка ограничена
+    // пятью минутами от срока поздравления — разрешены обе отправки.
+    await Reminder.updateOne(
+      { _id: reminder._id },
+      { $set: { nextRunAt: new Date('2026-09-05T08:05:00.000Z'), lockedAt: null } }
+    );
+    await runSchedulerTick(bot, new Date('2026-09-05T08:05:00.000Z'));
+
+    const sentTexts = bot.telegram.sendMessage.mock.calls.map((call) => call[1]);
+    expect(sentTexts.filter((text) => text === BIRTHDAY_GREETINGS[0].ru)).toHaveLength(1);
+    expect(sentTexts.filter((text) => text.includes('Обычное напоминание'))).toHaveLength(2);
+
+    const storedUser = await User.findOne({ telegramId }).lean();
+    expect(storedUser.birthday.nextIndex).toBe(1);
   });
 });
