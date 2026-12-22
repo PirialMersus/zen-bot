@@ -1,3 +1,4 @@
+// src/services/scheduler.js
 import { randomUUID } from 'node:crypto';
 import https from 'https';
 import { calcNextRun, calculateDailyNextRun, scheduleWithQuietHours } from './reminderSchedule.js';
@@ -13,6 +14,7 @@ import { processBirthdayGreetings } from './birthdayGreetings.js';
 import {
   deliverReminder,
   handleDeliveryError,
+  isExpoPushToken,
   getPointerTagForLanguage
 } from './reminderDelivery.js';
 
@@ -60,6 +62,18 @@ const performInactiveUsersCleanup = async (now) => {
     logError(error, { scope: 'inactiveUserCleanup' });
   }
 };
+
+const nextIntervalSlot = (reminder, now) => {
+  const due = reminder.nextRunAt;
+  const lateness = now.getTime() - due.getTime();
+  const tolerance = Math.min(TICK_MS, reminder.intervalMinutes * 30_000);
+  return calcNextRun(lateness >= tolerance ? now : due, reminder.intervalMinutes);
+};
+
+const deferUndeliverableReminder = (lease, now) =>
+  Reminder.updateOne(lease, {
+    $set: { lockOwner: null, lockedAt: null, nextRunAt: calcNextRun(now, 5) }
+  });
 
 const acquireReminderExecutionLock = async (reminder, now) => {
   const lockExpirationThreshold = new Date(now.getTime() - LOCK_TIMEOUT_MS);
@@ -174,6 +188,13 @@ export const runSchedulerTick = async (bot, now = new Date()) => {
           lockedAt: now,
           nextRunAt: lockedReminder.nextRunAt
         };
+        if (
+          targetUser?.notificationChannel === 'app' &&
+          !targetUser.pushTokens?.some(isExpoPushToken)
+        ) {
+          await deferUndeliverableReminder(lease, now);
+          continue;
+        }
         const userLanguage = SUPPORTED_LANGUAGES.includes(targetUser?.language)
           ? targetUser.language
           : DEFAULT_LANGUAGE;
@@ -223,9 +244,7 @@ export const runSchedulerTick = async (bot, now = new Date()) => {
             messageText
           });
           if (delivered === false) {
-            await Reminder.updateOne(lease, {
-              $set: { lockOwner: null, lockedAt: null, nextRunAt: calcNextRun(now, 5) }
-            });
+            await deferUndeliverableReminder(lease, now);
             continue;
           }
         } catch (deliveryError) {
@@ -248,7 +267,7 @@ export const runSchedulerTick = async (bot, now = new Date()) => {
                 targetUser?.timezone || DEFAULT_TIMEZONE,
                 now
               )
-            : calcNextRun(now, reminderItem.intervalMinutes);
+            : nextIntervalSlot(reminderItem, now);
         await Reminder.updateOne(lease, {
           $set: {
             lastSentAt: now,

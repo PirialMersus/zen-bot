@@ -1,3 +1,4 @@
+// src/services/reminderDelivery.js
 import { cleanupUser, isBlockedPrivateDelivery } from './cleanupUser.js';
 import { logError, suppressExpectedError } from '../utils/logger.js';
 import { isPointerInFavorites } from './pointers.js';
@@ -49,11 +50,12 @@ const getMediaFallbackCaption = (mediaType, language) => {
   return fallbackCaptions[mediaType]?.[language] || fallbackCaptions[mediaType]?.ru || '';
 };
 
+export const isExpoPushToken = (token) =>
+  typeof token === 'string' && /^(?:Exponent|Expo)PushToken\[[^\]]+\]$/.test(token);
+
 export const sendPushNotification = async (pushTokens, text, soundId, title = 'Напоминание') => {
   const messages = (pushTokens || [])
-    .filter(
-      (token) => typeof token === 'string' && /^(?:Exponent|Expo)PushToken\[[^\]]+\]$/.test(token)
-    )
+    .filter(isExpoPushToken)
     .map((token) => ({
       to: token,
       sound: 'default',
