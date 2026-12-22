@@ -22752,5 +22752,35 @@ Feel its current without getting caught up in it or swept away by it.
 Trust it and remain untouched by it.`,
     source: "Want Clarity",
     tags: ["stillness"]
+  },
+  {
+    number: 3217,
+    text: `Have you found someone wise who notices your mistakes and points them out? Follow them as you would someone showing you where treasure is buried.`,
+    source: "Dhammapada, 76",
+    tags: ["stillness"]
+  },
+  {
+    number: 3218,
+    text: `Try to correct mistakes through attention rather than willpower.`,
+    source: "Simone Weil",
+    tags: ["stillness"]
+  },
+  {
+    number: 3219,
+    text: `Just as I protect a wound on my body in a jostling crowd, so among unkind people I should protect the wound in my mind.`,
+    source: "Shantideva",
+    tags: ["stillness"]
+  },
+  {
+    number: 3220,
+    text: `As a bee gathers nectar and flies away without harming the flower, its color, or its fragrance, so may the wise live among others.`,
+    source: "Dhammapada, 49",
+    tags: ["stillness"]
+  },
+  {
+    number: 3221,
+    text: `Play a recording of someone speaking a language you don’t know. For a few seconds you hear the tone of the voice, the pauses, the breathing. Now listen to someone close to you speaking your native language. What stopped coming through the moment you “understood everything”?`,
+    source: null,
+    tags: ["stillness"]
   }
 ];

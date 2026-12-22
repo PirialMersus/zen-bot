@@ -22757,5 +22757,35 @@ Siente su fluir sin enredarte en ella ni dejarte arrastrar.
 Confía en ella y deja que pase sin que te altere.`,
     source: "Quiero Claridad",
     tags: ["silencio"]
+  },
+  {
+    number: 3217,
+    text: `¿Has encontrado a alguien sabio que se da cuenta de tus errores y te los señala? Síguelo como seguirías a quien te muestra dónde se esconde un tesoro.`,
+    source: "Dhammapada, 76",
+    tags: ["silencio"]
+  },
+  {
+    number: 3218,
+    text: `Intenta corregir los errores con atención, no a fuerza de voluntad.`,
+    source: "Simone Weil",
+    tags: ["silencio"]
+  },
+  {
+    number: 3219,
+    text: `Así como protejo una herida del cuerpo entre los empujones de una multitud, también debo proteger la herida de mi mente cuando estoy entre personas poco bondadosas.`,
+    source: "Shantideva",
+    tags: ["silencio"]
+  },
+  {
+    number: 3220,
+    text: `Así como la abeja recoge el néctar y se va sin dañar la flor, ni su color ni su aroma, así ha de vivir el sabio entre los demás.`,
+    source: "Dhammapada, 49",
+    tags: ["silencio"]
+  },
+  {
+    number: 3221,
+    text: `Pon una grabación de alguien hablando en un idioma que no conoces. Durante unos segundos oyes el timbre de la voz, las pausas, la respiración. Ahora escucha a alguien cercano hablar en tu lengua materna. ¿Qué dejaste de oír en cuanto «lo entendiste todo»?`,
+    source: null,
+    tags: ["silencio"]
   }
 ];
