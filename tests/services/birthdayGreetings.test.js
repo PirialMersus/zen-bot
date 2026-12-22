@@ -463,7 +463,7 @@ describe('Отправка поздравлений (processBirthdayGreetings)',
       pushTokens: ['ExponentPushToken[test-token]']
     });
     const bot = createMockBot();
-    const fetchMock = vi.fn().mockResolvedValue({ ok: true });
+    const fetchMock = vi.fn().mockResolvedValue({ ok: true, json: async () => ({ data: [{ status: 'ok' }] }) });
     vi.stubGlobal('fetch', fetchMock);
 
     await processBirthdayGreetings({ bot, now: BIRTHDAY_NOW, sentThisTick: new Set() });

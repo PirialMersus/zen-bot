@@ -1,3 +1,4 @@
+import { rescheduleForPreferences } from '../../services/reminderSchedule.js';
 import User from '../../models/User.js';
 import { getTexts } from '../../constants/texts.js';
 import { getTimezoneRegionsKeyboard } from '../../keyboard/timezoneRegions.js';
@@ -35,12 +36,13 @@ export const handleTimezoneSet = async (ctx) => {
   const texts = getTexts(userLanguage);
   const timezoneValue = ctx.callbackQuery.data.split(':').pop();
 
-  await User.findOneAndUpdate(
+  const updatedUser = await User.findOneAndUpdate(
     { telegramId: ctx.from.id },
     { timezone: timezoneValue },
-    { upsert: true }
+    { upsert: true, new: true }
   );
 
+  await rescheduleForPreferences(updatedUser, true);
   const confirmationText = texts.SETTINGS.TIMEZONE_SET(timezoneValue);
 
   await renderSettings(ctx, confirmationText);

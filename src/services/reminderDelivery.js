@@ -1,4 +1,4 @@
-import { cleanupUser } from './cleanupUser.js';
+import { cleanupUser, isBlockedPrivateDelivery } from './cleanupUser.js';
 import { logError, suppressExpectedError } from '../utils/logger.js';
 import { isPointerInFavorites } from './pointers.js';
 import { buildReminderPointerInlineKeyboard } from '../keyboard/pointers.js';
@@ -50,8 +50,10 @@ const getMediaFallbackCaption = (mediaType, language) => {
 };
 
 export const sendPushNotification = async (pushTokens, text, soundId, title = 'Напоминание') => {
-  const messages = pushTokens
-    .filter((token) => token && token.startsWith('ExponentPushToken'))
+  const messages = (pushTokens || [])
+    .filter(
+      (token) => typeof token === 'string' && /^(?:Exponent|Expo)PushToken\[[^\]]+\]$/.test(token)
+    )
     .map((token) => ({
       to: token,
       sound: 'default',
@@ -76,7 +78,15 @@ export const sendPushNotification = async (pushTokens, text, soundId, title = '�
     throw new Error(`Expo Push API error: ${response.status}`);
   }
 
-  return true;
+  const body = await response.json();
+  const tickets = Array.isArray(body?.data) ? body.data : [];
+  if (tickets.some((ticket) => ticket?.status === 'ok')) return true;
+  if (
+    Array.isArray(body?.errors) ||
+    (tickets.length === messages.length && tickets.every((ticket) => ticket?.status === 'error'))
+  )
+    return false;
+  throw new Error('Unknown Expo ticket response');
 };
 
 const scheduleMessageDeletion = (bot, chatId, messageId, deleteAfterSeconds) => {
@@ -97,14 +107,14 @@ export const deliverReminder = async ({
   const isPointerMessage = Boolean(currentPointer);
   const deleteAfterSeconds = getDeleteAfterSeconds(reminder);
 
-  const useApp = user?.notificationChannel === 'app' && user?.pushTokens?.length > 0;
+  const useApp = user?.notificationChannel === 'app';
   const pushTitle = getPushTitle(userLanguage);
 
   if (reminder.photoFileId) {
     const photoCaption = reminder.caption ? escapeHtml(reminder.caption) : '';
     if (useApp) {
       const fallbackCaption = getMediaFallbackCaption('photo', userLanguage);
-      await sendPushNotification(
+      return sendPushNotification(
         user.pushTokens,
         reminder.caption || fallbackCaption,
         reminder.soundId,
@@ -120,14 +130,14 @@ export const deliverReminder = async ({
       });
       scheduleMessageDeletion(bot, reminder.chatId, sentMessage?.message_id, deleteAfterSeconds);
     }
-    return;
+    return true;
   }
 
   if (reminder.videoFileId) {
     const videoCaption = reminder.caption ? escapeHtml(reminder.caption) : '';
     if (useApp) {
       const fallbackCaption = getMediaFallbackCaption('video', userLanguage);
-      await sendPushNotification(
+      return sendPushNotification(
         user.pushTokens,
         reminder.caption || fallbackCaption,
         reminder.soundId,
@@ -143,12 +153,11 @@ export const deliverReminder = async ({
       });
       scheduleMessageDeletion(bot, reminder.chatId, sentMessage?.message_id, deleteAfterSeconds);
     }
-    return;
+    return true;
   }
 
   if (useApp) {
-    await sendPushNotification(user.pushTokens, messageText, reminder.soundId, pushTitle);
-    return;
+    return sendPushNotification(user.pushTokens, messageText, reminder.soundId, pushTitle);
   }
 
   if (isPointerMessage) {
@@ -166,7 +175,7 @@ export const deliverReminder = async ({
     });
 
     scheduleMessageDeletion(bot, reminder.chatId, sentMessage?.message_id, deleteAfterSeconds);
-    return;
+    return true;
   }
 
   const keepKeyboard = deleteAfterSeconds
@@ -179,17 +188,18 @@ export const deliverReminder = async ({
   });
 
   scheduleMessageDeletion(bot, reminder.chatId, sentMessage?.message_id, deleteAfterSeconds);
+  return true;
 };
 
 /**
  * Sends a single plain-text birthday greeting over the regular transport:
- * the app push channel when configured and tokens exist, Telegram otherwise.
+ * the app push channel when selected, Telegram otherwise.
  * Resolves `true` when delivered, `false` when the request definitely did
  * not go out (push returned false). Telegram/API/network failures throw and
  * are classified by the caller.
  */
 export const deliverBirthdayGreeting = async ({ bot, user, text, language }) => {
-  const useApp = user?.notificationChannel === 'app' && user?.pushTokens?.length > 0;
+  const useApp = user?.notificationChannel === 'app';
 
   if (useApp) {
     const title = BIRTHDAY_PUSH_TITLES[language] || BIRTHDAY_PUSH_TITLES.ru;
@@ -201,7 +211,7 @@ export const deliverBirthdayGreeting = async ({ bot, user, text, language }) => 
   return true;
 };
 
-export const handleDeliveryError = async ({ error, reminder }) => {
+export const handleDeliveryError = async ({ error, reminder, lease }) => {
   const errorCode = error?.response?.error_code;
 
   logError(error, {
@@ -212,13 +222,14 @@ export const handleDeliveryError = async ({ error, reminder }) => {
     chatId: reminder.chatId
   });
 
-  if (errorCode === 403) {
+  if (isBlockedPrivateDelivery(error, reminder.userId, reminder.chatId)) {
     await cleanupUser(reminder.userId).catch((cleanupError) => {
       logError(cleanupError, { context: 'DELIVERY_CLEANUP_USER_ERROR', userId: reminder.userId });
     });
   }
 
   if (errorCode === 400) {
+    if (lease) return reminder.constructor.updateOne(lease, { $set: { isActive: false } });
     reminder.isActive = false;
     await reminder.save().catch((databaseSaveError) => {
       logError(databaseSaveError, {

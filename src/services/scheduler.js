@@ -1,12 +1,12 @@
+import { randomUUID } from 'node:crypto';
 import https from 'https';
-import { DateTime } from 'luxon';
+import { calcNextRun, calculateDailyNextRun, scheduleWithQuietHours } from './reminderSchedule.js';
 import Reminder from '../models/Reminder.js';
 import User from '../models/User.js';
 import { DEFAULT_TIMEZONE } from '../constants/timezones.js';
 import { SUPPORTED_LANGUAGES, DEFAULT_LANGUAGE } from '../constants/languages.js';
 import { logError } from '../utils/logger.js';
 import { cleanupUser } from './cleanupUser.js';
-import { createDatabaseBackup } from './backupService.js';
 import { isQuietNow, getQuietEndDate } from './quietHours.js';
 import { getNextPointerForUser, getNextFavoritePointerForUser } from '../services/pointers.js';
 import { processBirthdayGreetings } from './birthdayGreetings.js';
@@ -21,28 +21,7 @@ const INACTIVE_DAYS = 90;
 const DAY_MS = 24 * 60 * 60 * 1000;
 const LOCK_TIMEOUT_MS = 2 * 60 * 1000;
 
-export const calcNextRun = (from, minutes) => new Date(from.getTime() + minutes * 60 * 1000);
-
-export const calculateDailyNextRun = (
-  targetTime,
-  timezone = DEFAULT_TIMEZONE,
-  fromDate = new Date()
-) => {
-  const [targetHours, targetMinutes] = targetTime.split(':').map(Number);
-  const nowInTimezone = DateTime.fromJSDate(fromDate).setZone(timezone);
-  let nextOccurrence = nowInTimezone.set({
-    hour: targetHours,
-    minute: targetMinutes,
-    second: 0,
-    millisecond: 0
-  });
-
-  if (nextOccurrence <= nowInTimezone) {
-    nextOccurrence = nextOccurrence.plus({ days: 1 });
-  }
-
-  return nextOccurrence.toJSDate();
-};
+export { calcNextRun, calculateDailyNextRun } from './reminderSchedule.js';
 
 let lastCleanupDay = null;
 let isSchedulerTickProcessing = false;
@@ -61,12 +40,6 @@ const performInactiveUsersCleanup = async (now) => {
       },
       { telegramId: 1 }
     ).lean();
-
-    if (inactiveUsers.length > 0) {
-      await createDatabaseBackup('inactive_users_daily_cleanup').catch((backupError) => {
-        logError(backupError, { scope: 'inactiveUserCleanupBackup' });
-      });
-    }
 
     for (const inactiveUser of inactiveUsers) {
       const activeRemindersCount = await Reminder.countDocuments({
@@ -88,15 +61,16 @@ const performInactiveUsersCleanup = async (now) => {
   }
 };
 
-const acquireReminderExecutionLock = async (reminderId, now) => {
+const acquireReminderExecutionLock = async (reminder, now) => {
   const lockExpirationThreshold = new Date(now.getTime() - LOCK_TIMEOUT_MS);
   return Reminder.findOneAndUpdate(
     {
-      _id: reminderId,
+      _id: reminder._id,
+      nextRunAt: reminder.nextRunAt,
       isActive: true,
       $or: [{ lockedAt: null }, { lockedAt: { $lt: lockExpirationThreshold } }]
     },
-    { $set: { lockedAt: now } },
+    { $set: { lockedAt: now, lockOwner: randomUUID() } },
     { new: true }
   );
 };
@@ -143,7 +117,8 @@ export const runSchedulerTick = async (bot, now = new Date()) => {
     const usersCache = new Map();
     const sentThisTick = new Set();
 
-    for (const reminderItem of reminders) {
+    for (const candidate of reminders) {
+      let reminderItem = candidate;
       try {
         if (!reminderItem.text || !reminderItem.intervalMinutes) continue;
 
@@ -155,7 +130,7 @@ export const runSchedulerTick = async (bot, now = new Date()) => {
                 scope: 'schedulerFindUser',
                 userId: reminderItem.userId
               });
-              return null;
+              throw findUserError;
             }
           );
           usersCache.set(reminderItem.userId, targetUser);
@@ -163,17 +138,23 @@ export const runSchedulerTick = async (bot, now = new Date()) => {
 
         if (isQuietNow(targetUser, now)) {
           const quietEndDate = getQuietEndDate(targetUser, now);
-          const nextRunByInterval = calcNextRun(now, reminderItem.intervalMinutes);
-          const nextScheduledDate =
-            nextRunByInterval < quietEndDate ? nextRunByInterval : quietEndDate;
-
-          reminderItem.nextRunAt = nextScheduledDate;
-          await reminderItem.save().catch((databaseSaveError) => {
-            logError(databaseSaveError, {
-              scope: 'schedulerQuietHoursSave',
-              reminderId: reminderItem._id
-            });
-          });
+          await Reminder.updateOne(
+            {
+              _id: reminderItem._id,
+              nextRunAt: reminderItem.nextRunAt,
+              isActive: true,
+              $or: [
+                { lockedAt: null },
+                { lockedAt: { $lt: new Date(now.getTime() - LOCK_TIMEOUT_MS) } }
+              ]
+            },
+            {
+              $set: {
+                nextRunAt: quietEndDate,
+                quietDeferredFrom: reminderItem.quietDeferredFrom || reminderItem.nextRunAt
+              }
+            }
+          );
           continue;
         }
 
@@ -181,11 +162,18 @@ export const runSchedulerTick = async (bot, now = new Date()) => {
           continue;
         }
 
-        const lockedReminder = await acquireReminderExecutionLock(reminderItem._id, now);
+        const lockedReminder = await acquireReminderExecutionLock(reminderItem, now);
         if (!lockedReminder) {
           continue;
         }
 
+        reminderItem = lockedReminder;
+        const lease = {
+          _id: lockedReminder._id,
+          lockOwner: lockedReminder.lockOwner,
+          lockedAt: now,
+          nextRunAt: lockedReminder.nextRunAt
+        };
         const userLanguage = SUPPORTED_LANGUAGES.includes(targetUser?.language)
           ? targetUser.language
           : DEFAULT_LANGUAGE;
@@ -226,7 +214,7 @@ export const runSchedulerTick = async (bot, now = new Date()) => {
         }
 
         try {
-          await deliverReminder({
+          const delivered = await deliverReminder({
             bot,
             reminder: reminderItem,
             user: targetUser,
@@ -234,37 +222,40 @@ export const runSchedulerTick = async (bot, now = new Date()) => {
             currentPointer,
             messageText
           });
-        } catch (deliveryError) {
-          await handleDeliveryError({ error: deliveryError, reminder: reminderItem });
-          reminderItem.lockedAt = null;
-          await reminderItem.save().catch((databaseSaveError) => {
-            logError(databaseSaveError, {
-              scope: 'schedulerUnlockAfterDeliveryErrorSave',
-              reminderId: reminderItem._id
+          if (delivered === false) {
+            await Reminder.updateOne(lease, {
+              $set: { lockOwner: null, lockedAt: null, nextRunAt: calcNextRun(now, 5) }
             });
-          });
+            continue;
+          }
+        } catch (deliveryError) {
+          await handleDeliveryError({ error: deliveryError, reminder: reminderItem, lease });
+          const retryAfter = Number(deliveryError?.response?.parameters?.retry_after);
+          const next =
+            Number.isFinite(retryAfter) && retryAfter > 0
+              ? { nextRunAt: new Date(now.getTime() + retryAfter * 1000) }
+              : {};
+          await Reminder.updateOne(lease, { $set: { lockedAt: null, lockOwner: null, ...next } });
           continue;
         }
 
         sentThisTick.add(reminderItem.userId);
 
-        reminderItem.lastSentAt = now;
-        if (reminderItem.type === 'daily' && reminderItem.targetTime) {
-          const userTimezone = targetUser?.timezone || DEFAULT_TIMEZONE;
-          reminderItem.nextRunAt = calculateDailyNextRun(
-            reminderItem.targetTime,
-            userTimezone,
-            now
-          );
-        } else {
-          reminderItem.nextRunAt = calcNextRun(now, reminderItem.intervalMinutes);
-        }
-        reminderItem.lockedAt = null;
-        await reminderItem.save().catch((databaseSaveError) => {
-          logError(databaseSaveError, {
-            scope: 'schedulerNextRunSave',
-            reminderId: reminderItem._id
-          });
+        const regularNext =
+          reminderItem.type === 'daily' && reminderItem.targetTime
+            ? calculateDailyNextRun(
+                reminderItem.targetTime,
+                targetUser?.timezone || DEFAULT_TIMEZONE,
+                now
+              )
+            : calcNextRun(now, reminderItem.intervalMinutes);
+        await Reminder.updateOne(lease, {
+          $set: {
+            lastSentAt: now,
+            lockOwner: null,
+            lockedAt: null,
+            ...scheduleWithQuietHours(targetUser, regularNext)
+          }
         });
       } catch (itemError) {
         logError(itemError, { scope: 'reminderItem', reminderId: reminderItem._id });

@@ -12,6 +12,7 @@ describe('Главное меню и навигация', () => {
   it('должен отправлять приветственное сообщение и карточку онбординга часового пояса при вызове handleStart без параметров', async () => {
     const mockContext = createMockContext();
 
+    mockContext.state = { isNewUser: true };
     await handleStart(mockContext);
 
     expect(mockContext.reply).toHaveBeenCalledTimes(2);
@@ -19,10 +20,10 @@ describe('Главное меню и навигация', () => {
     expect(mockContext.reply.mock.calls[1][0]).toContain('Europe/Minsk');
     expect(mockContext.reply.mock.calls[1][0]).toContain('23:00–08:00');
     expect(
-      mockContext.reply.mock.calls[1][1].reply_markup.inline_keyboard[0][0].callback_data
+      mockContext.reply.mock.calls[1][1].reply_markup.inline_keyboard[1][0].callback_data
     ).toBe('settings:timezone');
     expect(
-      mockContext.reply.mock.calls[1][1].reply_markup.inline_keyboard[1][0].callback_data
+      mockContext.reply.mock.calls[1][1].reply_markup.inline_keyboard[2][0].callback_data
     ).toBe('settings:language');
   });
 
@@ -42,6 +43,7 @@ describe('Главное меню и навигация', () => {
       from: { id: customUserTelegramIdentifier }
     });
 
+    mockContext.state = { isNewUser: true };
     await handleStart(mockContext);
 
     expect(mockContext.reply).toHaveBeenCalledTimes(2);
@@ -65,6 +67,7 @@ describe('Главное меню и навигация', () => {
       from: { id: disabledQuietHoursUserTelegramIdentifier }
     });
 
+    mockContext.state = { isNewUser: true };
     await handleStart(mockContext);
 
     expect(mockContext.reply).toHaveBeenCalledTimes(2);
@@ -191,9 +194,9 @@ describe('Главное меню и навигация', () => {
 
     expect(mockContext.reply).toHaveBeenCalledTimes(2);
     const onboardingKeyboard = mockContext.reply.mock.calls[1][1].reply_markup.inline_keyboard;
-    expect(onboardingKeyboard).toHaveLength(3);
-    expect(onboardingKeyboard[2][0].text).toBe('🎂 Указать день рождения');
-    expect(onboardingKeyboard[2][0].callback_data).toBe('settings:birthday:set');
+    expect(onboardingKeyboard).toHaveLength(4);
+    expect(onboardingKeyboard[3][0].text).toBe('🎂 Указать день рождения');
+    expect(onboardingKeyboard[3][0].callback_data).toBe('settings:birthday:set');
   });
 
   it('не добавляет кнопку дня рождения при известной дате из Telegram', async () => {
@@ -206,7 +209,7 @@ describe('Главное меню и навигация', () => {
     await handleStart(mockContext);
 
     const onboardingKeyboard = mockContext.reply.mock.calls[1][1].reply_markup.inline_keyboard;
-    expect(onboardingKeyboard).toHaveLength(2);
+    expect(onboardingKeyboard).toHaveLength(3);
   });
 
   it('не добавляет кнопку дня рождения при ошибке проверки профиля', async () => {
@@ -219,7 +222,7 @@ describe('Главное меню и навигация', () => {
     await handleStart(mockContext);
 
     const onboardingKeyboard = mockContext.reply.mock.calls[1][1].reply_markup.inline_keyboard;
-    expect(onboardingKeyboard).toHaveLength(2);
+    expect(onboardingKeyboard).toHaveLength(3);
   });
 
   it('не добавляет кнопку дня рождения при повторном /start существующего пользователя', async () => {
@@ -231,8 +234,8 @@ describe('Главное меню и навигация', () => {
 
     await handleStart(mockContext);
 
-    const onboardingKeyboard = mockContext.reply.mock.calls[1][1].reply_markup.inline_keyboard;
-    expect(onboardingKeyboard).toHaveLength(2);
+    expect(mockContext.reply).toHaveBeenCalledTimes(1);
+    expect(mockContext.reply.mock.calls[0][0]).toBe(TEXTS.ru.MENU.MAIN);
   });
 
   it('не добавляет кнопку дня рождения при /start getcode', async () => {
@@ -265,8 +268,8 @@ describe('Главное меню и навигация', () => {
 
     expect(mockContext.reply).toHaveBeenCalledTimes(2);
     const onboardingKeyboard = mockContext.reply.mock.calls[1][1].reply_markup.inline_keyboard;
-    expect(onboardingKeyboard).toHaveLength(3);
-    expect(onboardingKeyboard[2][0].callback_data).toBe('settings:birthday:set');
+    expect(onboardingKeyboard).toHaveLength(4);
+    expect(onboardingKeyboard[3][0].callback_data).toBe('settings:birthday:set');
   });
 
   it('для существующего пользователя без даты не запрашивает дату при обычном взаимодействии, даже спустя 30 дней', async () => {

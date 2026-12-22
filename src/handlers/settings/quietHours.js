@@ -1,7 +1,6 @@
 import User from '../../models/User.js';
-import Reminder from '../../models/Reminder.js';
+import { rescheduleForPreferences } from '../../services/reminderSchedule.js';
 import { getTexts } from '../../constants/texts.js';
-import { getQuietEndDate } from '../../services/quietHours.js';
 import { quietHoursKeyboard } from '../../keyboard/quietHours.js';
 import { resolveUserLanguage } from '../../middlewares/activity.js';
 import { allKnownNavigationButtons } from '../../utils/navigation.js';
@@ -41,7 +40,7 @@ export const handleQuietHoursSetPreset = async (ctx) => {
   const startHour = Number(callbackSegments[callbackSegments.length - 2]);
   const endHour = Number(callbackSegments[callbackSegments.length - 1]);
 
-  await User.findOneAndUpdate(
+  const updatedUser = await User.findOneAndUpdate(
     { telegramId: ctx.from.id },
     {
       'quietHours.start': startHour,
@@ -49,9 +48,10 @@ export const handleQuietHoursSetPreset = async (ctx) => {
       'quietHours.end': endHour,
       'quietHours.endMinute': 0
     },
-    { upsert: true }
+    { upsert: true, new: true }
   );
 
+  await rescheduleForPreferences(updatedUser);
   const confirmationText = texts.SETTINGS.QUIET_SET_PRESET(startHour, endHour);
 
   await renderSettings(ctx, confirmationText);
@@ -118,7 +118,7 @@ export const handleQuietHoursCustomInput = async (ctx) => {
 
   ctx.session.isSettingCustomQuietHours = null;
 
-  await User.findOneAndUpdate(
+  const updatedUser = await User.findOneAndUpdate(
     { telegramId: ctx.from.id },
     {
       'quietHours.start': startHour,
@@ -126,9 +126,10 @@ export const handleQuietHoursCustomInput = async (ctx) => {
       'quietHours.end': endHour,
       'quietHours.endMinute': endMinute
     },
-    { upsert: true }
+    { upsert: true, new: true }
   );
 
+  await rescheduleForPreferences(updatedUser);
   const confirmationText = texts.SETTINGS.QUIET_CUSTOM_SUCCESS(
     startHour,
     endHour,
@@ -144,36 +145,12 @@ export const handleQuietToggle = async (ctx) => {
   const user = await User.findOne({ telegramId: ctx.from.id });
   const nextQuietState = !user?.quietHours?.enabled;
 
-  await User.findOneAndUpdate(
+  const updatedUser = await User.findOneAndUpdate(
     { telegramId: ctx.from.id },
     { 'quietHours.enabled': nextQuietState },
-    { upsert: true }
+    { upsert: true, new: true }
   );
 
-  if (!nextQuietState && user) {
-    const currentMoment = new Date();
-    const previousQuietUser = {
-      ...user.toObject(),
-      quietHours: {
-        ...user.quietHours,
-        enabled: true
-      }
-    };
-    const quietEndDate = getQuietEndDate(previousQuietUser, currentMoment);
-
-    if (quietEndDate > currentMoment) {
-      await Reminder.updateMany(
-        {
-          userId: ctx.from.id,
-          isActive: true,
-          nextRunAt: { $gt: currentMoment, $lte: quietEndDate }
-        },
-        {
-          $set: { nextRunAt: currentMoment }
-        }
-      );
-    }
-  }
-
+  await rescheduleForPreferences(updatedUser);
   await renderSettings(ctx);
 };

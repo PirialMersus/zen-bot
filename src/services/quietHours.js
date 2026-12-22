@@ -1,14 +1,9 @@
 import { DateTime } from 'luxon';
 
-const DEFAULT_OFFSET_HOURS = 3;
+import { DEFAULT_TIMEZONE } from '../constants/timezones.js';
 
-const getUserDateTime = (user, date) => {
-  if (user?.timezone) {
-    return DateTime.fromJSDate(date).setZone(user.timezone);
-  }
-
-  return DateTime.fromJSDate(date).plus({ hours: DEFAULT_OFFSET_HOURS });
-};
+const getUserDateTime = (user, date) =>
+  DateTime.fromJSDate(date).setZone(user?.timezone || DEFAULT_TIMEZONE);
 
 export const isQuietNow = (user, date = new Date()) => {
   const quietSettings = user?.quietHours;
@@ -47,12 +42,6 @@ export const getQuietEndDate = (user, date = new Date()) => {
 
   const targetEndHour = quietSettings.end ?? 8;
   const targetEndMinute = quietSettings.endMinute ?? 0;
-  let quietEndDateTime = userCurrentDateTime.set({
-    hour: targetEndHour,
-    minute: targetEndMinute,
-    second: 0,
-    millisecond: 0
-  });
 
   const currentTotalMinutesFromMidnight =
     userCurrentDateTime.hour * 60 + userCurrentDateTime.minute;
@@ -60,12 +49,15 @@ export const getQuietEndDate = (user, date = new Date()) => {
     (quietSettings.start ?? 23) * 60 + (quietSettings.startMinute ?? 0);
   const endTotalMinutesFromMidnight = targetEndHour * 60 + targetEndMinute;
 
-  if (
+  const endsTomorrow =
     startTotalMinutesFromMidnight > endTotalMinutesFromMidnight &&
-    currentTotalMinutesFromMidnight >= startTotalMinutesFromMidnight
-  ) {
-    quietEndDateTime = quietEndDateTime.plus({ days: 1 });
-  }
-
+    currentTotalMinutesFromMidnight >= startTotalMinutesFromMidnight;
+  const endDay = endsTomorrow ? userCurrentDateTime.plus({ days: 1 }) : userCurrentDateTime;
+  const quietEndDateTime = endDay.set({
+    hour: targetEndHour,
+    minute: targetEndMinute,
+    second: 0,
+    millisecond: 0
+  });
   return quietEndDateTime.toJSDate();
 };

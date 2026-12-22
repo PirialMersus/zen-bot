@@ -1,4 +1,5 @@
-import { calculateDailyNextRun } from '../../services/scheduler.js';
+import { clearConflictingInputModes } from '../../utils/inputModes.js';
+import { calculateDailyNextRun, scheduleWithQuietHours } from '../../services/reminderSchedule.js';
 import Reminder from '../../models/Reminder.js';
 import User from '../../models/User.js';
 import { getTexts, isDoNotDeleteText, COMBINED_AUTO_DELETE_MAP } from '../../constants/texts.js';
@@ -7,12 +8,16 @@ import { DEFAULT_TIMEZONE } from '../../constants/timezones.js';
 import { reminderTextKeyboard } from '../../keyboard/reminderText.js';
 import { getIntervalKeyboard } from '../../keyboard/intervals.js';
 import { getDeleteAfterKeyboard } from '../../keyboard/deleteAfter.js';
-import { mainKeyboard } from '../../keyboard/main.js';
+import { getRemindersKeyboard } from '../../keyboard/reminders.js';
 import { resolveUserLanguage } from '../../middlewares/activity.js';
 import { countUserFavoritePointers } from '../../services/pointers.js';
 import { previewText } from '../../utils/text.js';
 import { escapeHtml } from '../../utils/escapeHtml.js';
-import { formatInterval, formatAutoDelete } from '../../services/remindersFormat.js';
+import {
+  formatInterval,
+  formatAutoDelete,
+  formatNextRunTime
+} from '../../services/remindersFormat.js';
 import {
   MAX_REMINDERS_PER_USER,
   MAX_REMINDER_INTERVAL_MINUTES,
@@ -94,6 +99,8 @@ export const renderReminderStep = async (ctx) => {
 };
 
 export const handleCreateReminder = async (ctx) => {
+  ctx.session ??= {};
+  clearConflictingInputModes(ctx);
   const existingRemindersCount = await Reminder.countDocuments({ userId: ctx.from.id });
   if (existingRemindersCount >= MAX_REMINDERS_PER_USER) {
     const userLanguage = await resolveUserLanguage(ctx);
@@ -102,9 +109,6 @@ export const handleCreateReminder = async (ctx) => {
     return;
   }
 
-  ctx.session ??= {};
-  ctx.session.isSettingCustomQuietHours = null;
-  ctx.session.isSettingBirthday = null;
   ctx.session.creatingReminder = {
     deleteAfterSeconds: null
   };
@@ -342,15 +346,16 @@ export const finalizeReminder = async (ctx) => {
   const userLanguage = await resolveUserLanguage(ctx);
   const texts = getTexts(userLanguage);
 
+  const user = await User.findOne({ telegramId: ctx.from.id });
+  const userTimezone = user?.timezone || DEFAULT_TIMEZONE;
   let nextRunDate;
   if (data.type === 'daily' && data.targetTime) {
-    const user = await User.findOne({ telegramId: ctx.from.id });
-    const userTimezone = user?.timezone || DEFAULT_TIMEZONE;
     nextRunDate = calculateDailyNextRun(data.targetTime, userTimezone, now);
   } else {
     nextRunDate = new Date(now.getTime() + data.intervalMinutes * 60 * 1000);
   }
 
+  const schedule = scheduleWithQuietHours(user, nextRunDate);
   await Reminder.create({
     userId: ctx.from.id,
     chatId: ctx.chat.id,
@@ -365,19 +370,11 @@ export const finalizeReminder = async (ctx) => {
     isActive: true,
     isRandomPointer: Boolean(data.isRandomPointer),
     isFavoritePointer: Boolean(data.isFavoritePointer),
-    nextRunAt: nextRunDate
+    ...schedule
   });
 
   const intervalLabel = formatInterval(data, userLanguage);
   const autoDeleteLabel = formatAutoDelete(data.deleteAfterSeconds, userLanguage);
-
-  await ctx.reply(
-    `<i>${intervalLabel}</i>
-<i>${autoDeleteLabel}</i>
-
-«${escapeHtml(cleanText)}»`,
-    { parse_mode: 'HTML' }
-  );
 
   if (!data.photoFileId && !data.videoFileId) {
     await saveLastReminderText(ctx, cleanText);
@@ -386,8 +383,15 @@ export const finalizeReminder = async (ctx) => {
   ctx.session.creatingReminder = null;
   ctx.session.reminderStep = null;
 
-  await ctx.reply(`<i>${texts.REMINDERS.CREATED}</i>`, {
-    parse_mode: 'HTML',
-    ...mainKeyboard(ctx, userLanguage)
-  });
+  const first = formatNextRunTime(schedule.nextRunAt, userTimezone, userLanguage);
+  await ctx.reply(
+    [
+      texts.REMINDERS.CREATED,
+      '',
+      `«${escapeHtml(previewText(cleanText, 220))}»`,
+      `<i>${intervalLabel} · ${autoDeleteLabel}</i>`,
+      `🕒 ${texts.FIRST_RUN}: ${first} (${escapeHtml(userTimezone)})`
+    ].join('\n'),
+    { parse_mode: 'HTML', ...getRemindersKeyboard(userLanguage) }
+  );
 };

@@ -275,10 +275,10 @@ describe('Избранные указатели', () => {
 
     const firstFavBtn = firstMsgOptions.reply_markup.inline_keyboard
       .flat()
-      .find((b) => b.callback_data?.includes(String(first._id)));
+      .find((b) => b.callback_data?.startsWith('pointer:fav_toggle:' + first._id));
     const secondFavBtn = secondMsgOptions.reply_markup.inline_keyboard
       .flat()
-      .find((b) => b.callback_data?.includes(String(second._id)));
+      .find((b) => b.callback_data?.startsWith('pointer:fav_toggle:' + second._id));
 
     expect(firstFavBtn).toBeDefined();
     expect(secondFavBtn).toBeDefined();

@@ -1,4 +1,7 @@
 const RUSSIAN_UI = {
+  POINTER_SEARCH: "🔎 Поиск по автору или фразе",
+  ONBOARDING_POINTER: "🪷 Прочитать указатель",
+  FEEDBACK_REPLY: "✍️ Ответить",
   POINTER_PREV: '⬅️ Предыдущий',
   POINTER_PREV_FAV: '⬅️ Предыдущий ⭐',
   POINTER_NEXT: '➡️ Следующий',
@@ -17,7 +20,7 @@ const RUSSIAN_UI = {
   POINTER_TO_MENU: '⬅️ В меню',
 
   REMINDER_CREATE: '➕ Создать',
-  REMINDER_MY: '📋 Список',
+  REMINDER_MY: '📋 Мои напоминания',
   REMINDER_RANDOM: '🎲 Случайный',
   REMINDER_FAVORITE: '⭐ Из избранного',
 
@@ -35,6 +38,9 @@ const RUSSIAN_UI = {
 };
 
 const ENGLISH_UI = {
+  POINTER_SEARCH: "🔎 Search by author or phrase",
+  ONBOARDING_POINTER: "🪷 Read a pointer",
+  FEEDBACK_REPLY: "✍️ Reply",
   POINTER_PREV: '⬅️ Previous',
   POINTER_PREV_FAV: '⬅️ Previous ⭐',
   POINTER_NEXT: '➡️ Next',
@@ -53,7 +59,7 @@ const ENGLISH_UI = {
   POINTER_TO_MENU: '⬅️ To menu',
 
   REMINDER_CREATE: '➕ Create',
-  REMINDER_MY: '📋 List',
+  REMINDER_MY: '📋 My reminders',
   REMINDER_RANDOM: '🎲 Random',
   REMINDER_FAVORITE: '⭐ From favorites',
 
@@ -71,6 +77,9 @@ const ENGLISH_UI = {
 };
 
 const UKRAINIAN_UI = {
+  POINTER_SEARCH: "🔎 Пошук за автором або фразою",
+  ONBOARDING_POINTER: "🪷 Прочитати вказівник",
+  FEEDBACK_REPLY: "✍️ Відповісти",
   POINTER_PREV: '⬅️ Попередній',
   POINTER_PREV_FAV: '⬅️ Попередній ⭐',
   POINTER_NEXT: '➡️ Наступний',
@@ -89,7 +98,7 @@ const UKRAINIAN_UI = {
   POINTER_TO_MENU: '⬅️ До меню',
 
   REMINDER_CREATE: '➕ Створити',
-  REMINDER_MY: '📋 Список',
+  REMINDER_MY: '📋 Мої нагадування',
   REMINDER_RANDOM: '🎲 Випадковий',
   REMINDER_FAVORITE: '⭐ З обраного',
 
@@ -107,6 +116,9 @@ const UKRAINIAN_UI = {
 };
 
 const SPANISH_UI = {
+  POINTER_SEARCH: "🔎 Buscar por autor o frase",
+  ONBOARDING_POINTER: "🪷 Leer un puntero",
+  FEEDBACK_REPLY: "✍️ Responder",
   POINTER_PREV: '⬅️ Anterior',
   POINTER_PREV_FAV: '⬅️ Anterior ⭐',
   POINTER_NEXT: '➡️ Siguiente',
@@ -125,7 +137,7 @@ const SPANISH_UI = {
   POINTER_TO_MENU: '⬅️ Al menú',
 
   REMINDER_CREATE: '➕ Crear',
-  REMINDER_MY: '📋 Lista',
+  REMINDER_MY: '📋 Mis recordatorios',
   REMINDER_RANDOM: '🎲 Aleatorio',
   REMINDER_FAVORITE: '⭐ De favoritos',
 

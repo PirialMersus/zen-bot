@@ -130,13 +130,13 @@ describe('Публичный поиск указателей по команде
 
     const inlineButtons = paginationOptions.reply_markup.inline_keyboard.flat();
     expect(inlineButtons).toHaveLength(1);
-    expect(inlineButtons[0].callback_data).toBe('search:more');
+    expect(inlineButtons[0].callback_data).toMatch(/^search:more:[\w-]+$/);
     expect(inlineButtons[0].text).toContain('7');
 
     const firstMoreContext = createMockContext({
       userId: testUserId,
       session: { ...searchContext.session },
-      callbackData: 'search:more'
+      callbackData: inlineButtons[0].callback_data
     });
 
     await handleSearchMorePointers(firstMoreContext);
@@ -149,7 +149,7 @@ describe('Публичный поиск указателей по команде
     const secondMoreContext = createMockContext({
       userId: testUserId,
       session: { ...firstMoreContext.session },
-      callbackData: 'search:more'
+      callbackData: firstMoreContext.reply.mock.calls[5][1].reply_markup.inline_keyboard[0][0].callback_data
     });
 
     await handleSearchMorePointers(secondMoreContext);

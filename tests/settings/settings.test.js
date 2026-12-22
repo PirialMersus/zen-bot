@@ -62,6 +62,7 @@ describe('Настройки пользователя (Settings)', () => {
       userId: String(telegramUserId),
       chatId: telegramUserId,
       text: 'Ждущее утра напоминание',
+      quietDeferredFrom: new Date(now.getTime() - 60000),
       intervalMinutes: 15,
       isActive: true,
       nextRunAt: new Date(now.getTime() + 30 * 60 * 1000)

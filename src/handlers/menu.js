@@ -1,3 +1,5 @@
+import { clearConflictingInputModes } from '../utils/inputModes.js';
+import { getUi } from '../constants/ui.js';
 import { Markup } from 'telegraf';
 import { getTexts } from '../constants/texts.js';
 import { mainKeyboard } from '../keyboard/main.js';
@@ -34,13 +36,7 @@ const formatQuietHoursSchedule = (quietHoursSettings, userLanguage = 'ru') => {
 
 export const handleStart = async (ctx) => {
   ctx.session ??= {};
-  ctx.session.reminderStep = null;
-  ctx.session.creatingReminder = null;
-  ctx.session.isSettingCustomQuietHours = null;
-  ctx.session.isSettingBirthday = null;
-  ctx.session.isWaitingForSearchQuery = false;
-  ctx.session.searchLanguage = null;
-  ctx.session.lastFailedSearchQuery = null;
+  clearConflictingInputModes(ctx);
   ctx.session.pointerHistory = null;
   ctx.session.pointerHistoryIndex = null;
   ctx.session.favoriteHistory = null;
@@ -55,6 +51,11 @@ export const handleStart = async (ctx) => {
 
   const userLanguage = await resolveUserLanguage(ctx);
   const texts = getTexts(userLanguage);
+
+  if (!ctx.state?.isNewUser) {
+    await ctx.reply(texts.MENU.MAIN, mainKeyboard(ctx, userLanguage));
+    return;
+  }
 
   await ctx.reply(texts.MENU.START, mainKeyboard(ctx, userLanguage));
 
@@ -98,6 +99,11 @@ export const handleStart = async (ctx) => {
     ]);
   }
 
+  const ui = getUi(userLanguage);
+  onboardingKeyboardRows.unshift([
+    Markup.button.callback(ui.ONBOARDING_POINTER, 'start:pointer'),
+    Markup.button.callback(ui.REMINDER_CREATE, 'start:reminder')
+  ]);
   const timezoneOnboardingKeyboard = Markup.inlineKeyboard(onboardingKeyboardRows);
 
   await ctx
@@ -116,6 +122,7 @@ export const handleStart = async (ctx) => {
 };
 
 export const handleHelp = async (ctx) => {
+  clearConflictingInputModes(ctx);
   const userLanguage = await resolveUserLanguage(ctx);
   const texts = getTexts(userLanguage);
   await ctx.reply(texts.MENU.HELP, mainKeyboard(ctx, userLanguage));

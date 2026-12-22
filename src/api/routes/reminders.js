@@ -1,3 +1,4 @@
+import { scheduleWithQuietHours } from '../../services/reminderSchedule.js';
 import express from 'express';
 import mongoose from 'mongoose';
 import Reminder from '../../models/Reminder.js';
@@ -97,7 +98,7 @@ router.post('/', authMiddleware, async (req, res) => {
       isActive: true,
       isRandomPointer: Boolean(isRandomPointer),
       isFavoritePointer: Boolean(isFavoritePointer),
-      nextRunAt: new Date(now.getTime() + parsedInterval * 60 * 1000)
+      ...scheduleWithQuietHours(req.user, new Date(now.getTime() + parsedInterval * 60 * 1000))
     });
 
     res.status(201).json(reminder);
@@ -185,9 +186,10 @@ router.patch('/:id', authMiddleware, async (req, res) => {
     }
 
     if (incomingUpdates.intervalMinutes !== undefined) {
-      sanitizedUpdates.nextRunAt = new Date(
-        Date.now() + incomingUpdates.intervalMinutes * 60 * 1000
-      );
+      Object.assign(sanitizedUpdates, scheduleWithQuietHours(req.user,
+        new Date(Date.now() + incomingUpdates.intervalMinutes * 60 * 1000)));
+      sanitizedUpdates.lockedAt = null;
+      sanitizedUpdates.lockOwner = null;
     }
 
     if (Object.keys(sanitizedUpdates).length === 0) {

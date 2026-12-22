@@ -1,3 +1,5 @@
+import { isNavigationButton } from './utils/navigation.js';
+import { clearConflictingInputModes } from './utils/inputModes.js';
 import { Telegraf, session } from 'telegraf';
 import { getButtonVariants } from './constants/buttons.js';
 import { TEXTS, getTexts, isDoNotDeleteText, COMBINED_AUTO_DELETE_MAP } from './constants/texts.js';
@@ -71,14 +73,34 @@ import {
 import { mainKeyboard } from './keyboard/main.js';
 import { getSupportInlineKeyboard } from './keyboard/support.js';
 import { activityMiddleware, resolveUserLanguage } from './middlewares/activity.js';
-import { createMongoSessionStore } from './storage/sessionStore.js';
+import { botSessionStore } from './storage/sessionStore.js';
 import { suppressExpectedError } from './utils/logger.js';
-import { cleanupUser } from './services/cleanupUser.js';
+import { cleanupUser, getBlockedPrivateChatId } from './services/cleanupUser.js';
 
 export const bot = new Telegraf(process.env.BOT_TOKEN);
 
-bot.use(session({ store: createMongoSessionStore() }));
+bot.on('my_chat_member', async (ctx) => {
+  const targetTelegramUserId = getBlockedPrivateChatId(ctx.myChatMember);
+  if (targetTelegramUserId) {
+    await cleanupUser(targetTelegramUserId).catch((cleanupError) => {
+      console.error('CHAT_MEMBER_CLEANUP_USER_ERROR', cleanupError?.message || cleanupError);
+    });
+  }
+});
+
+bot.use(session({ store: botSessionStore }));
 bot.use(activityMiddleware);
+bot.use(async (ctx, next) => {
+  const text = ctx.message?.text || '';
+  const callback = ctx.callbackQuery?.data || '';
+  if ((ctx.session?.feedbackAwaiting || ctx.session?.adminBroadcastStep) &&
+      (text.startsWith('/') || isNavigationButton(text) || callback) &&
+      callback !== 'broadcast:confirm' && callback !== 'broadcast:cancel') {
+    clearConflictingInputModes(ctx);
+  }
+  if (/^(settings:|timezone:)/.test(callback)) clearConflictingInputModes(ctx);
+  return next();
+});
 
 bot.catch((err, ctx) => {
   console.error('BOT_ERROR', err?.message, err?.stack, {
@@ -137,7 +159,7 @@ bot.action('get_auth_code', handleGetAuthCode);
 bot.action('fallback:create_reminder', handleFallbackCreateReminder);
 bot.action(/^pointer:prev/, handlePrevPointer);
 bot.action(/^pointer:next/, handleNextPointer);
-bot.action('pointer:to_reminder', handlePointerToReminder);
+bot.action(/^pointer:to_reminder(?::|$)/, handlePointerToReminder);
 bot.action(/^pointer:fav_toggle/, handleToggleFavoritePointer);
 bot.action('pointer:fav_info', handleFavoriteInfo);
 bot.action('pointer:to_menu', handlePointerToMenu);
@@ -152,7 +174,7 @@ bot.hears(getButtonVariants('REMINDERS'), handleReminders);
 bot.hears(getButtonVariants('SETTINGS'), handleSettings);
 
 bot.hears(getUiVariants('REMINDER_CREATE'), handleCreateReminder);
-bot.hears(getUiVariants('REMINDER_MY'), handleMyReminders);
+bot.hears([...getUiVariants('REMINDER_MY'), '📋 Список', '📋 List', '📋 Lista'], handleMyReminders);
 
 bot.hears(getUiVariants('INTERVAL_5'), (ctx) => handleIntervalPreset(ctx, 5));
 bot.hears(getUiVariants('INTERVAL_15'), (ctx) => handleIntervalPreset(ctx, 15));
@@ -170,6 +192,15 @@ bot.action('broadcast:cancel', handleAdminBroadcastCancel);
 bot.action('feedback:start', handleFeedbackStart);
 bot.action('feedback:cancel', handleFeedbackCancel);
 
+bot.action('start:pointer', async ctx => {
+  await ctx.answerCbQuery().catch(suppressExpectedError);
+  await handlePointersMenu(ctx);
+});
+bot.action('start:reminder', async ctx => {
+  await ctx.answerCbQuery().catch(suppressExpectedError);
+  await handleCreateReminder(ctx);
+});
+bot.hears(getUiVariants('POINTER_SEARCH'), handleSearchPointers);
 bot.action('settings:timezone', handleTimezoneMenu);
 bot.action(/^timezone:region:/, handleTimezoneRegion);
 bot.action(/^timezone:set:/, handleTimezoneSet);
@@ -183,7 +214,7 @@ bot.action('settings:quiet_hours:menu', handleQuietHoursMenu);
 bot.action(/^settings:quiet_hours:preset:/, handleQuietHoursSetPreset);
 bot.action('settings:quiet_hours:custom', handleQuietHoursCustomPrompt);
 
-bot.action('reminder:list', handleReminderListCallback);
+bot.action(/^reminder:list(?::\d+)?$/, handleReminderListCallback);
 bot.action(/^reminder:view:/, handleViewReminder);
 
 bot.action('settings:quiet_toggle', handleQuietToggle);
@@ -192,6 +223,7 @@ bot.action('settings:birthday:set', handleBirthdayInputPrompt);
 bot.action('settings:birthday:delete', handleBirthdayDelete);
 
 bot.action('settings:back', async (ctx) => {
+  clearConflictingInputModes(ctx);
   const userLanguage = await resolveUserLanguage(ctx);
   const texts = getTexts(userLanguage);
   await ctx.answerCbQuery().catch(suppressExpectedError);
@@ -217,10 +249,11 @@ bot.hears(/^\/p(?:ointer)?(?:_(?:en|ru|uk|es))?\s+\d+$/i, handleAdminGetPointerB
 
 bot.command(['find', 'f'], handleSearchPointers);
 bot.hears(/^\/(?:find|f)(?:_(?:en|ru|uk|es))?(?:\s+.*)?$/i, handleSearchPointers);
-bot.action('search:more', handleSearchMorePointers);
+bot.action(/^search:more(?::[\w-]+)?$/, handleSearchMorePointers);
 bot.action('search:cancel', handleCancelSearch);
 
 bot.hears(getButtonVariants('SUPPORT'), async (ctx) => {
+  clearConflictingInputModes(ctx);
   const userLanguage = await resolveUserLanguage(ctx);
   const texts = getTexts(userLanguage);
   await ctx.reply(texts.SUPPORT, getSupportInlineKeyboard(userLanguage));
@@ -242,16 +275,6 @@ bot.hears(allowedIntervalOptions, async (ctx) => {
   }
 
   await handleDeleteAfterPreset(ctx, COMBINED_AUTO_DELETE_MAP[incomingMessageText]);
-});
-
-bot.on('my_chat_member', async (ctx) => {
-  const newChatMemberStatus = ctx.myChatMember?.new_chat_member?.status;
-  const targetTelegramUserId = ctx.from?.id || ctx.myChatMember?.chat?.id;
-  if (newChatMemberStatus === 'kicked' && targetTelegramUserId) {
-    await cleanupUser(targetTelegramUserId).catch((cleanupError) => {
-      console.error('CHAT_MEMBER_CLEANUP_USER_ERROR', cleanupError?.message || cleanupError);
-    });
-  }
 });
 
 bot.on('photo', async (ctx) => {

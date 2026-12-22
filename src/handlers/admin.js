@@ -1,9 +1,11 @@
+import { getUi } from '../constants/ui.js';
+import { getButtons } from '../constants/buttons.js';
 import { Markup } from 'telegraf';
 import Reminder from '../models/Reminder.js';
 import User from '../models/User.js';
 import { escapeHtml } from '../utils/escapeHtml.js';
 import { isAdministratorContext } from '../utils/admin.js';
-import { cleanupUser } from '../services/cleanupUser.js';
+import { cleanupUser, isBlockedPrivateDelivery } from '../services/cleanupUser.js';
 import { getPointerByNumber, isPointerInFavorites } from '../services/pointers.js';
 import { buildPointerInlineKeyboard, formatPointerText, handleSearchPointers } from './pointers.js';
 import { allKnownNavigationButtons } from '../utils/navigation.js';
@@ -187,7 +189,7 @@ export const handleAdminBroadcastConfirm = async (ctx) => {
 
   const allTelegramUsers = await User.find(
     { telegramId: { $exists: true, $ne: null } },
-    { telegramId: 1 }
+    { telegramId: 1, language: 1 }
   )
     .lean()
     .catch(() => []);
@@ -196,11 +198,10 @@ export const handleAdminBroadcastConfirm = async (ctx) => {
   let successfulDeliveriesCount = 0;
   let failedDeliveriesCount = 0;
 
-  const feedbackInlineKeyboard = Markup.inlineKeyboard([
-    [Markup.button.callback('✍️ Ответить', 'feedback:start')]
-  ]);
-
   for (const recipientUser of allTelegramUsers) {
+    const feedbackInlineKeyboard = Markup.inlineKeyboard([
+      [Markup.button.callback(getUi(recipientUser.language).FEEDBACK_REPLY, 'feedback:start')]
+    ]);
     let wasMessageDelivered = false;
     for (let deliveryAttempt = 0; deliveryAttempt < 2; deliveryAttempt += 1) {
       try {
@@ -217,7 +218,7 @@ export const handleAdminBroadcastConfirm = async (ctx) => {
         break;
       } catch (deliveryError) {
         const errorCode = deliveryError?.response?.error_code || deliveryError?.code;
-        if (errorCode === 403) {
+        if (isBlockedPrivateDelivery(deliveryError, recipientUser.telegramId, recipientUser.telegramId)) {
           await cleanupUser(recipientUser.telegramId).catch((cleanupError) => {
             console.error('BROADCAST_CLEANUP_USER_ERROR', cleanupError?.message || cleanupError);
           });
@@ -251,21 +252,17 @@ export const handleAdminBroadcastConfirm = async (ctx) => {
 
 export const handleFeedbackStart = async (ctx) => {
   ctx.session ??= {};
-  clearConflictingInputModes(ctx, 'feedbackAwaiting');
-  ctx.session.feedbackAwaiting = true;
+  clearConflictingInputModes(ctx);
 
   await ctx.answerCbQuery().catch(suppressExpectedError);
 
-  const promptText = [
-    '✍️ <b>Обратная связь</b>',
-    '',
-    'Напишите ваш ответ одним сообщением (можно отправить текст, фото или видео).'
-  ].join('\n');
-
+  const language = await resolveUserLanguage(ctx);
+  const promptText = getTexts(language).FEEDBACK_PROMPT;
   await ctx.reply(promptText, {
     parse_mode: 'HTML',
-    ...Markup.inlineKeyboard([[Markup.button.callback('❌ Отмена', 'feedback:cancel')]])
+    ...Markup.inlineKeyboard([[Markup.button.callback(getButtons(language).CANCEL, 'feedback:cancel')]])
   });
+  ctx.session.feedbackAwaiting = true;
 };
 
 export const handleFeedbackCancel = async (ctx) => {
@@ -298,37 +295,36 @@ export const handleFeedbackMessage = async (ctx) => {
     }
   }
 
+  const administratorTelegramIdentifier = process.env.CREATOR_ID;
+  const admin = await User.findOne({ telegramId: administratorTelegramIdentifier }, { language: 1 }).lean();
+  const adminTexts = getTexts(admin?.language);
   const senderFirstName = ctx.from?.first_name || '';
   const senderLastName = ctx.from?.last_name || '';
   const senderFullName =
-    [senderFirstName, senderLastName].filter(Boolean).join(' ') || 'Пользователь';
-  const senderUsernameString = ctx.from?.username ? `@${ctx.from.username}` : 'нет username';
+    [senderFirstName, senderLastName].filter(Boolean).join(' ') || adminTexts.FEEDBACK_USER;
+  const senderUsernameString = ctx.from?.username ? `@${ctx.from.username}` : adminTexts.FEEDBACK_NO_USERNAME;
   const senderTelegramIdentifier = ctx.from?.id;
 
   const adminNotificationHeader = [
-    '📬 <b>Новый ответ на рассылку!</b>',
+    adminTexts.FEEDBACK_HEADER,
     '',
-    `От: <b>${escapeHtml(senderFullName)}</b> (${escapeHtml(senderUsernameString)})`,
+    `${adminTexts.FEEDBACK_FROM}: <b>${escapeHtml(senderFullName)}</b> (${escapeHtml(senderUsernameString)})`,
     `ID: <code>${escapeHtml(senderTelegramIdentifier)}</code>`
   ].join('\n');
 
-  const administratorTelegramIdentifier = process.env.CREATOR_ID;
-
-  await ctx.telegram
-    .sendMessage(administratorTelegramIdentifier, adminNotificationHeader, {
-      parse_mode: 'HTML'
-    })
-    .catch(suppressExpectedError);
-
-  await ctx.telegram
-    .copyMessage(administratorTelegramIdentifier, ctx.chat.id, ctx.message.message_id)
-    .catch(suppressExpectedError);
-
   ctx.session.feedbackAwaiting = false;
-
-  const userLanguage = await resolveUserLanguage(ctx);
-  const texts = getTexts(userLanguage);
-
+  const language = await resolveUserLanguage(ctx);
+  const texts = getTexts(language);
+  try {
+    await ctx.telegram.sendMessage(administratorTelegramIdentifier, adminNotificationHeader, { parse_mode: 'HTML' });
+    await ctx.telegram.copyMessage(administratorTelegramIdentifier, ctx.chat.id, ctx.message.message_id);
+  } catch (error) {
+    suppressExpectedError(error);
+    await ctx.reply(texts.FEEDBACK_FAILED, Markup.inlineKeyboard([
+      [Markup.button.callback(getUi(language).FEEDBACK_REPLY, 'feedback:start')]
+    ]));
+    return true;
+  }
   await ctx.reply(texts.FEEDBACK_SUCCESS);
 
   return true;

@@ -20,6 +20,8 @@ const schema = new mongoose.Schema({
   isRandomPointer: { type: Boolean, default: false },
   isFavoritePointer: { type: Boolean, default: false },
 
+  quietDeferredFrom: { type: Date, default: null },
+  lockOwner: { type: String, default: null },
   lockedAt: { type: Date, default: null },
 
   type: { type: String, enum: ['interval', 'daily'], default: 'interval' },

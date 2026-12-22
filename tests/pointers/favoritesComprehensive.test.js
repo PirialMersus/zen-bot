@@ -105,7 +105,7 @@ describe('Всестороннее тестирование функционал
     const toRemCtx1 = createMockContext({
       userId: testUserId,
       session: { ...ctxRandom.session },
-      callbackData: 'pointer:to_reminder'
+      callbackData: ctxRandom.reply.mock.calls.flatMap(call => call[1]?.reply_markup?.inline_keyboard?.flat() || []).find(button => button.callback_data?.startsWith('pointer:to_reminder:')).callback_data
     });
     await handlePointerToReminder(toRemCtx1);
     expect(toRemCtx1.session.creatingReminder.text).toBe(ctxRandom.session.lastPointerText);
@@ -115,7 +115,7 @@ describe('Всестороннее тестирование функционал
     const toRemCtx2 = createMockContext({
       userId: testUserId,
       session: { ...ctxFav.session },
-      callbackData: 'pointer:to_reminder'
+      callbackData: ctxFav.reply.mock.calls.flatMap(call => call[1]?.reply_markup?.inline_keyboard?.flat() || []).find(button => button.callback_data?.startsWith('pointer:to_reminder:')).callback_data
     });
     await handlePointerToReminder(toRemCtx2);
     expect(toRemCtx2.session.creatingReminder.text).toBe(ctxFav.session.lastPointerText);
@@ -125,7 +125,7 @@ describe('Всестороннее тестирование функционал
     const toRemCtx3 = createMockContext({
       userId: testUserId,
       session: { ...ctxSearch.session },
-      callbackData: 'pointer:to_reminder'
+      callbackData: ctxSearch.reply.mock.calls.flatMap(call => call[1]?.reply_markup?.inline_keyboard?.flat() || []).find(button => button.callback_data?.startsWith('pointer:to_reminder:')).callback_data
     });
     await handlePointerToReminder(toRemCtx3);
     expect(toRemCtx3.session.creatingReminder.text).toBe(ctxSearch.session.lastPointerText);
@@ -135,7 +135,7 @@ describe('Всестороннее тестирование функционал
     const toRemCtx4 = createMockContext({
       userId: testUserId,
       session: { ...ctxNum.session },
-      callbackData: 'pointer:to_reminder'
+      callbackData: ctxNum.reply.mock.calls.flatMap(call => call[1]?.reply_markup?.inline_keyboard?.flat() || []).find(button => button.callback_data?.startsWith('pointer:to_reminder:')).callback_data
     });
     await handlePointerToReminder(toRemCtx4);
     expect(toRemCtx4.session.creatingReminder.text).toBe('Указатель по номеру 55');

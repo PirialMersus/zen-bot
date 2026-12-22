@@ -66,3 +66,9 @@ export class MongoSessionStore {
 }
 
 export const createMongoSessionStore = () => new MongoSessionStore();
+export const botSessionStore = createMongoSessionStore();
+export const forgetUserSessions = id => {
+  for (const key of botSessionStore.memoryFallbackStore.keys()) {
+    if (key.startsWith(String(id) + ':')) botSessionStore.memoryFallbackStore.delete(key);
+  }
+};

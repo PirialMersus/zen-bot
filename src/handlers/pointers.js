@@ -1,15 +1,12 @@
-import { Markup } from 'telegraf';
+import { formatPointerText } from '../utils/pointerText.js';
 import {
   getNextPointerForUser,
   getNextFavoritePointerForUser,
   getPointerById,
   isPointerInFavorites,
   toggleFavoritePointer,
-  countUserFavoritePointers,
-  findPointersByText,
-  countPointersByText
+  countUserFavoritePointers
 } from '../services/pointers.js';
-import { getIntervalKeyboard } from '../keyboard/intervals.js';
 import { mainKeyboard } from '../keyboard/main.js';
 import {
   getPointersMenuKeyboard,
@@ -20,17 +17,13 @@ import { cancelDeletionTimer, hasDeletionTimer } from '../services/deletionTimer
 import { getTexts } from '../constants/texts.js';
 import { getUi } from '../constants/ui.js';
 import { resolveUserLanguage } from '../middlewares/activity.js';
-import { previewText } from '../utils/text.js';
-import { escapeHtml } from '../utils/escapeHtml.js';
-import { isNavigationButton } from '../utils/navigation.js';
-import { handleReminderText, REMINDER_STEP } from './reminders.js';
+import { handleReminderText, REMINDER_STEP, renderReminderStep } from './reminders.js';
 import { suppressExpectedError } from '../utils/logger.js';
-import { clearConflictingInputModes, hasConflictingBirthdayInput } from '../utils/inputModes.js';
+import { clearConflictingInputModes } from '../utils/inputModes.js';
 
 export { buildPointerInlineKeyboard };
 
-export const formatPointerText = (pointer) =>
-  pointer?.source ? `${pointer.text}\n\n— ${pointer.source}` : pointer?.text || '';
+export { formatPointerText } from '../utils/pointerText.js';
 
 export const handlePointer = async (ctx) => {
   const userLanguage = await resolveUserLanguage(ctx);
@@ -80,10 +73,7 @@ export const handlePointer = async (ctx) => {
 
 export const handlePointersMenu = async (ctx) => {
   ctx.session ??= {};
-  ctx.session.reminderStep = null;
-  ctx.session.creatingReminder = null;
-  ctx.session.isSettingCustomQuietHours = null;
-  ctx.session.isSettingBirthday = null;
+  clearConflictingInputModes(ctx);
   const userLanguage = await resolveUserLanguage(ctx);
   const texts = getTexts(userLanguage);
   await ctx.reply(texts.POINTERS.MENU_LABEL, getPointersMenuKeyboard(userLanguage));
@@ -505,30 +495,25 @@ export const handlePointerToReminder = async (ctx) => {
     await ctx.answerCbQuery().catch(suppressExpectedError);
   }
 
-  const text = ctx.session?.lastPointerText || ctx.callbackQuery?.message?.text;
-  if (!text) return;
-
   const userLanguage = await resolveUserLanguage(ctx);
   const texts = getTexts(userLanguage);
+  const [, , language, id] = (ctx.callbackQuery?.data || '').split(':');
+  const card = ctx.callbackQuery?.message;
+  const legacyId = !id && card?.reply_markup?.inline_keyboard?.flat()
+    .find(button => button.callback_data?.startsWith('pointer:fav_toggle:'))?.callback_data.split(':')[2];
+  const pointer = (id || legacyId) ? await getPointerById(id || legacyId, language || userLanguage) : null;
+  const text = id ? pointer?.text : ctx.callbackQuery ? (pointer?.text || card?.text) : ctx.session?.lastPointerText;
+  if (!text) return ctx.reply(texts.EXPIRED_POINTER);
 
   ctx.session ??= {};
+  clearConflictingInputModes(ctx);
   ctx.session.creatingReminder = {
     text,
     fromPointer: true
   };
 
-  ctx.session.reminderStep = 'INTERVAL';
-
-  const preview = previewText(text);
-
-  await ctx.reply(
-    `<i>${texts.REMINDERS.ASK_INTERVAL}</i>
-
-«${escapeHtml(preview)}»
-
-<i>${texts.REMINDERS.ASK_INTERVAL_HINT}</i>`,
-    { parse_mode: 'HTML', ...getIntervalKeyboard(userLanguage) }
-  );
+  ctx.session.reminderStep = REMINDER_STEP.INTERVAL;
+  await renderReminderStep(ctx);
 };
 
 export const handlePointerToMenu = async (ctx) => {
@@ -549,220 +534,7 @@ export const handlePointerToMenu = async (ctx) => {
   await ctx.reply(texts.MENU.MAIN, mainKeyboard(ctx, userLanguage));
 };
 
-export const executePointersSearch = async (ctx, searchPhrase, targetLanguage) => {
-  ctx.session ??= {};
-  clearConflictingInputModes(ctx, 'isWaitingForSearchQuery');
-  const portionSizeLimit = 5;
-  const texts = getTexts(targetLanguage);
-
-  const [totalFoundCount, foundPointersList] = await Promise.all([
-    countPointersByText(searchPhrase, targetLanguage),
-    findPointersByText(searchPhrase, targetLanguage, portionSizeLimit, 0)
-  ]);
-
-  if (totalFoundCount === 0 || foundPointersList.length === 0) {
-    ctx.session ??= {};
-    const normalizedQuery = searchPhrase.trim().toLowerCase();
-    const isRepeatedFailedQuery = ctx.session.lastFailedSearchQuery === normalizedQuery;
-    ctx.session.isWaitingForSearchQuery = true;
-    ctx.session.searchLanguage = targetLanguage;
-    ctx.session.lastFailedSearchQuery = normalizedQuery;
-
-    const notFoundMessage = isRepeatedFailedQuery
-      ? texts.SEARCH.NOT_FOUND_REPEAT(searchPhrase, targetLanguage)
-      : texts.SEARCH.NOT_FOUND(searchPhrase, targetLanguage);
-
-    await ctx.reply(
-      notFoundMessage,
-      Markup.inlineKeyboard([[Markup.button.callback(texts.SEARCH.CANCEL_BUTTON, 'search:cancel')]])
-    );
-    return true;
-  }
-
-  ctx.session ??= {};
-  ctx.session.isWaitingForSearchQuery = false;
-  ctx.session.searchLanguage = null;
-  ctx.session.lastFailedSearchQuery = null;
-
-  for (const singlePointerRecord of foundPointersList) {
-    const formattedPointerMessage = formatPointerText(singlePointerRecord);
-    ctx.session.lastPointerText = singlePointerRecord.text;
-    ctx.session.lastPointerId = String(singlePointerRecord._id);
-
-    const isFavorite = await isPointerInFavorites(ctx.from?.id, singlePointerRecord._id);
-
-    await ctx.reply(
-      formattedPointerMessage,
-      buildPointerInlineKeyboard({
-        pointerId: singlePointerRecord._id,
-        isFavorite,
-        mode: 'random',
-        language: targetLanguage
-      })
-    );
-  }
-
-  if (totalFoundCount > foundPointersList.length) {
-    const remainingCount = totalFoundCount - foundPointersList.length;
-    ctx.session.searchState = {
-      query: searchPhrase,
-      language: targetLanguage,
-      offset: foundPointersList.length,
-      total: totalFoundCount
-    };
-
-    await ctx.reply(
-      texts.SEARCH.PAGINATION_STATUS(totalFoundCount, foundPointersList.length),
-      Markup.inlineKeyboard([
-        [Markup.button.callback(texts.SEARCH.MORE_BUTTON(remainingCount), 'search:more')]
-      ])
-    );
-  }
-
-  return true;
-};
-
-export const handleSearchPointers = async (ctx) => {
-  ctx.session ??= {};
-  clearConflictingInputModes(ctx, 'isWaitingForSearchQuery');
-
-  const rawIncomingMessageText = ctx.message?.text || '';
-  const trimmedLowerCasedText = rawIncomingMessageText.trim().toLowerCase();
-
-  let targetPointerLanguage = await resolveUserLanguage(ctx);
-  const languageModifierMatch = trimmedLowerCasedText.match(/(?:^|\s|_)(en|ru|uk|es)(?:\s|$)/i);
-  if (languageModifierMatch) {
-    targetPointerLanguage = languageModifierMatch[1].toLowerCase();
-  }
-
-  let extractedSearchPhrase = rawIncomingMessageText
-    .replace(/^\/(?:find|search|f)(?:_(?:en|ru|uk|es))?(?:\s+|$)/i, '')
-    .trim();
-
-  extractedSearchPhrase = extractedSearchPhrase
-    .replace(/^(?:en|ru|uk|es)\s+/i, '')
-    .replace(/\s+(?:en|ru|uk|es)$/i, '')
-    .trim();
-
-  const texts = getTexts(targetPointerLanguage);
-
-  if (!extractedSearchPhrase) {
-    ctx.session ??= {};
-    ctx.session.isWaitingForSearchQuery = true;
-    ctx.session.searchLanguage = targetPointerLanguage;
-    ctx.session.lastFailedSearchQuery = null;
-    await ctx.reply(texts.SEARCH.HINT);
-    return true;
-  }
-
-  ctx.session ??= {};
-  ctx.session.lastFailedSearchQuery = null;
-
-  return executePointersSearch(ctx, extractedSearchPhrase, targetPointerLanguage);
-};
-
-export const handleSearchQueryInput = async (ctx) => {
-  if (!ctx.session?.isWaitingForSearchQuery) return false;
-  if (hasConflictingBirthdayInput(ctx)) {
-    ctx.session.isWaitingForSearchQuery = false;
-    ctx.session.searchLanguage = null;
-    ctx.session.lastFailedSearchQuery = null;
-    return false;
-  }
-
-  const rawInputText = ctx.message?.text?.trim() || '';
-  if (!rawInputText) return false;
-
-  if (rawInputText.startsWith('/') || isNavigationButton(rawInputText)) {
-    ctx.session.isWaitingForSearchQuery = false;
-    ctx.session.searchLanguage = null;
-    ctx.session.lastFailedSearchQuery = null;
-    return false;
-  }
-
-  const targetLanguage = ctx.session.searchLanguage || (await resolveUserLanguage(ctx));
-
-  return executePointersSearch(ctx, rawInputText, targetLanguage);
-};
-
-export const handleCancelSearch = async (ctx) => {
-  ctx.session ??= {};
-  ctx.session.isWaitingForSearchQuery = false;
-  ctx.session.searchLanguage = null;
-  ctx.session.lastFailedSearchQuery = null;
-
-  if (ctx.callbackQuery) {
-    await ctx.answerCbQuery().catch(suppressExpectedError);
-    await ctx.deleteMessage().catch(suppressExpectedError);
-  }
-
-  const userLanguage = await resolveUserLanguage(ctx);
-  const texts = getTexts(userLanguage);
-  await ctx.reply(texts.SEARCH.CANCELLED, mainKeyboard(ctx, userLanguage));
-};
-
-export const handleSearchMorePointers = async (ctx) => {
-  const searchState = ctx.session?.searchState;
-  const userLanguage = await resolveUserLanguage(ctx);
-  const texts = getTexts(searchState?.language || userLanguage);
-
-  if (!searchState || !searchState.query) {
-    await ctx
-      .answerCbQuery(texts.SEARCH.EXPIRED_SESSION, { show_alert: true })
-      .catch(suppressExpectedError);
-    return;
-  }
-
-  await ctx.answerCbQuery().catch(suppressExpectedError);
-
-  const portionSizeLimit = 5;
-  const nextPointers = await findPointersByText(
-    searchState.query,
-    searchState.language,
-    portionSizeLimit,
-    searchState.offset
-  );
-
-  if (nextPointers.length === 0) {
-    await ctx
-      .editMessageText(texts.SEARCH.ALL_SHOWN(searchState.total))
-      .catch(suppressExpectedError);
-    delete ctx.session.searchState;
-    return;
-  }
-
-  await ctx.editMessageReplyMarkup().catch(suppressExpectedError);
-
-  for (const singlePointerRecord of nextPointers) {
-    const formattedPointerMessage = formatPointerText(singlePointerRecord);
-    ctx.session.lastPointerText = singlePointerRecord.text;
-    ctx.session.lastPointerId = String(singlePointerRecord._id);
-
-    const isFavorite = await isPointerInFavorites(ctx.from?.id, singlePointerRecord._id);
-
-    await ctx.reply(
-      formattedPointerMessage,
-      buildPointerInlineKeyboard({
-        pointerId: singlePointerRecord._id,
-        isFavorite,
-        mode: 'random',
-        language: searchState.language
-      })
-    );
-  }
-
-  searchState.offset += nextPointers.length;
-
-  if (searchState.offset < searchState.total) {
-    const remainingCount = searchState.total - searchState.offset;
-    await ctx.reply(
-      texts.SEARCH.PAGINATION_STATUS(searchState.total, searchState.offset),
-      Markup.inlineKeyboard([
-        [Markup.button.callback(texts.SEARCH.MORE_BUTTON(remainingCount), 'search:more')]
-      ])
-    );
-  } else {
-    await ctx.reply(texts.SEARCH.ALL_SHOWN(searchState.total));
-    delete ctx.session.searchState;
-  }
-};
+export {
+  executePointersSearch, handleSearchPointers, handleSearchQueryInput, handleCancelSearch,
+  handleSearchMorePointers
+} from './pointerSearch.js';

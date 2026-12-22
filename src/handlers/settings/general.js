@@ -1,3 +1,4 @@
+import { clearConflictingInputModes } from '../../utils/inputModes.js';
 import User from '../../models/User.js';
 import { settingsKeyboard } from '../../keyboard/settings.js';
 import { getTexts } from '../../constants/texts.js';
@@ -54,9 +55,6 @@ export const renderSettings = async (ctx, prefixMessage = '') => {
 
 export const handleSettings = async (ctx) => {
   ctx.session ??= {};
-  ctx.session.reminderStep = null;
-  ctx.session.creatingReminder = null;
-  ctx.session.isSettingCustomQuietHours = null;
-  ctx.session.isSettingBirthday = null;
+  clearConflictingInputModes(ctx);
   await renderSettings(ctx);
 };

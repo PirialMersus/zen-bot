@@ -288,7 +288,7 @@ describe('Стресс-тестирование и граничные сцена
       session: {}
     });
     await handlePointerToReminder(emptyPointerToReminderContext);
-    expect(emptyPointerToReminderContext.reply).not.toHaveBeenCalled();
+    expect(emptyPointerToReminderContext.reply).toHaveBeenCalledWith(expect.stringContaining('недоступен'));
 
     const emptyToggleContext = createMockContext({
       userId,

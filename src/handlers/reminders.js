@@ -1,3 +1,4 @@
+import { clearConflictingInputModes } from '../utils/inputModes.js';
 import Reminder from '../models/Reminder.js';
 import User from '../models/User.js';
 import { getTexts } from '../constants/texts.js';
@@ -47,21 +48,19 @@ export {
 
 export const handleReminders = async (ctx) => {
   ctx.session ??= {};
-  ctx.session.reminderStep = null;
-  ctx.session.creatingReminder = null;
-  ctx.session.isSettingCustomQuietHours = null;
-  ctx.session.isSettingBirthday = null;
+  clearConflictingInputModes(ctx);
   const userLanguage = await resolveUserLanguage(ctx);
   const texts = getTexts(userLanguage);
   await ctx.reply(texts.MENU.REMINDERS, getRemindersKeyboard(userLanguage));
 };
 
 export const handleMyReminders = async (ctx) => {
+  clearConflictingInputModes(ctx);
   const userLanguage = await resolveUserLanguage(ctx);
   const texts = getTexts(userLanguage);
 
   const [reminders, user] = await Promise.all([
-    Reminder.find({ userId: ctx.from.id }).sort({ createdAt: 1 }),
+    Reminder.find({ userId: ctx.from.id }).sort({ createdAt: 1, _id: 1 }),
     User.findOne({ telegramId: ctx.from.id })
   ]);
 

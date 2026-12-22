@@ -1,3 +1,4 @@
+import { scheduleWithQuietHours } from '../../src/services/reminderSchedule.js';
 import { describe, expect, it, vi } from 'vitest';
 import Reminder from '../../src/models/Reminder.js';
 import User from '../../src/models/User.js';
@@ -150,34 +151,18 @@ describe('Планировщик и тихие часы (Scheduler & Quiet Hours
     expect(readyReminders[0].userId).toBe(1001);
   });
 
-  it('должен сдвигать короткое напоминание в тихие часы на свой интервал', () => {
-    const testUser = {
-      quietHours: { enabled: true, start: 23, end: 8 },
-      timezone: 'UTC'
-    };
-    const currentNightTime = new Date('2026-10-27T23:15:00Z');
-    const intervalMinutes = 5;
-
-    const quietEndDate = getQuietEndDate(testUser, currentNightTime);
-    const nextByInterval = new Date(currentNightTime.getTime() + intervalMinutes * 60 * 1000);
-    const nextScheduledDate = nextByInterval < quietEndDate ? nextByInterval : quietEndDate;
-
-    expect(nextScheduledDate.toISOString()).toBe('2026-10-27T23:20:00.000Z');
+  it('переносит короткое напоминание на конец тихих часов и сохраняет номинальную дату', () => {
+    const user = { timezone: 'UTC', quietHours: { enabled: true, start: 23, end: 8 } };
+    const due = new Date('2026-10-27T23:15:00Z');
+    expect(scheduleWithQuietHours(user, due)).toEqual({
+      nextRunAt: new Date('2026-10-28T08:00:00Z'), quietDeferredFrom: due
+    });
   });
 
-  it('должен сдвигать суточное напоминание в тихие часы на момент окончания тихих часов', () => {
-    const testUser = {
-      quietHours: { enabled: true, start: 23, end: 8 },
-      timezone: 'UTC'
-    };
-    const currentNightTime = new Date('2026-10-28T07:19:00Z');
-    const intervalMinutes = 1440;
-
-    const quietEndDate = getQuietEndDate(testUser, currentNightTime);
-    const nextByInterval = new Date(currentNightTime.getTime() + intervalMinutes * 60 * 1000);
-    const nextScheduledDate = nextByInterval < quietEndDate ? nextByInterval : quietEndDate;
-
-    expect(nextScheduledDate.toISOString()).toBe('2026-10-28T08:00:00.000Z');
+  it('не переносит дневное напоминание вне тишины', () => {
+    const user = { timezone: 'UTC', quietHours: { enabled: true, start: 23, end: 8 } };
+    const due = new Date('2026-10-27T16:15:00Z');
+    expect(scheduleWithQuietHours(user, due)).toEqual({ nextRunAt: due, quietDeferredFrom: null });
   });
 });
 

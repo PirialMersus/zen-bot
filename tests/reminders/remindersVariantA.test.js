@@ -145,8 +145,8 @@ describe('Управление напоминаниями (Вариант А)', 
     expect(mockContext.reply).toHaveBeenCalledTimes(1);
     const [replyText, replyOptions] = mockContext.reply.mock.calls[0];
     expect(replyText.length).toBeLessThanOrEqual(3900);
-    expect(replyText).toContain('… и ещё');
-    expect(replyOptions.reply_markup.inline_keyboard.flat().length).toBe(60);
+    expect(replyText).toContain('1/8');
+    expect(replyOptions.reply_markup.inline_keyboard.flat().filter(b => b.callback_data.startsWith('reminder:view:'))).toHaveLength(8);
   });
 
   it('должен отображать время автоудаления в списке напоминаний, если оно задано', async () => {

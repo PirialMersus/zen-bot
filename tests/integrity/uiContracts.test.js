@@ -19,6 +19,8 @@ import User from '../../src/models/User.js';
 import { createMockContext } from '../helpers/mockContext.js';
 import { BUTTONS } from '../../src/constants/buttons.js';
 import { UI } from '../../src/constants/ui.js';
+import { getPointersMenuKeyboard } from '../../src/keyboard/pointers.js';
+import { getIntervalKeyboard } from '../../src/keyboard/intervals.js';
 import { TEXTS } from '../../src/constants/texts.js';
 import { clearUserCache } from '../../src/middlewares/activity.js';
 
@@ -28,6 +30,19 @@ describe('Контракты пользовательского интерфей
     await Pointer.deleteMany({});
     await Reminder.deleteMany({});
     await User.deleteMany({});
+  });
+
+  it.each(['ru', 'en', 'uk', 'es'])('keeps pointer search beside Back and interval choices on one screen (%s)', (language) => {
+    const ui = UI[language], buttons = BUTTONS[language];
+    expect(getPointersMenuKeyboard(language).reply_markup.keyboard).toEqual([
+      [ui.POINTER_RANDOM, ui.POINTER_FAVORITE],
+      [buttons.BACK, ui.POINTER_SEARCH]
+    ]);
+    expect(getIntervalKeyboard(language).reply_markup.keyboard).toEqual([
+      [ui.INTERVAL_5, ui.INTERVAL_15],
+      [ui.INTERVAL_60, ui.INTERVAL_1440],
+      [buttons.BACK, buttons.CANCEL]
+    ]);
   });
 
   describe('Контракт меню указателей (Pointers UI)', () => {
@@ -120,7 +135,8 @@ describe('Контракты пользовательского интерфей
     it('handleStart должен отправлять постоянную нижнюю клавиатуру главного меню и онбординг часового пояса', async () => {
       const mockContext = createMockContext({ userId: 2001 });
 
-      await handleStart(mockContext);
+      mockContext.state = { ...mockContext.state, isNewUser: true };
+    await handleStart(mockContext);
 
       expect(mockContext.reply).toHaveBeenCalledTimes(2);
       const [, keyboardOptions] = mockContext.reply.mock.calls[0];
@@ -139,7 +155,7 @@ describe('Контракты пользовательского интерфей
       const [onboardingText, onboardingOptions] = mockContext.reply.mock.calls[1];
       expect(onboardingText).toContain('Europe/Minsk');
       expect(onboardingOptions.reply_markup.inline_keyboard).toBeDefined();
-      expect(onboardingOptions.reply_markup.inline_keyboard[0][0].callback_data).toBe(
+      expect(onboardingOptions.reply_markup.inline_keyboard[1][0].callback_data).toBe(
         'settings:timezone'
       );
     });

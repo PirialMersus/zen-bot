@@ -1,3 +1,4 @@
+import { rescheduleForPreferences } from '../../services/reminderSchedule.js';
 import express from 'express';
 import { IANAZone } from 'luxon';
 import { logError } from '../../utils/logger.js';
@@ -68,7 +69,9 @@ router.patch('/settings', authMiddleware, async (req, res) => {
       };
     }
 
+    const timezoneChanged = req.user.isModified('timezone');
     await req.user.save();
+    if (timezoneChanged || quietHours !== undefined) await rescheduleForPreferences(req.user, timezoneChanged);
 
     res.json({
       _id: req.user._id,

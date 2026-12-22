@@ -352,4 +352,41 @@ describe('API безопасность и мультиязычность ука�
       beforePatchTimestamp + 120 * 60 * 1000 - 1000
     );
   });
+
+  it('проводит напоминание мобильного клиента от создания в тихие часы до изменения и удаления', async () => {
+    const telegramId = 39107;
+    vi.useFakeTimers({ toFake: ['Date'] });
+    vi.setSystemTime(new Date('2026-12-07T23:00:00Z'));
+    try {
+      const code = generateAuthCode();
+      await User.create({ telegramId, timezone: 'UTC', quietHours: { enabled: true, start: 23, end: 8 },
+        authCode: code, authCodeExpiresAt: new Date(Date.now() + 60000) });
+      const login = await fetch(serverBaseUrl + '/api/auth/verify', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ code, telegramId })
+      });
+      expect(login.status).toBe(200);
+      const { token } = await login.json();
+      const request = (path, method = 'GET', data) => fetch(serverBaseUrl + '/api/' + path, {
+        method, headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' },
+        ...(data ? { body: JSON.stringify(data) } : {})
+      });
+      const created = await request('reminders', 'POST', { text: 'Read', intervalMinutes: 10 });
+      expect(created.status).toBe(201);
+      const reminder = await created.json();
+      expect(reminder.nextRunAt).toBe('2026-12-08T08:00:00.000Z');
+      const changed = await request('reminders/' + reminder._id, 'PATCH', { intervalMinutes: 20, text: 'Read a chapter' });
+      expect(changed.status).toBe(200);
+      expect((await changed.json()).quietDeferredFrom).toBe('2026-12-07T23:20:00.000Z');
+      const prefs = await request('user/settings', 'PATCH', { quietHours: { enabled: false, start: 23, end: 8 } });
+      expect(prefs.status).toBe(200);
+      expect(await (await request('reminders')).json()).toEqual([expect.objectContaining({
+        _id: reminder._id, text: 'Read a chapter', nextRunAt: '2026-12-07T23:20:00.000Z', quietDeferredFrom: null
+      })]);
+      expect((await request('reminders/' + reminder._id, 'DELETE')).status).toBe(200);
+      expect(await (await request('reminders')).json()).toEqual([]);
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
 });

@@ -268,7 +268,7 @@ export const activityMiddleware = async (ctx, next) => {
     });
   }
 
-  Activity.create({
+  await Activity.create({
     telegramId: numericTelegramId,
     type: ctx.callbackQuery ? 'callback' : 'message'
   }).catch((error) => {

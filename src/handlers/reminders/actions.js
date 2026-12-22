@@ -1,5 +1,9 @@
+import {
+  scheduleWithQuietHours,
+  calculateDailyNextRun,
+  calcNextRun
+} from '../../services/reminderSchedule.js';
 import { Markup } from 'telegraf';
-import { calculateDailyNextRun, calcNextRun } from '../../services/scheduler.js';
 import Reminder from '../../models/Reminder.js';
 import User from '../../models/User.js';
 import { getTexts } from '../../constants/texts.js';
@@ -14,14 +18,19 @@ import {
   buildRemindersListPayload
 } from '../../services/remindersFormat.js';
 
-export const handleReminderListCallback = async (ctx) => {
+const pageFrom = (ctx, index) => {
+  const page = Number(ctx.callbackQuery?.data?.split(':')[index] || 0);
+  return Number.isSafeInteger(page) && page > 0 ? page : 0;
+};
+
+export const handleReminderListCallback = async (ctx, pageOverride, alreadyAnswered = false) => {
   const userLanguage = await resolveUserLanguage(ctx);
   const texts = getTexts(userLanguage);
 
-  await ctx.answerCbQuery().catch(suppressExpectedError);
+  if (alreadyAnswered !== true) await ctx.answerCbQuery().catch(suppressExpectedError);
 
   const [reminders, user] = await Promise.all([
-    Reminder.find({ userId: ctx.from.id }).sort({ createdAt: 1 }),
+    Reminder.find({ userId: ctx.from.id }).sort({ createdAt: 1, _id: 1 }),
     User.findOne({ telegramId: ctx.from.id })
   ]);
 
@@ -33,7 +42,12 @@ export const handleReminderListCallback = async (ctx) => {
   }
 
   const userTimezone = user?.timezone || DEFAULT_TIMEZONE;
-  const { text, keyboard } = buildRemindersListPayload(reminders, userLanguage, userTimezone);
+  const { text, keyboard } = buildRemindersListPayload(
+    reminders,
+    userLanguage,
+    userTimezone,
+    Number.isSafeInteger(pageOverride) ? pageOverride : pageFrom(ctx, 2)
+  );
 
   await ctx
     .editMessageText(text, {
@@ -53,17 +67,17 @@ export const handleReminderListCallback = async (ctx) => {
 export const handleViewReminder = async (ctx) => {
   const userLanguage = await resolveUserLanguage(ctx);
   const texts = getTexts(userLanguage);
-  const reminderId = ctx.callbackQuery.data.replace('reminder:view:', '');
+  const reminderId = ctx.callbackQuery.data.split(':')[2];
 
   const [reminderItem, allUserReminders, user] = await Promise.all([
     Reminder.findOne({ _id: reminderId, userId: ctx.from.id }),
-    Reminder.find({ userId: ctx.from.id }).sort({ createdAt: 1 }),
+    Reminder.find({ userId: ctx.from.id }).sort({ createdAt: 1, _id: 1 }),
     User.findOne({ telegramId: ctx.from.id })
   ]);
 
   if (!reminderItem) {
     await ctx.answerCbQuery(texts.REMINDERS.NOT_FOUND).catch(suppressExpectedError);
-    return handleReminderListCallback(ctx);
+    return handleReminderListCallback(ctx, pageFrom(ctx, 3), true);
   }
 
   await ctx.answerCbQuery().catch(suppressExpectedError);
@@ -82,7 +96,7 @@ export const handleViewReminder = async (ctx) => {
       ),
       {
         parse_mode: 'HTML',
-        ...getReminderMessageKeyboard(reminderItem, userLanguage, true)
+        ...getReminderMessageKeyboard(reminderItem, userLanguage, true, pageFrom(ctx, 3))
       }
     )
     .catch(suppressExpectedError);
@@ -116,9 +130,16 @@ export const handleRequestAction = async (ctx, type) => {
       }
     }
 
+    if (type === 'resume')
+      Object.assign(reminderItem, scheduleWithQuietHours(user, reminderItem.nextRunAt));
+    reminderItem.lockOwner = null;
+    reminderItem.lockedAt = null;
     await reminderItem.save();
 
-    const allUserReminders = await Reminder.find({ userId: ctx.from.id }).sort({ createdAt: 1 });
+    const allUserReminders = await Reminder.find({ userId: ctx.from.id }).sort({
+      createdAt: 1,
+      _id: 1
+    });
     const indexNumber =
       allUserReminders.findIndex((item) => String(item._id) === String(reminderItem._id)) + 1;
 
@@ -132,7 +153,7 @@ export const handleRequestAction = async (ctx, type) => {
         ),
         {
           parse_mode: 'HTML',
-          ...getReminderMessageKeyboard(reminderItem, userLanguage, true)
+          ...getReminderMessageKeyboard(reminderItem, userLanguage, true, pageFrom(ctx, 2))
         }
       )
       .catch(suppressExpectedError);
@@ -147,11 +168,11 @@ export const handleRequestAction = async (ctx, type) => {
           [
             Markup.button.callback(
               texts.REMINDERS.CONFIRM_DELETE_BUTTON,
-              `confirm:delete:${reminderIdentifier}`
+              `confirm:delete:${reminderIdentifier}${pageFrom(ctx, 2) ? ':' + pageFrom(ctx, 2) : ''}`
             ),
             Markup.button.callback(
               texts.REMINDERS.CANCEL_DELETE_BUTTON,
-              `confirm:cancel:${reminderIdentifier}`
+              `confirm:cancel:${reminderIdentifier}${pageFrom(ctx, 2) ? ':' + pageFrom(ctx, 2) : ''}`
             )
           ]
         ]).reply_markup
@@ -182,7 +203,8 @@ export const handleConfirmAction = async (ctx) => {
     if (reminderItem) {
       await ctx
         .editMessageReplyMarkup(
-          getReminderMessageKeyboard(reminderItem, userLanguage, true).reply_markup
+          getReminderMessageKeyboard(reminderItem, userLanguage, true, pageFrom(ctx, 3))
+            .reply_markup
         )
         .catch(suppressExpectedError);
     }
@@ -192,7 +214,7 @@ export const handleConfirmAction = async (ctx) => {
   if (actionType === 'delete') {
     await Reminder.findOneAndDelete({ _id: reminderIdentifier, userId: ctx.from.id });
     await ctx.answerCbQuery(texts.REMINDERS.DELETED).catch(suppressExpectedError);
-    return handleReminderListCallback(ctx);
+    return handleReminderListCallback(ctx, pageFrom(ctx, 3), true);
   }
 };
 

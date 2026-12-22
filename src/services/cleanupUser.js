@@ -1,55 +1,58 @@
-import fs from 'fs';
-import path from 'path';
 import User from '../models/User.js';
 import Reminder from '../models/Reminder.js';
 import Activity from '../models/Activity.js';
+import Session from '../models/Session.js';
+import CleanupSummary from '../models/CleanupSummary.js';
 import { invalidateUserCache } from '../middlewares/activity.js';
+import { forgetUserSessions } from '../storage/sessionStore.js';
 
-const appendDeletedUserRecordToLocalAuditLog = async (telegramIdNumber, userDocument, userRemindersList) => {
-  try {
-    const projectRootDirectoryPath = process.cwd();
-    const backupsDestinationDirectoryPath = path.join(projectRootDirectoryPath, 'backups');
-
-    if (!fs.existsSync(backupsDestinationDirectoryPath)) {
-      fs.mkdirSync(backupsDestinationDirectoryPath, { recursive: true });
-    }
-
-    const auditLogFilePath = path.join(backupsDestinationDirectoryPath, 'deleted_users_audit.jsonl');
-    const auditRecordPayload = {
-      deletedAt: new Date().toISOString(),
-      telegramId: telegramIdNumber,
-      user: userDocument,
-      reminders: userRemindersList
-    };
-
-    fs.appendFileSync(auditLogFilePath, JSON.stringify(auditRecordPayload) + '\n', 'utf8');
-  } catch (auditFileLoggingError) {
-    console.error('ERROR_APPENDING_DELETED_USER_AUDIT_LOG', auditFileLoggingError);
-  }
+export const getBlockedPrivateChatId = (update) => {
+  const id = update?.chat?.id;
+  return update?.chat?.type === 'private' &&
+    update?.new_chat_member?.status === 'kicked' &&
+    Number.isSafeInteger(id) &&
+    id > 0 &&
+    update.from?.id === id
+    ? id
+    : null;
 };
 
+export const isBlockedPrivateDelivery = (error, userId, chatId) =>
+  userId > 0 &&
+  Number(chatId) === Number(userId) &&
+  error?.response?.error_code === 403 &&
+  /blocked by the user|user is deactivated/i.test(error.response.description || '');
+
 export const cleanupUser = async (telegramId) => {
-  const targetTelegramIdNumber = Number(telegramId);
-  invalidateUserCache(targetTelegramIdNumber);
-
-  try {
-    const existingUserDocument = await User.findOne({ telegramId: targetTelegramIdNumber }).lean();
-    const existingUserReminders = await Reminder.find({ userId: targetTelegramIdNumber }).lean();
-
-    if (existingUserDocument || existingUserReminders.length > 0) {
-      await appendDeletedUserRecordToLocalAuditLog(
-        targetTelegramIdNumber,
-        existingUserDocument,
-        existingUserReminders
-      );
-    }
-  } catch (readBeforeDeleteError) {
-    console.error('ERROR_READING_USER_DATA_BEFORE_CLEANUP', readBeforeDeleteError);
-  }
-
-  await Promise.allSettled([
-    User.deleteOne({ telegramId: targetTelegramIdNumber }),
-    Reminder.deleteMany({ userId: targetTelegramIdNumber }),
-    Activity.deleteMany({ telegramId: targetTelegramIdNumber })
+  const id = Number(telegramId);
+  if (!Number.isSafeInteger(id) || id <= 0) throw new Error('Invalid cleanup user id');
+  invalidateUserCache(id);
+  forgetUserSessions(id);
+  const [user, reminders, activities, sessions] = await Promise.all([
+    User.deleteOne({ telegramId: id }),
+    Reminder.deleteMany({ userId: id }),
+    Activity.deleteMany({ telegramId: id }),
+    Session.deleteMany({ key: { $regex: '^' + id + ':' } })
   ]);
+  if (
+    !user.deletedCount &&
+    !reminders.deletedCount &&
+    !activities.deletedCount &&
+    !sessions.deletedCount
+  )
+    return;
+  const day = new Date().toISOString().slice(0, 10);
+  await CleanupSummary.updateOne(
+    { _id: day },
+    {
+      $setOnInsert: { expiresAt: new Date(Date.parse(day) + 7 * 86400000) },
+      $inc: {
+        users: user.deletedCount,
+        reminders: reminders.deletedCount,
+        activities: activities.deletedCount,
+        sessions: sessions.deletedCount
+      }
+    },
+    { upsert: true }
+  );
 };

@@ -157,6 +157,7 @@ describe('Покрытие всех переводов и целостность
     await User.create({ telegramId: ukrainianUserId, language: 'uk' });
 
     const mockContext = createMockContext({ userId: ukrainianUserId });
+    mockContext.state = { ...mockContext.state, isNewUser: true };
     await handleStart(mockContext);
 
     expect(mockContext.reply).toHaveBeenCalled();
@@ -175,6 +176,7 @@ describe('Покрытие всех переводов и целостность
     await User.create({ telegramId: englishUserId, language: 'en' });
 
     const mockContext = createMockContext({ userId: englishUserId });
+    mockContext.state = { ...mockContext.state, isNewUser: true };
     await handleStart(mockContext);
 
     expect(mockContext.reply).toHaveBeenCalled();
@@ -258,13 +260,13 @@ describe('Покрытие всех переводов и целостность
     });
     await handleDeleteAfterPreset(finishCreationContext);
 
-    expect(finishCreationContext.reply).toHaveBeenCalledTimes(2);
+    expect(finishCreationContext.reply).toHaveBeenCalledTimes(1);
     const [previewMessageText] = finishCreationContext.reply.mock.calls[0];
     expect(previewMessageText).toContain('auto-delete: in 30 sec');
     expect(previewMessageText).toContain('Every 15 min ⌛');
     expect(previewMessageText).toContain('Stay present and breathe');
 
-    const [doneMessageText] = finishCreationContext.reply.mock.calls[1];
+    const [doneMessageText] = finishCreationContext.reply.mock.calls[0];
     expect(doneMessageText).toContain(TEXTS.en.REMINDERS.CREATED);
 
     const createdReminder = await Reminder.findOne({ userId: String(englishUserId) });
@@ -574,6 +576,7 @@ describe('Покрытие всех переводов и целостность
     await User.create({ telegramId: spanishUserId, language: 'es' });
 
     const mockContext = createMockContext({ userId: spanishUserId });
+    mockContext.state = { ...mockContext.state, isNewUser: true };
     await handleStart(mockContext);
 
     expect(mockContext.reply).toHaveBeenCalled();
@@ -657,13 +660,13 @@ describe('Покрытие всех переводов и целостность
     });
     await handleDeleteAfterPreset(finishCreationContext);
 
-    expect(finishCreationContext.reply).toHaveBeenCalledTimes(2);
+    expect(finishCreationContext.reply).toHaveBeenCalledTimes(1);
     const [previewMessageText] = finishCreationContext.reply.mock.calls[0];
     expect(previewMessageText).toContain('autoeliminación: en 30 seg');
     expect(previewMessageText).toContain('Cada 15 min ⌛');
     expect(previewMessageText).toContain('Permanece presente y respira');
 
-    const [doneMessageText] = finishCreationContext.reply.mock.calls[1];
+    const [doneMessageText] = finishCreationContext.reply.mock.calls[0];
     expect(doneMessageText).toContain(TEXTS.es.REMINDERS.CREATED);
 
     const createdReminder = await Reminder.findOne({ userId: String(spanishUserId) });

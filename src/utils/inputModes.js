@@ -27,7 +27,7 @@ export const clearConflictingInputModes = (ctx, keepKey = null) => {
   if (!ctx?.session) return;
 
   for (const sessionKey of INPUT_MODE_SESSION_KEYS) {
-    if (sessionKey === keepKey) continue;
+    if (sessionKey === keepKey || (keepKey === 'reminderStep' && sessionKey === 'creatingReminder')) continue;
     ctx.session[sessionKey] = INACTIVE_VALUE_BY_KEY[sessionKey];
   }
 
@@ -37,6 +37,7 @@ export const clearConflictingInputModes = (ctx, keepKey = null) => {
   }
 
   if (keepKey !== 'isWaitingForSearchQuery') {
+    delete ctx.session.searchState;
     ctx.session.searchLanguage = null;
     ctx.session.lastFailedSearchQuery = null;
   }

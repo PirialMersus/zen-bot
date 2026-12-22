@@ -25,14 +25,9 @@ const REMINDERS_FORMAT_LOCALIZATIONS = {
     backToList: '⬅️ Ко всем напоминаниям',
     headerTitle: '📋 <b>Твои напоминания:</b>',
     hintFooter: '<i>Нажми на напоминание ниже, чтобы включить (▶️), приостановить (⏸️) или настроить 👇</i>',
-    moreReminders: (count) => `… и ещё ${count} напоминаний`,
     pausedHint: '(Напоминание на паузе. Нажми «▶️ Возобновить» ниже, чтобы включить)',
     listPausedBadge: 'на паузе ⏸️',
-    listAutoDeleteSeconds: (seconds) => `🗑 автоудаление: ${seconds} сек`,
-    buttonManage: (index) => `${index}. 🟢 Настроить`,
-    buttonResume: (index) => `${index}. ⏸️ Возобновить ▶️`,
-    buttonCompactManage: (index) => `${index} 🟢`,
-    buttonCompactResume: (index) => `${index} ⏸️ ▶️`
+    listAutoDeleteSeconds: (seconds) => `🗑 автоудаление: ${seconds} сек`
   },
   en: {
     intervalDay: 'Once a day ⌛',
@@ -52,14 +47,9 @@ const REMINDERS_FORMAT_LOCALIZATIONS = {
     backToList: '⬅️ All reminders',
     headerTitle: '📋 <b>Your reminders:</b>',
     hintFooter: '<i>Tap a reminder below to resume (▶️), pause (⏸️), or manage 👇</i>',
-    moreReminders: (count) => `… and ${count} more reminders`,
     pausedHint: '(Reminder is paused. Tap "▶️ Resume" below to turn it on)',
     listPausedBadge: 'paused ⏸️',
-    listAutoDeleteSeconds: (seconds) => `🗑 auto-delete: ${seconds} sec`,
-    buttonManage: (index) => `${index}. 🟢 Manage`,
-    buttonResume: (index) => `${index}. ⏸️ Resume ▶️`,
-    buttonCompactManage: (index) => `${index} 🟢`,
-    buttonCompactResume: (index) => `${index} ⏸️ ▶️`
+    listAutoDeleteSeconds: (seconds) => `🗑 auto-delete: ${seconds} sec`
   },
   uk: {
     intervalDay: 'Раз на день ⌛',
@@ -79,14 +69,9 @@ const REMINDERS_FORMAT_LOCALIZATIONS = {
     backToList: '⬅️ До всіх нагадувань',
     headerTitle: '📋 <b>Твої нагадування:</b>',
     hintFooter: '<i>Натисни на нагадування нижче, щоб увімкнути (▶️), призупинити (⏸️) або налаштувати 👇</i>',
-    moreReminders: (count) => `… та ще ${count} нагадувань`,
     pausedHint: '(Нагадування на паузі. Натисни «▶️ Відновити» нижче, щоб увімкнути)',
     listPausedBadge: 'на паузі ⏸️',
-    listAutoDeleteSeconds: (seconds) => `🗑 автовидалення: ${seconds} сек`,
-    buttonManage: (index) => `${index}. 🟢 Налаштувати`,
-    buttonResume: (index) => `${index}. ⏸️ Відновити ▶️`,
-    buttonCompactManage: (index) => `${index} 🟢`,
-    buttonCompactResume: (index) => `${index} ⏸️ ▶️`
+    listAutoDeleteSeconds: (seconds) => `🗑 автовидалення: ${seconds} сек`
   },
   es: {
     intervalDay: 'Una vez al día ⌛',
@@ -106,14 +91,9 @@ const REMINDERS_FORMAT_LOCALIZATIONS = {
     backToList: '⬅️ A todos los recordatorios',
     headerTitle: '📋 <b>Tus recordatorios:</b>',
     hintFooter: '<i>Toca un recordatorio abajo para reanudar (▶️), pausar (⏸️) o gestionar 👇</i>',
-    moreReminders: (count) => `… y ${count} recordatorios más`,
     pausedHint: '(El recordatorio está en pausa. Toca "▶️ Reanudar" abajo para activarlo)',
     listPausedBadge: 'en pausa ⏸️',
-    listAutoDeleteSeconds: (seconds) => `🗑 autoeliminación: ${seconds} seg`,
-    buttonManage: (index) => `${index}. 🟢 Gestionar`,
-    buttonResume: (index) => `${index}. ⏸️ Reanudar ▶️`,
-    buttonCompactManage: (index) => `${index} 🟢`,
-    buttonCompactResume: (index) => `${index} ⏸️ ▶️`
+    listAutoDeleteSeconds: (seconds) => `🗑 autoeliminación: ${seconds} seg`
   }
 };
 
@@ -234,29 +214,34 @@ export const formatReminderMessageText = (
 export const getReminderMessageKeyboard = (
   reminderItem,
   language = 'ru',
-  showBackToList = true
+  showBackToList = true,
+  page = 0
 ) => {
   const formatLocalization = resolveFormatLocalization(language);
 
+  const suffix = page > 0 ? ':' + page : '';
   const actionRow = [
     reminderItem.isActive
-      ? Markup.button.callback(formatLocalization.pause, `pause:${reminderItem.id}`)
-      : Markup.button.callback(formatLocalization.resume, `resume:${reminderItem.id}`),
-    Markup.button.callback(formatLocalization.delete, `delete:${reminderItem.id}`)
+      ? Markup.button.callback(formatLocalization.pause, `pause:${reminderItem.id}${suffix}`)
+      : Markup.button.callback(formatLocalization.resume, `resume:${reminderItem.id}${suffix}`),
+    Markup.button.callback(formatLocalization.delete, `delete:${reminderItem.id}${suffix}`)
   ];
 
   const rows = [actionRow];
   if (showBackToList) {
-    rows.push([Markup.button.callback(formatLocalization.backToList, 'reminder:list')]);
+    rows.push([Markup.button.callback(formatLocalization.backToList, 'reminder:list' + suffix)]);
   }
 
   return Markup.inlineKeyboard(rows);
 };
 
+export const REMINDERS_PAGE_SIZE = 8;
+
 export const buildRemindersListPayload = (
   reminders,
   userLanguage = 'ru',
-  userTimezone = DEFAULT_TIMEZONE
+  userTimezone = DEFAULT_TIMEZONE,
+  requestedPage = 0
 ) => {
   const texts = getTexts(userLanguage);
   const ui = getUi(userLanguage);
@@ -269,13 +254,15 @@ export const buildRemindersListPayload = (
     };
   }
 
-  const maxSafeMessageLength = 3800;
+  const pages = Math.ceil(reminders.length / REMINDERS_PAGE_SIZE);
+  const page = Math.max(0, Math.min(pages - 1, Number.isSafeInteger(requestedPage) ? requestedPage : 0));
+  const offset = page * REMINDERS_PAGE_SIZE;
+  const visible = reminders.slice(offset, offset + REMINDERS_PAGE_SIZE);
   const renderedLines = [];
-  let remainingHiddenCount = 0;
+  const keyboardRows = [];
 
-  for (let index = 0; index < reminders.length; index++) {
-    const reminderItem = reminders[index];
-    const indexNumber = index + 1;
+  for (const [index, reminderItem] of visible.entries()) {
+    const indexNumber = offset + index + 1;
     const statusIcon = reminderItem.isActive ? '🟢' : '⏸️';
     const displayText = resolveReminderDisplayText(reminderItem, formatLocalization, ui);
 
@@ -300,63 +287,19 @@ export const buildRemindersListPayload = (
         : '';
     const currentLine = `<b>${indexNumber}.</b> ${statusIcon} «${escapeHtml(shortText)}»\n   <i>${intervalLabel}${nextRunSuffix}${autoDeleteSuffix}${pausedSuffix}</i>`;
 
-    const remainingIfTruncated = reminders.length - (index + 1);
-    const potentialOverflowNotice =
-      remainingIfTruncated > 0
-        ? `\n\n<i>${formatLocalization.moreReminders(remainingIfTruncated)}</i>`
-        : '';
-
-    const projectedFullLength =
-      formatLocalization.headerTitle.length +
-      2 +
-      [...renderedLines, currentLine].join('\n\n').length +
-      potentialOverflowNotice.length +
-      2 +
-      formatLocalization.hintFooter.length;
-
-    if (projectedFullLength > maxSafeMessageLength && renderedLines.length > 0) {
-      remainingHiddenCount = reminders.length - index;
-      break;
-    }
-
     renderedLines.push(currentLine);
+    const label = `${indexNumber}. ${statusIcon} ${previewText(displayText, 28)}`;
+    keyboardRows.push([Markup.button.callback(label, `reminder:view:${reminderItem.id || reminderItem._id}${page ? ':' + page : ''}`)]);
   }
 
-  const overflowNoticeSection =
-    remainingHiddenCount > 0
-      ? `\n\n<i>${formatLocalization.moreReminders(remainingHiddenCount)}</i>`
-      : '';
-
-  const fullText = `${formatLocalization.headerTitle}\n\n${renderedLines.join('\n\n')}${overflowNoticeSection}\n\n${formatLocalization.hintFooter}`;
-
-  const isCompactMode = reminders.length > 5;
-  const buttons = reminders.map((reminderItem, index) => {
-    const indexNumber = index + 1;
-    let label;
-    if (isCompactMode) {
-      label = reminderItem.isActive
-        ? formatLocalization.buttonCompactManage(indexNumber)
-        : formatLocalization.buttonCompactResume(indexNumber);
-    } else {
-      label = reminderItem.isActive
-        ? formatLocalization.buttonManage(indexNumber)
-        : formatLocalization.buttonResume(indexNumber);
-    }
-    return Markup.button.callback(label, `reminder:view:${reminderItem.id}`);
-  });
-
-  const keyboardRows = [];
-  if (isCompactMode) {
-    const chunkSize = 5;
-    for (let i = 0; i < buttons.length; i += chunkSize) {
-      keyboardRows.push(buttons.slice(i, i + chunkSize));
-    }
-  } else {
-    for (const button of buttons) {
-      keyboardRows.push([button]);
-    }
+  if (pages > 1) {
+    const arrows = [];
+    if (page > 0) arrows.push(Markup.button.callback('◀ ' + page + '/' + pages, 'reminder:list:' + (page - 1)));
+    if (page + 1 < pages) arrows.push(Markup.button.callback((page + 2) + '/' + pages + ' ▶', 'reminder:list:' + (page + 1)));
+    keyboardRows.push(arrows);
   }
-
+  const pageBadge = pages > 1 ? `  ${page + 1}/${pages}` : '';
+  const fullText = [formatLocalization.headerTitle + pageBadge, ...renderedLines, formatLocalization.hintFooter].join('\n\n');
   return {
     text: fullText,
     keyboard: Markup.inlineKeyboard(keyboardRows)

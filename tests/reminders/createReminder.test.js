@@ -253,7 +253,8 @@ describe('Создание напоминаний', () => {
     await handleCreateReminder(mockContext);
 
     expect(mockContext.reply).toHaveBeenCalledWith(TEXTS.ru.REMINDERS.LIMIT_REACHED);
-    expect(mockContext.session.reminderStep).toBeUndefined();
+    expect(mockContext.session.reminderStep).toBeNull();
+    expect(mockContext.session.creatingReminder).toBeNull();
 
     await Reminder.deleteMany({ userId: testUserId });
   });

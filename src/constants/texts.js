@@ -1,4 +1,12 @@
 const RUSSIAN_TEXTS = {
+  FEEDBACK_USER: "Пользователь",
+  FEEDBACK_NO_USERNAME: "нет username",
+  FEEDBACK_HEADER: "📬 <b>Новый ответ на рассылку!</b>",
+  FEEDBACK_FROM: "От",
+  FEEDBACK_PROMPT: "Следующее сообщение (текст, фото или видео) получит администратор бота.",
+  FEEDBACK_FAILED: "Отправка не подтверждена. Чтобы попробовать ещё раз, нажми «Ответить».",
+  FIRST_RUN: "Первое напоминание",
+  EXPIRED_POINTER: "Открой новую карточку: этот указатель больше недоступен.",
   MENU: {
     START: `👋 Привет!
 
@@ -30,7 +38,7 @@ const RUSSIAN_TEXTS = {
   },
 
   POINTERS: {
-    MENU_LABEL: '🪷',
+    MENU_LABEL: 'Выбери случайный указатель, избранное или поиск.',
     EMPTY: 'Пока нет указателей.',
     FAVORITE_EMPTY:
       'У тебя пока нет избранных указателей. Читая случайные указатели, нажимай «⭐ В избранное», чтобы сохранить понравившиеся.',
@@ -182,6 +190,14 @@ const RUSSIAN_TEXTS = {
 };
 
 const ENGLISH_TEXTS = {
+  FEEDBACK_USER: "User",
+  FEEDBACK_NO_USERNAME: "no username",
+  FEEDBACK_HEADER: "📬 <b>New reply to your broadcast</b>",
+  FEEDBACK_FROM: "From",
+  FEEDBACK_PROMPT: "The bot administrator will receive your next message (text, photo or video).",
+  FEEDBACK_FAILED: "Delivery was not confirmed. To try again, tap Reply.",
+  FIRST_RUN: "First reminder",
+  EXPIRED_POINTER: "Open a new card: this pointer is no longer available.",
   MENU: {
     START: `👋 Hello!
 
@@ -213,7 +229,7 @@ I will remind you about what truly matters.
   },
 
   POINTERS: {
-    MENU_LABEL: '🪷',
+    MENU_LABEL: 'Choose a random pointer, favorites or search.',
     EMPTY: 'No pointers yet.',
     FAVORITE_EMPTY:
       'You have no favorite pointers yet. While reading pointers, click "⭐ To favorites" to save them.',
@@ -365,6 +381,14 @@ If you would like to say thanks for the bot or support the project financially -
 };
 
 const UKRAINIAN_TEXTS = {
+  FEEDBACK_USER: "Користувач",
+  FEEDBACK_NO_USERNAME: "без імені користувача",
+  FEEDBACK_HEADER: "📬 <b>Нова відповідь на розсилку</b>",
+  FEEDBACK_FROM: "Від",
+  FEEDBACK_PROMPT: "Наступне повідомлення (текст, фото або відео) отримає адміністратор бота.",
+  FEEDBACK_FAILED: "Надсилання не підтверджено. Щоб спробувати ще раз, натисни «Відповісти».",
+  FIRST_RUN: "Перше нагадування",
+  EXPIRED_POINTER: "Відкрий нову картку: цей вказівник більше недоступний.",
   MENU: {
     START: `👋 Привіт!
 
@@ -396,7 +420,7 @@ const UKRAINIAN_TEXTS = {
   },
 
   POINTERS: {
-    MENU_LABEL: '🪷',
+    MENU_LABEL: 'Вибери випадковий вказівник, обране або пошук.',
     EMPTY: 'Поки немає вказівників.',
     FAVORITE_EMPTY:
       'У тебе поки немає обраних вказівників. Читаючи випадкові вказівники, натискай «⭐ До обраного», щоб зберегти ті, що сподобалися.',
@@ -549,6 +573,14 @@ const UKRAINIAN_TEXTS = {
 };
 
 const SPANISH_TEXTS = {
+  FEEDBACK_USER: "Usuario",
+  FEEDBACK_NO_USERNAME: "sin nombre de usuario",
+  FEEDBACK_HEADER: "📬 <b>Nueva respuesta a tu difusión</b>",
+  FEEDBACK_FROM: "De",
+  FEEDBACK_PROMPT: "El administrador del bot recibirá tu próximo mensaje (texto, foto o vídeo).",
+  FEEDBACK_FAILED: "No se ha confirmado el envío. Para volver a intentarlo, pulsa Responder.",
+  FIRST_RUN: "Primer recordatorio",
+  EXPIRED_POINTER: "Abre una tarjeta nueva: este puntero ya no está disponible.",
   MENU: {
     START: `👋 ¡Hola!
 
@@ -580,7 +612,7 @@ Te recordaré lo que verdaderamente importa.
   },
 
   POINTERS: {
-    MENU_LABEL: '🪷',
+    MENU_LABEL: 'Elige un puntero al azar, favoritos o búsqueda.',
     EMPTY: 'Aún no hay punteros.',
     FAVORITE_EMPTY:
       'Aún no tienes punteros favoritos. Al leer punteros aleatorios, pulsa «⭐ A favoritos» para guardar los que te gusten.',
