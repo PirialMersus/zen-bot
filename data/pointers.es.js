@@ -22787,5 +22787,326 @@ Confía en ella y deja que pase sin que te altere.`,
     text: `Pon una grabación de alguien hablando en un idioma que no conoces. Durante unos segundos oyes el timbre de la voz, las pausas, la respiración. Ahora escucha a alguien cercano hablar en tu lengua materna. ¿Qué dejaste de oír en cuanto «lo entendiste todo»?`,
     source: null,
     tags: ["silencio"]
+  },
+  {
+    number: 3222,
+    text: `Presta atención. Todo se reduce a la atención. La atención es la fuerza vital.
+Te conecta con los demás. Enciende el interés vivo. No la pierdas.`,
+    source: "Susan Sontag",
+    tags: ["silencio"]
+  },
+  {
+    number: 3223,
+    text: `Si algo te parece aburrido a los dos minutos, prueba con cuatro. Sigue aburrido:
+ocho. Luego dieciséis. Luego treinta y dos.
+Al final descubrirás que no es aburrido en absoluto.`,
+    source: "John Cage",
+    tags: ["silencio"]
+  },
+  {
+    number: 3226,
+    text: `Cómo pasamos nuestros días es, por supuesto, cómo pasamos toda nuestra vida.
+Lo que hacemos con esta hora y con la siguiente es aquello a lo que nos
+dedicamos.`,
+    source: "Annie Dillard",
+    tags: ["silencio"]
+  },
+  {
+    number: 3228,
+    text: `La atención es como la energía: sin ella ninguna tarea es posible,
+y en la tarea se consume.
+Nos creamos a nosotros mismos según cómo invertimos esta energía.
+Ella forma nuestros recuerdos, pensamientos y sentimientos.`,
+    source: "Mihaly Csikszentmihalyi",
+    tags: ["silencio"]
+  },
+  {
+    number: 3229,
+    text: `La productividad es una trampa.
+Al volverte más eficiente solo empiezas a tener más prisa,
+y el intento de «ponerte al día» simplemente hace que se llene aún más rápido.`,
+    source: "Oliver Burkeman",
+    tags: ["silencio"]
+  },
+  {
+    number: 3230,
+    text: `La verdadera libertad, la importante, exige atención, conciencia, disciplina,
+esfuerzo y la capacidad de preocuparse sinceramente por los demás y sacrificarse
+por ellos, una y otra vez, en mil manifestaciones pequeñas,
+cotidianas y nada espectaculares cada día.`,
+    source: "David Foster Wallace",
+    tags: ["silencio"]
+  },
+  {
+    number: 3231,
+    text: `El universo es exactamente tan grande como nuestra percepción de él.
+Al desarrollar la conciencia, expandimos literalmente el universo.`,
+    source: "Rick Rubin",
+    tags: ["silencio"]
+  },
+  {
+    number: 3235,
+    text: `El mundo no fue creado para que pensemos en él,
+sino para que lo miremos y estemos en acuerdo con él. No tengo filosofía: tengo
+sentidos.`,
+    source: "Fernando Pessoa (Alberto Caeiro)",
+    tags: ["silencio"]
+  },
+  {
+    number: 3237,
+    text: `Cuando alguien te habla con dureza,
+traduce su frase del lenguaje del ataque al lenguaje de la vulnerabilidad:
+¿qué teme esa persona ahora mismo o qué le falta?
+La ira se apaga en el instante en que, en lugar de un enemigo, ves a una persona
+viva.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 3238,
+    text: `La próxima vez que consigas algo que deseabas mucho (una compra, un elogio, una
+respuesta, algo rico), detente diez segundos justo después.
+Ver en vivo con qué rapidez se evapora la promesa de «ahora sí será suficiente»
+vale más que una docena de conferencias sobre los deseos.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 3239,
+    text: `Imagina que esta tarde común de hoy es un recuerdo al que te permiten volver
+durante diez minutos desde una vejez profunda. ¿Qué mirarías enseguida,
+a quién abrazarías y en qué no gastarías ni una mirada?`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 3240,
+    text: `Atrapa ahora mismo al espectador invisible en tu cabeza:
+aquel ante quien metes el abdomen,
+ensayas una respuesta ingeniosa o demuestras que tienes razón.
+Pídele que salga de la habitación. Siente cuánta energía se libera en un
+segundo.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 3241,
+    text: `Durante treinta segundos,
+desplaza la mirada de los propios objetos de la habitación a los contornos
+vacíos de aire entre ellos: el hueco bajo la mesa, el espacio entre la taza y la
+pared. El lenguaje no tiene etiquetas para estas formas,
+y el comentarista interior se calla solo.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 3242,
+    text: `Encuentra ahora mismo tres sonidos a distinta distancia: el más cercano,
+uno intermedio y el más lejano, al borde de lo audible. No necesitas un silencio
+estéril: el oído vivo ya es más ancho que cualquier habitación y cualquier
+pensamiento.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 3243,
+    text: `Los segundos más ricos del día son las juntas vacías: mientras carga una página,
+se calienta la comida, sube el ascensor.
+Normalmente las tapas al instante con una pantalla.
+Hoy deja tres de esas juntas al descubierto:
+comprueba cuánta claridad silenciosa contienen.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 3244,
+    text: `Antes de decirle «sí» a alguien la próxima vez,
+haz una pausa de dos latidos y revisa tu cuerpo:
+¿una ligera apertura o una contracción sorda?
+La conciencia es también el valor de no traicionarte por costumbre.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 3245,
+    text: `Toma la principal ansiedad de esta hora y divide mentalmente la hoja por la
+mitad: a la izquierda, solo el protocolo seco de lo que realmente ocurrió; a la
+derecha, la película que tu cerebro rodó como pronóstico y sentencia.
+¿Qué porcentaje del peso lleva la propia película?`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 3246,
+    text: `La práctica se rompe cuando se convierte en cumplir una obligación.
+Cámbiala del modo «hay que mantener la conciencia» al modo de investigador de
+campo: ¿qué está pasando en este fotograma ahora mismo, qué no habías notado
+nunca?`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 3247,
+    text: `El cerebro encontrará diez amenazas y asuntos pendientes en un minuto por sí
+solo: la evolución le pagó por ello. Notar lo bueno hay que hacerlo a mano.
+Encuentra ahora mismo una cosa en tu campo visual en la que descanse la mirada y
+regálale tres respiraciones tranquilas.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 3248,
+    text: `Si la práctica te ha vuelto un poco más frío,
+irritable y condescendiente con la gente «dormida», felicidades:
+el ego no se ha ido a ninguna parte,
+simplemente se ha sentado en la primera fila y ha empezado a susurrar.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 3249,
+    text: `Elige una tarea concreta para los próximos veinte minutos —una carta, código,
+cocinar, una conversación— y dale el cien por cien de tu atención,
+como un maestro en su banco de trabajo.
+La acción profunda limpia la mente no peor que una hora en posición de loto.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 3250,
+    text: `En un segundo apagarás esta pantalla. Antes de lanzarte a lo siguiente,
+regálate una exhalación lenta y mira a tu alrededor.
+Esta compuerta de dos segundos separa a una persona viva de una contestadora
+automática.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 3251,
+    text: `Haz hoy una cosa simple por una persona viva a tu lado —escucha sin interrumpir,
+agradece con concreción, nota su cansancio—
+y observa cómo cambia la calidad de tu propia presencia cuando la atención sale
+hacia fuera.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 3260,
+    text: `Pero la derrota de la victoria
+Tú mismo no debes distinguir.
+Y no debes, ni en una sola partícula,
+Retroceder ante tu propio rostro,
+Sino estar vivo, vivo y solo,
+Vivo y solo — hasta el final.`,
+    source: "Borís Pasternak",
+    tags: ["silencio"]
+  },
+  {
+    number: 3261,
+    text: `Toda persona debe aprender desde la infancia a estar a solas.
+Eso no significa estar solo. Significa no aburrirse consigo mismo.`,
+    source: "Andréi Tarkovski",
+    tags: ["silencio"]
+  },
+  {
+    number: 3262,
+    text: `Pierde la cabeza y vuelve a tus sentidos.`,
+    source: "Fritz Perls",
+    tags: ["silencio"]
+  },
+  {
+    number: 3263,
+    text: `Tu vida —quién eres, qué piensas, qué sientes, qué haces y a quién amas—
+es la suma de aquello en lo que te concentras.`,
+    source: "Winifred Gallagher",
+    tags: ["silencio"]
+  },
+  {
+    number: 3269,
+    text: `El sabor más intenso vive en los dos primeros sorbos de café o en los dos
+primeros bocados de comida; después suele comer ya la inercia.
+Atrapa hoy esos dos primeros segundos por completo y nota el momento exacto en
+que el sabor se vuelve fondo.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 3284,
+    text: `La atención plena es el simple proceso de notar activamente lo nuevo.
+Cuando notas activamente lo nuevo,
+eso mismo te lleva al presente y te vuelve receptivo al contexto.`,
+    source: "Ellen Langer",
+    tags: ["silencio"]
+  },
+  {
+    number: 3285,
+    text: `Simplemente esperar y aburrirse se ha convertido en una experiencia rara en la
+vida moderna,
+pero desde el punto de vista de entrenar la concentración es increíblemente
+valioso.`,
+    source: "Cal Newport",
+    tags: ["silencio"]
+  },
+  {
+    number: 3286,
+    text: `Si el sueño es el punto culminante de la relajación corporal,
+entonces el aburrimiento profundo es la cima de la relajación mental.`,
+    source: "Byung-Chul Han",
+    tags: ["silencio"]
+  },
+  {
+    number: 3288,
+    text: `Una curiosa paradoja: cuando me acepto tal como soy, solo entonces puedo
+cambiar.`,
+    source: "Carl Rogers",
+    tags: ["silencio"]
+  },
+  {
+    number: 3289,
+    text: `En cualquier momento puedes retroceder hacia la seguridad o avanzar hacia el
+crecimiento. El crecimiento hay que elegirlo una y otra vez;
+el miedo hay que superarlo una y otra vez.`,
+    source: "Abraham Maslow",
+    tags: ["silencio"]
+  },
+  {
+    number: 3290,
+    text: `Aunque la realidad física de la muerte nos destruye,
+la idea misma de la muerte nos salva.`,
+    source: "Irvin Yalom",
+    tags: ["silencio"]
+  },
+  {
+    number: 3301,
+    text: `Cada segundo que vivimos es un momento nuevo y único en el Universo,
+un momento que nunca existió antes y que nunca volverá a existir.`,
+    source: "Pablo Casals",
+    tags: ["silencio"]
+  },
+  {
+    number: 3314,
+    text: `Haz hoy una acción doméstica habitual —átate los cordones, abre una puerta,
+sirve agua— exactamente el doble de lento de lo habitual. El cerebro,
+acostumbrado a saltarse la rutina en piloto automático,
+activa al instante el modo manual y despierta.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 3335,
+    text: `Cuando quieras calcular todos los escenarios con un año de antelación, recuerda:
+casi todos los mejores giros de tu vida alguna vez no estaban en tu plan.
+La incertidumbre no es solo una amenaza,
+sino una puerta por la que llegan las buenas sorpresas.`,
+    source: null,
+    tags: ["silencio"]
+  },
+  {
+    number: 3341,
+    text: `Cada persona tiene su propio «tiempo»: alguien trae a la habitación prisa y
+ansiedad, alguien, aire y apoyo.
+¿Qué tiempo quieres llevar a tu próxima conversación o encuentro?`,
+    source: null,
+    tags: ["silencio"]
   }
 ];

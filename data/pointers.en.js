@@ -22782,5 +22782,309 @@ Trust it and remain untouched by it.`,
     text: `Play a recording of someone speaking a language you don’t know. For a few seconds you hear the tone of the voice, the pauses, the breathing. Now listen to someone close to you speaking your native language. What stopped coming through the moment you “understood everything”?`,
     source: null,
     tags: ["stillness"]
+  },
+  {
+    number: 3222,
+    text: `Be attentive. Everything boils down to attention. Attention is vitality.
+It connects you to others. It sparks living interest. Don’t lose it.`,
+    source: "Susan Sontag",
+    tags: ["stillness"]
+  },
+  {
+    number: 3223,
+    text: `If something seems boring after two minutes, try four. Still boring — eight.
+Then sixteen. Then thirty-two. Eventually you’ll find it isn’t boring at all.`,
+    source: "John Cage",
+    tags: ["stillness"]
+  },
+  {
+    number: 3226,
+    text: `How we spend our days is, of course, how we spend our lives.
+What we do with this hour and the next is what we are doing.`,
+    source: "Annie Dillard",
+    tags: ["stillness"]
+  },
+  {
+    number: 3228,
+    text: `Attention is like energy: without it no undertaking is possible,
+and it is spent in the undertaking. We create ourselves by how we invest this
+energy. Our memories, thoughts and feelings are formed by it.`,
+    source: "Mihaly Csikszentmihalyi",
+    tags: ["stillness"]
+  },
+  {
+    number: 3229,
+    text: `Productivity is a trap. Becoming more efficient only makes you hurry more,
+and trying to “clear the backlog” simply makes it fill up faster.`,
+    source: "Oliver Burkeman",
+    tags: ["stillness"]
+  },
+  {
+    number: 3230,
+    text: `Real, important freedom demands attention, awareness, discipline, effort,
+and the ability to care genuinely about other people and to sacrifice for them —
+over and over, in a thousand tiny, unglamorous ways, every day.`,
+    source: "David Foster Wallace",
+    tags: ["stillness"]
+  },
+  {
+    number: 3231,
+    text: `The universe is exactly as large as our perception of it. By developing
+awareness, we literally expand the universe.`,
+    source: "Rick Rubin",
+    tags: ["stillness"]
+  },
+  {
+    number: 3235,
+    text: `The world was not made for us to think about it,
+but to look at it and be in agreement with it. I have no philosophy — I have
+senses.`,
+    source: "Fernando Pessoa (Alberto Caeiro)",
+    tags: ["stillness"]
+  },
+  {
+    number: 3237,
+    text: `When someone speaks to you sharply,
+translate their phrase from the language of attack into the language of
+vulnerability: what is this person afraid of right now, or what do they lack?
+Anger dies the instant you see a living person instead of an enemy.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 3238,
+    text: `Next time you get something you really wanted (a purchase, praise, an answer,
+something tasty), linger for ten seconds right after.
+Seeing live how quickly the promised “now it will be enough” evaporates is worth
+more than a dozen lectures on desires.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 3239,
+    text: `Imagine that this ordinary evening today is a memory you’re allowed to return to
+for ten minutes from deep old age. What would you look at first, whom would you
+hug, and what wouldn’t you spend a glance on at all?`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 3240,
+    text: `Catch the invisible spectator in your head right now —
+the one before whom you hold in your stomach, rehearse a clever reply,
+or prove you’re right. Ask him to leave the room.
+Feel how much energy is freed in a single second.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 3241,
+    text: `For thirty seconds,
+shift your gaze from the objects in the room themselves to the empty contours of
+air between them: the space under the table, the gap between the mug and the
+wall. Language has no labels for these forms,
+and the inner commentator falls silent on its own.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 3242,
+    text: `Find three sounds at different distances right now: the closest, a middle one,
+and the farthest, at the edge of hearing. You don’t need sterile silence —
+living hearing is already wider than any room and any thought.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 3243,
+    text: `The richest seconds of the day are empty seams: while a page loads, food heats
+up, an elevator rides. Usually you instantly plug them with a screen.
+Today leave three such seams bare — check how much quiet clarity they hold.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 3244,
+    text: `Before you next say “yes” to someone, pause for two heartbeats and check your
+body: inside, a light opening or a dull contraction?
+Awareness is also the courage not to betray yourself out of habit.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 3245,
+    text: `Take this hour’s main anxiety and mentally split the page in half: on the left,
+only the dry protocol of what really happened; on the right,
+the film your brain shot as forecast and verdict.
+What percentage of the weight does the film itself carry?`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 3246,
+    text: `Practice breaks down when it turns into serving a duty.
+Switch it from “hold on to awareness” mode to field-researcher mode:
+what is happening in this frame right now, what have you never noticed before?`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 3247,
+    text: `The brain will find ten threats and unfinished tasks in a minute on its own —
+evolution paid it for that. Noticing what’s good has to be done manually.
+Find right now one thing in your field of view that your gaze rests on,
+and give it three calm breaths.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 3248,
+    text: `If practice has made you slightly colder,
+more irritable and condescending toward “sleeping” people — congratulations:
+the ego hasn’t gone anywhere, it has simply moved to the front row and started
+whispering.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 3249,
+    text: `Choose one concrete task for the next twenty minutes — a letter, code, cooking,
+a conversation — and give it a hundred percent of your attention,
+like a master at the workbench.
+Deep action clears the mind no worse than an hour in the lotus position.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 3250,
+    text: `In a second you’ll turn off this screen. Before rushing into the next thing,
+give yourself one slow exhale and look around.
+This two-second gateway separates a living person from an answering machine.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 3251,
+    text: `Do one simple thing today for a living person nearby — listen without
+interrupting, thank them concretely, notice their tiredness —
+and track how the quality of your own presence changes when attention turns
+outward.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 3260,
+    text: `But defeat from victory
+You yourself must not distinguish.
+And you must not, by a single particle,
+Step back from your own face,
+But be alive, alive and only,
+Alive and only — to the end.`,
+    source: "Boris Pasternak",
+    tags: ["stillness"]
+  },
+  {
+    number: 3261,
+    text: `Every person must learn from childhood to be alone. That doesn’t mean being
+lonely. It means not being bored with oneself.`,
+    source: "Andrei Tarkovsky",
+    tags: ["stillness"]
+  },
+  {
+    number: 3262,
+    text: `Lose your mind and come back to your senses.`,
+    source: "Fritz Perls",
+    tags: ["stillness"]
+  },
+  {
+    number: 3263,
+    text: `Your life — who you are, what you think, what you feel,
+what you do and whom you love — is the sum of what you focus on.`,
+    source: "Winifred Gallagher",
+    tags: ["stillness"]
+  },
+  {
+    number: 3269,
+    text: `The brightest taste lives in the first two sips of coffee or the first two bites
+of food; after that, inertia often does the eating.
+Catch those first two seconds completely today and notice the exact moment when
+taste turns into background.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 3284,
+    text: `Mindfulness is the simple process of actively noticing new things.
+When you actively notice new things,
+that itself carries you into the present and makes you receptive to context.`,
+    source: "Ellen Langer",
+    tags: ["stillness"]
+  },
+  {
+    number: 3285,
+    text: `Simply waiting and being bored has become a rare experience in modern life,
+but from the standpoint of concentration training it is incredibly valuable.`,
+    source: "Cal Newport",
+    tags: ["stillness"]
+  },
+  {
+    number: 3286,
+    text: `If sleep is the peak of bodily relaxation,
+then deep boredom is the peak of mental relaxation.`,
+    source: "Byung-Chul Han",
+    tags: ["stillness"]
+  },
+  {
+    number: 3288,
+    text: `A curious paradox: when I accept myself as I am, only then can I change.`,
+    source: "Carl Rogers",
+    tags: ["stillness"]
+  },
+  {
+    number: 3289,
+    text: `At any moment you can step back to safety or forward to growth.
+Growth must be chosen again and again; fear must be overcome again and again.`,
+    source: "Abraham Maslow",
+    tags: ["stillness"]
+  },
+  {
+    number: 3290,
+    text: `Although the physical reality of death destroys us, the very idea of death saves
+us.`,
+    source: "Irvin Yalom",
+    tags: ["stillness"]
+  },
+  {
+    number: 3301,
+    text: `Every second we live is a new and unique moment in the Universe,
+a moment that has never been before and will never be again.`,
+    source: "Pablo Casals",
+    tags: ["stillness"]
+  },
+  {
+    number: 3314,
+    text: `Do one familiar household action today — tie your shoelaces, open a door,
+pour water — exactly twice as slowly as usual. The brain,
+used to skipping routines on autopilot,
+instantly switches to manual mode and wakes up.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 3335,
+    text: `When you want to calculate every scenario a year ahead, remember:
+almost all the best turns in your life once weren’t in your plan.
+Uncertainty is not only a threat, but a door through which good surprises
+arrive.`,
+    source: null,
+    tags: ["stillness"]
+  },
+  {
+    number: 3341,
+    text: `Every person has their own “weather”: someone brings haste and anxiety into the
+room, someone — air and support.
+What weather do you want to bring into your next conversation or meeting?`,
+    source: null,
+    tags: ["stillness"]
   }
 ];
